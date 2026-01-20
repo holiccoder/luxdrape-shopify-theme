@@ -1,0 +1,218 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "17619039240cc9f167": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_fbd27bd_a9wQbb": {
+          "type": "ai_gen_block_fbd27bd",
+          "settings": {
+            "image": "shopify://shop_images/White_Black_Simple_Black_Friday_Sale_Facebook_Fundraiser_Cover.png",
+            "banner_height_desktop": 600,
+            "banner_height_mobile": 300,
+            "show_overlay": true,
+            "overlay_color": "#000000",
+            "overlay_opacity": 30,
+            "show_content": true,
+            "text_alignment": "center",
+            "heading": "",
+            "heading_color": "#ffffff",
+            "heading_size": 48,
+            "subheading": "",
+            "subheading_color": "#ffffff",
+            "subheading_size": 18,
+            "button_text": "Shop now",
+            "button_link": "",
+            "button_bg_color": "#ffffff",
+            "button_text_color": "#121212",
+            "button_hover_bg_color": "#121212",
+            "button_hover_text_color": "#ffffff",
+            "button_font_size": 16,
+            "button_radius": 0
+          },
+          "blocks": {}
+        },
+        "ai_gen_block_03cfa38_zz8UeA": {
+          "type": "ai_gen_block_03cfa38",
+          "name": "Black Friday discount",
+          "settings": {
+            "show_header": false,
+            "title": "Christmas Day Sale",
+            "subtitle": "Limited Time Offers - Don't Miss Out!",
+            "title_size": 32,
+            "subtitle_size": 16,
+            "title_color": "#ffd700",
+            "subtitle_color": "#ffffff",
+            "discount_1": 27,
+            "label_1": "CODE: SAVE27",
+            "condition_1": "No minimum purchase required",
+            "show_badge_1": true,
+            "badge_text_1": "Popular",
+            "discount_2": 32,
+            "label_2": "CODE: SAVE32",
+            "condition_2": "On orders over $1,200",
+            "show_badge_2": true,
+            "badge_text_2": "Best Value",
+            "show_timer": true,
+            "timer_label": "Offer ends in",
+            "end_date": "2025-12-08",
+            "end_time": "23:59:59",
+            "timer_label_size": 14,
+            "timer_value_size": 24,
+            "timer_label_color": "#000000",
+            "timer_value_color": "#000000",
+            "timer_unit_color": "#000000",
+            "timer_border_color": "#000000",
+            "percent_size": 48,
+            "label_size": 16,
+            "condition_size": 13,
+            "card_bg_color": "#1a1a1a",
+            "card_border_color": "#ffd700",
+            "percent_color": "#ffd700",
+            "label_color": "#ffffff",
+            "condition_color": "#cccccc",
+            "badge_bg_color": "#ff0000",
+            "badge_text_color": "#ffffff",
+            "card_radius": 8,
+            "max_width": 1200
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_fbd27bd_a9wQbb",
+        "ai_gen_block_03cfa38_zz8UeA"
+      ],
+      "settings": {}
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 24,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_RphL7m": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_ahzDiL": {
+          "type": "heading",
+          "settings": {
+            "heading": "Cashback Policy",
+            "heading_size": "h1"
+          }
+        },
+        "text_4hnEKw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Share your LuxDrape purchase on Instagram and tag <strong>@luxdrape_official</strong> to unlock an extra <strong>5–10% cashback</strong> — stacking up to a total of <strong>42% OFF</strong>. Double your savings, double the joy.<br/><br/>We may feature your work in the LuxDrape <a href=\"https://luxdrape.com/pages/gallery\" target=\"_blank\" title=\"https://luxdrape.com/pages/gallery\">Gallery </a>in the future to help more people discover the curtains that best fit their homes.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ahzDiL",
+        "text_4hnEKw"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._a_photograph_of_large_light_cream_linen_mode_99628150-4fdc-4eee-b1e5-b3f2d506f193_0.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1763711488536583fa": {
+      "type": "apps",
+      "blocks": {
+        "friendly_referrals_referral_cta_iGNMTM": {
+          "type": "shopify://apps/friendly-referrals/blocks/referral-cta/bec55adf-2624-4cf8-8c0e-f2ba92aaf62c",
+          "settings": {
+            "heading": "<p>Refer & Earn</p>",
+            "heading_size": "medium",
+            "heading_color": "#000000",
+            "text": "<p>Love our products? Share the joy with friends and earn rewards!</p><p>When you refer a friend who makes their first purchase, you'll both receive a discount. It's our way of saying \"thank you\" for spreading the word about our brand.</p>",
+            "text_size": "medium",
+            "text_color": "#666666",
+            "button_text": "Open referral program",
+            "button_bg_color": "#000000",
+            "button_text_color": "#ffffff",
+            "background_color": "#f5f5f5",
+            "padding": 40,
+            "border_radius": 10,
+            "text_alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "friendly_referrals_referral_cta_iGNMTM"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "collection-additional": {
+      "type": "collection-additional",
+      "settings": {}
+    },
+    "custom_liquid_GjNaf9": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{% render 'trustpilot-reviews-widget' %}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "17619039240cc9f167",
+    "product-grid",
+    "image_with_text_RphL7m",
+    "1763711488536583fa",
+    "collection-additional",
+    "custom_liquid_GjNaf9"
+  ]
+}

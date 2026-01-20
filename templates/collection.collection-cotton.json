@@ -1,0 +1,167 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_hKT9FR": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_iDxmKB": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Cotton curtain for bedroom</strong>",
+            "text": "<p>With natural breathability, cotton blackout curtains help maintain a fresh, airy atmosphere for a peaceful retreat.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_jjDaY4": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Cotton curtain for living room</strong>",
+            "text": "<p>Light-colored cotton curtains, such as white or subtle patterns, open up the space with brightness, while heavier, lined styles provide added privacy and light control.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Hbh3ny": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Cotton curtain for kitchen</strong>",
+            "text": "<p>Bring a warm, inviting feel to any room with breathable cotton curtains that complement diverse design styles, from modern to rustic.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_qDeQtE": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Cotton curtain for bathroom</strong>",
+            "text": "<p>Wrap your space in warmth and comfort with cotton drapes that softly filter light and ensure privacy.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_qHtTwy": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Cotton curtain for nursery</strong>",
+            "text": "<p>Enjoy a calm, allergy-friendly space as cotton curtains softly diffuse light while enhancing your decor.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_q4xyXn": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Cotton curtain for dining room</strong>",
+            "text": "<p>Elegant cotton drapes set the perfect mood, enhancing every dining moment with inviting charm.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_iDxmKB",
+        "column_jjDaY4",
+        "column_Hbh3ny",
+        "column_qDeQtE",
+        "column_qHtTwy",
+        "column_q4xyXn"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "<strong>How cotton curtains bring comfort and style to every corner</strong>",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_3DXqAk": {
+      "type": "multirow",
+      "blocks": {
+        "row_F9jjwf": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/cotton_pleated.png",
+            "caption": "",
+            "heading": "Benefits of Cotton",
+            "text": "<p><strong>Natural & Sustainable:</strong> Cotton is a biodegradable, renewable natural fiber grown with sustainable practices, making it eco-friendly.<br/><br/><strong>Breathable:</strong> Its excellent airflow and moisture-wicking properties keep you cool and comfortable in warm weather.<br/><br/><strong>Hypoallergenic:</strong> Gentle and non-irritating, cotton is perfect for sensitive skin and commonly used in baby clothes and bedding.<br/><br/><strong>Durable:</strong> Strong cotton fibers withstand frequent washing and wear, ensuring long-lasting quality.<br/><br/><strong>Soft & Comfortable:</strong> Naturally soft, cotton becomes even more comfortable with each wash, offering a pleasant touch against the skin.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_F9jjwf"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "multicolumn_hKT9FR",
+    "multirow_3DXqAk"
+  ]
+}

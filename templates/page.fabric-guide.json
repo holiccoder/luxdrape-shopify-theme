@@ -1,0 +1,147 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_MPQX6D": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_xN6TjE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Fabric Introduction",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xN6TjE"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_Ua4p6i": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_LqPAdX": {
+          "type": "heading",
+          "settings": {
+            "heading": "Choose Your Fabric",
+            "heading_size": "h2"
+          }
+        },
+        "text_wwCcDq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our curated collection—featuring linen, velvet, cotton, sheer, and lining—blends natural fibers with contemporary textures, delivering curtains that are both stunning and practical. From breezy, light-filtering drapes to opulent, luxurious panels, our fabrics are thoughtfully designed to enhance any space with ease and elegance.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_EWntVt": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn about fabrics",
+            "button_link": "shopify://pages/find-your-fabric",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_LqPAdX",
+        "text_wwCcDq",
+        "button_EWntVt"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/corpsymbol_Velvet_textile_in_beige_color_on_it_lies_a_minimalis_dac7b978-2d72-4d02-9ec7-51b1d9e6e4ea_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_mAMGag": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_cVKbdk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Lining Type",
+            "heading_size": "h2"
+          }
+        },
+        "text_94cMn3": {
+          "type": "text",
+          "settings": {
+            "text": "<p> At LuxDrape, we provide 6 distinct lining options to meet a variety of preferences, with the possibility to customize further upon request. You can also request lining samples to experience their quality and texture in person.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_aacRVb": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn about lining options",
+            "button_link": "shopify://pages/lining-type",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_cVKbdk",
+        "text_94cMn3",
+        "button_aacRVb"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/520b9b32-0bc1-4692-8108-581e220f95c1.webp",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_MPQX6D",
+    "image_with_text_Ua4p6i",
+    "image_with_text_mAMGag"
+  ]
+}

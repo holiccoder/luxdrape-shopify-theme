@@ -1,0 +1,56 @@
+<div class="section-template--19501674397911__image_with_text_7DBCtj-padding gradient color-scheme-1">
+  <div class="page-width">
+    <div class="image-with-text image-with-text--no-overlap isolate scroll-trigger animate--slide-in">
+      <div class="image-with-text__grid grid grid--gapless grid--1-col grid--2-col-tablet shipping">
+        <div class="image-with-text__media-item image-with-text__media-item--medium image-with-text__media-item--top grid__item">
+          <div class="image-with-text__media image-with-text__media--adapt global-media-settings background-transparent">
+
+            {% assign show_usps = false %}
+
+{% for collection in product.collections %}
+  {% if collection.handle == 'fabric-booklets' or collection.handle == 'hardware' %}
+    {% assign show_usps = true %}
+  {% endif %}
+{% endfor %}
+
+{% if product.handle == 'natural-ramie-jute-woven-shade-swatches-kits' %}
+   {% assign show_usps = true %}
+{% endif %}  
+
+{% if show_usps %}
+  <img src="https://cdn.shopify.com/s/files/1/0744/8598/9591/files/usps.jpg?v=1757127555" height="672" width="672">
+{% else %}
+  <img src="https://cdn.shopify.com/s/files/1/0744/8598/9591/files/shipping-methods.png?v=1757127470" height="672" width="672">
+{% endif %}
+
+</div>
+        </div>
+        <div class="image-with-text__text-item grid__item">
+          <div id="ImageWithText--template--19501674397911__image_with_text_7DBCtj" class="image-with-text__content image-with-text__content--top image-with-text__content--desktop-left image-with-text__content--mobile-left image-with-text__content--adapt content-container background-transparent"><h2 class="image-with-text__heading inline-richtext h2">
+                    <strong>Your Satisfaction, Our Promise</strong>
+                  </h2><div class="image-with-text__text rte body">
+                    <p><strong>Shipping Delivery Time</strong></p><ul><li>Custom Curtain:7-10 working days</li><li>Custom Roman Shades/ Wood Woven Shades: 10-14 working days<br>Shipping within 7 days from warehouse.</li></ul><p>View <a href="https://luxdrape.com/policies/shipping-policy" target="_blank" title="https://luxdrape.com/policies/shipping-policy">Shipping Policy</a><br></p><p><strong>Return</strong></p><ul><li>If we make a mistake, we will remake it for free.<br></li><li>If you make a mistake in your order, we’ll give you 30% off to reorder.<br></li></ul><p>    View&nbsp;<a href="https://luxdrape.com/policies/refund-policy" target="_blank" title="https://luxdrape.com/policies/refund-policy">Return Policy</a></p>
+                  </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+
+.image-with-text__media-item {
+    margin-right:22px;
+}
+
+.shipping .grid__item {
+  width:40% !important;
+}
+
+@media only screen and (max-width: 1366px) {
+  .shipping .grid__item {
+   width:100% !important;
+  }
+}
+  
+</style>

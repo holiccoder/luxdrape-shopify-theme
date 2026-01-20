@@ -1,0 +1,164 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_fLRUzQ": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_qpabDb": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Linen curtains for living room</strong>",
+            "text": "<p>Linen curtains soften your living room with effortless grace and airy sophistication.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_dRDMaG": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Linen curtains for bedroom</strong>",
+            "text": "<p>Transform your space into a tranquil haven with our premium linen blackout curtains — where privacy meets timeless style.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_EYRidt": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Linen curtains for the kitchen</strong>",
+            "text": "<p>Naturally breathable, linen keeps you comfortable without compromising on style.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_wmbFW8": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Linen curtains for study or home office</strong>",
+            "text": "<p>Achieve a polished, light-filled space with the understated elegance of white linen curtains.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_qpabDb",
+        "column_dRDMaG",
+        "column_EYRidt",
+        "column_wmbFW8"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Linen, Textured and Elegant",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_HfwakK": {
+      "type": "multirow",
+      "blocks": {
+        "row_kpWAP3": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/christmasbatman._httpss.mj.runzOdOyRUXdEA_A_top-down_perspect_7f42ef93-fb8d-4c63-bb72-43d0574e80b9_2.png",
+            "caption": "",
+            "heading": "Linen Blend Curtains",
+            "text": "<p>By blending linen with other fibers, linen blend fabric offers enhanced durability, strength, and resilience. It’s eco-friendly and fits effortlessly into any decor style.</p><p><strong>Easy to Maintain:</strong> Holds shape well and resists stretching. Blended with polyester or cotton, it wrinkles less and stays smooth longer.<br/><br/><strong>Versatile Textures & Patterns:</strong> Available in various textures and designs to suit different interiors.<br/><br/><strong>Breathable Comfort:</strong> Maintains linen’s natural breathability while improving softness and comfort.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_8DmMKD": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/double_pleated.jpg",
+            "caption": "",
+            "heading": "Benefits of linen",
+            "text": "<p><strong>Breathable Comfort</strong><br/>Flax’s unique fiber structure enhances airflow and heat regulation, keeping interiors cool and fresh.</p><p><strong>Lasting Durability</strong><br/>High tensile strength and low elasticity make linen naturally strong, wear-resistant, and built to last.</p><p><strong>Antibacterial Properties</strong><br/>Linen’s oxygen-rich fibers resist bacterial growth, promoting a cleaner, healthier home environment.</p><p><strong>Eco-Friendly & Biodegradable</strong><br/>Linen naturally decomposes without harming the environment — sustainability from start to finish.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_kpWAP3",
+        "row_8DmMKD"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "adapt",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection-additional":{
+      "type":"collection-additional",
+      "settings":{}
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "multicolumn_fLRUzQ",
+    "multirow_HfwakK",
+    "collection-additional"
+  ]
+}

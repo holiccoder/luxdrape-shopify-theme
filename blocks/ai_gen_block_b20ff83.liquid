@@ -1,0 +1,506 @@
+{% doc %}
+  @prompt
+    Create a responsive section to be placed directly below the homepage banner.
+    On desktop: display 4 evenly spaced feature blocks in a single row, each block containing a bold heading (small title) and a short description (text we can customize later).
+    On mobile: show only the middle two feature blocks.
+    Design style: clean, minimal, and elegant with subtle dividers between the blocks. Use soft background shading and enough padding for readability. The layout should highlight key product selling points, Now these 4 features are concentrated together, and there is no way to evenly spread across the entire page width, adding an adjustment function. At the same time, add a link function to each feature, which can link to other pages, The maximum container width value is increased to 1800, and the container width in each feature is adjusted. Now the feature description is too easy to wrap lines., Each feature adds text editing function, which can change fonts, bold methods, etc., The distance between the Feature title and description is still too large, but the pudding adjustment range is limited, After adding the connection, the divider can still be seen, and the Divider is always visible.
+
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-features-section-{{ ai_gen_id }} {
+    background-color: {{ block.settings.background_color }};
+    padding: {{ block.settings.padding_top }}px 0 {{ block.settings.padding_bottom }}px;
+  }
+
+  .ai-features-container-{{ ai_gen_id }} {
+    max-width: {{ block.settings.container_width }}px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .ai-features-grid-{{ ai_gen_id }} {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: {{ block.settings.grid_gap }}px;
+    position: relative;
+  }
+
+  .ai-feature-block-{{ ai_gen_id }} {
+    padding: {{ block.settings.block_padding }}px;
+    text-align: {{ block.settings.text_alignment }};
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: {{ block.settings.feature_max_width }}px;
+    margin: 0 auto;
+  }
+
+  .ai-feature-link-{{ ai_gen_id }} {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    height: 100%;
+  }
+
+  .ai-feature-link-{{ ai_gen_id }}:hover .ai-feature-block-{{ ai_gen_id }} {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  {% if block.settings.show_dividers %}
+    .ai-feature-block-{{ ai_gen_id }}:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      top: 20%;
+      right: calc(-{{ block.settings.grid_gap | divided_by: 2 }}px);
+      height: 60%;
+      width: 1px;
+      background-color: {{ block.settings.divider_color }};
+      opacity: {{ block.settings.divider_opacity | divided_by: 100.0 }};
+    }
+  {% endif %}
+
+  .ai-feature-heading-{{ ai_gen_id }} {
+    font-family: {{ block.settings.heading_font.family }}, {{ block.settings.heading_font.fallback_families }};
+    font-weight: {{ block.settings.heading_font.weight }};
+    font-style: {{ block.settings.heading_font.style }};
+    font-size: {{ block.settings.heading_size }}px;
+    color: {{ block.settings.heading_color }};
+    margin: 0 0 {{ block.settings.spacing_between }}px 0;
+    line-height:1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ai-feature-description-{{ ai_gen_id }} {
+    font-family: {{ block.settings.description_font.family }}, {{ block.settings.description_font.fallback_families }};
+    font-weight: {{ block.settings.description_font.weight }};
+    font-style: {{ block.settings.description_font.style }};
+    font-size: {{ block.settings.description_size }}px;
+    color: {{ block.settings.description_color }};
+    margin: 0;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: {{ block.settings.description_max_lines }};
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;min-height: calc({{ block.settings.description_size }}px *1.4 * {{ block.settings.description_max_lines }});
+  }
+
+  .ai-feature-description-{{ ai_gen_id }} * {
+    font-family: inherit;
+    font-weight: inherit;
+    font-style: inherit;
+  }
+
+  @media screen and (max-width: 768px) {
+    .ai-features-container-{{ ai_gen_id }} {
+      padding: 0 15px;
+    }
+
+    .ai-features-grid-{{ ai_gen_id }} {
+      grid-template-columns: repeat(2, 1fr);gap: {{ block.settings.grid_gap | times: 0.7 }}px;
+    }
+
+    .ai-feature-block-{{ ai_gen_id }} {
+      max-width: none;
+    }
+
+    .ai-feature-block-{{ ai_gen_id }}:nth-child(1),
+    .ai-feature-block-{{ ai_gen_id }}:nth-child(4) {
+      display: none;
+    }
+
+    {% if block.settings.show_dividers %}
+      .ai-feature-block-{{ ai_gen_id }}:nth-child(2)::after {
+        content: '';
+        position: absolute;
+        top: 20%;
+        right: calc(-{{ block.settings.grid_gap | times: 0.7 | divided_by: 2 }}px);
+        height: 60%;
+        width: 1px;
+        background-color: {{ block.settings.divider_color }};
+        opacity: {{ block.settings.divider_opacity | divided_by: 100.0 }};
+      }
+    {% endif %}
+
+    .ai-feature-block-{{ ai_gen_id }}:nth-child(3)::after {
+      display: none;
+    }
+
+    .ai-feature-heading-{{ ai_gen_id }} {
+      font-size: {{ block.settings.heading_size | times: 0.9 }}px;
+      white-space: normal;
+    }
+
+    .ai-feature-description-{{ ai_gen_id }} {
+      font-size: {{ block.settings.description_size | times: 0.9 }}px;
+      -webkit-line-clamp: {{ block.settings.description_max_lines_mobile }};
+      min-height: calc({{ block.settings.description_size | times: 0.9 }}px * 1.4 * {{ block.settings.description_max_lines_mobile }});
+    }
+  }
+{% endstyle %}<div class="ai-features-section-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-features-container-{{ ai_gen_id }}">
+    <div class="ai-features-grid-{{ ai_gen_id }}">
+      {% if block.settings.feature_1_link != blank %}
+        <a href="{{ block.settings.feature_1_link }}" class="ai-feature-link-{{ ai_gen_id }}">
+      {% endif %}
+      <div class="ai-feature-block-{{ ai_gen_id }}">
+        {% if block.settings.feature_1_heading != blank %}
+          <div class="ai-feature-heading-{{ ai_gen_id }}">{{ block.settings.feature_1_heading }}</div>
+        {% endif %}
+        {% if block.settings.feature_1_description != blank %}
+          <div class="ai-feature-description-{{ ai_gen_id }}">{{ block.settings.feature_1_description }}</div>
+        {% endif %}
+      </div>
+      {% if block.settings.feature_1_link != blank %}
+        </a>
+      {% endif %}
+
+      {% if block.settings.feature_2_link != blank %}
+        <a href="{{ block.settings.feature_2_link }}" class="ai-feature-link-{{ ai_gen_id }}">
+      {% endif %}
+      <div class="ai-feature-block-{{ ai_gen_id }}">
+        {% if block.settings.feature_2_heading != blank %}
+          <div class="ai-feature-heading-{{ ai_gen_id }}">{{ block.settings.feature_2_heading }}</div>
+        {% endif %}
+        {% if block.settings.feature_2_description != blank %}
+          <div class="ai-feature-description-{{ ai_gen_id }}">{{ block.settings.feature_2_description }}</div>
+        {% endif %}
+      </div>
+      {% if block.settings.feature_2_link != blank %}
+        </a>
+      {% endif %}
+
+      {% if block.settings.feature_3_link != blank %}
+        <a href="{{ block.settings.feature_3_link }}" class="ai-feature-link-{{ ai_gen_id }}">
+      {% endif %}
+      <div class="ai-feature-block-{{ ai_gen_id }}">
+        {% if block.settings.feature_3_heading != blank %}
+          <div class="ai-feature-heading-{{ ai_gen_id }}">{{ block.settings.feature_3_heading }}</div>
+        {% endif %}
+        {% if block.settings.feature_3_description != blank %}
+          <div class="ai-feature-description-{{ ai_gen_id }}">{{ block.settings.feature_3_description }}</div>
+        {% endif %}
+      </div>
+      {% if block.settings.feature_3_link != blank %}
+        </a>
+      {% endif %}
+
+      {% if block.settings.feature_4_link != blank %}
+        <a href="{{ block.settings.feature_4_link }}" class="ai-feature-link-{{ ai_gen_id }}">
+      {% endif %}
+      <div class="ai-feature-block-{{ ai_gen_id }}">
+        {% if block.settings.feature_4_heading != blank %}
+          <div class="ai-feature-heading-{{ ai_gen_id }}">{{ block.settings.feature_4_heading }}</div>
+        {% endif %}
+        {% if block.settings.feature_4_description != blank %}
+          <div class="ai-feature-description-{{ ai_gen_id }}">{{ block.settings.feature_4_description }}</div>
+        {% endif %}
+      </div>
+      {% if block.settings.feature_4_link != blank %}
+        </a>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Feature highlights",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Feature 1"
+    },
+    {
+      "type": "richtext",
+      "id": "feature_1_heading",
+      "label": "Heading",
+      "default": "<p><strong>Premium Quality</strong></p>"
+    },
+    {
+      "type": "richtext",
+      "id": "feature_1_description",
+      "label": "Description",
+      "default": "<p>Crafted with the finest materials for lasting elegance</p>"
+    },
+    {
+      "type": "url",
+      "id": "feature_1_link",
+      "label": "Link"
+    },
+    {
+      "type": "header",
+      "content": "Feature 2"
+    },
+    {
+      "type": "richtext",
+      "id": "feature_2_heading",
+      "label": "Heading",
+      "default": "<p><strong>Custom Fit</strong></p>"
+    },
+    {
+      "type": "richtext",
+      "id": "feature_2_description",
+      "label": "Description",
+      "default": "<p>Tailored to your exact measurements for perfect results</p>"
+    },
+    {
+      "type": "url",
+      "id": "feature_2_link",
+      "label": "Link"
+    },
+    {
+      "type": "header",
+      "content": "Feature 3"
+    },
+    {
+      "type": "richtext",
+      "id": "feature_3_heading",
+      "label": "Heading",
+      "default": "<p><strong>Fast Delivery</strong></p>"
+    },
+    {
+      "type": "richtext",
+      "id": "feature_3_description",
+      "label": "Description",
+      "default": "<p>Quick turnaround without compromising on quality</p>"
+    },
+    {
+      "type": "url",
+      "id": "feature_3_link",
+      "label": "Link"
+    },
+    {
+      "type": "header",
+      "content": "Feature 4"
+    },
+    {
+      "type": "richtext",
+      "id": "feature_4_heading",
+      "label": "Heading",
+      "default": "<p><strong>Expert Support</strong></p>"
+    },
+    {
+      "type": "richtext",
+      "id": "feature_4_description",
+      "label": "Description",
+      "default": "<p>Professional guidance throughout your entire journey</p>"
+    },
+    {
+      "type": "url",
+      "id": "feature_4_link",
+      "label": "Link"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "container_width",
+      "min": 1000,
+      "max": 1800,
+      "step": 50,
+      "unit": "px",
+      "label": "Container width",
+      "default": 1400
+    },
+    {
+      "type": "range",
+      "id": "feature_max_width",
+      "min": 200,
+      "max": 400,
+      "step": 10,
+      "unit": "px",
+      "label": "Max width per feature",
+      "default": 300
+    },
+    {
+      "type": "range",
+      "id": "grid_gap",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "unit": "px",
+      "label": "Space between features",
+      "default": 40
+    },
+    {
+      "type": "checkbox",
+      "id": "show_dividers",
+      "label": "Show dividers between features",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Content control"
+    },
+    {
+      "type": "range",
+      "id": "description_max_lines",
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "label": "Max description lines on desktop",
+      "default": 2
+    },
+    {
+      "type": "range",
+      "id": "description_max_lines_mobile",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "label": "Max description lines on mobile",
+      "default": 3
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#f8f8f8"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "description_color",
+      "label": "Description color",
+      "default": "#666666"
+    },
+    {
+      "type": "color",
+      "id": "divider_color",
+      "label": "Divider color",
+      "default": "#e0e0e0"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Text alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "font_picker",
+      "id": "heading_font",
+      "label": "Heading font",
+      "default": "assistant_n4"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "min": 14,
+      "max": 32,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading size",
+      "default": 18
+    },
+    {
+      "type": "font_picker",
+      "id": "description_font",
+      "label": "Description font",
+      "default": "assistant_n4"
+    },
+    {
+      "type": "range",
+      "id": "description_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Description size",
+      "default": 14
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "block_padding",
+      "min": 10,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Block padding",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "spacing_between",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Spacing between heading and description",
+      "default": 6
+    },
+    {
+      "type": "range",
+      "id": "divider_opacity",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Divider opacity",
+      "default": 30
+    }
+  ],
+  "presets": [
+    {
+      "name": "Feature highlights"
+    }
+  ],
+  "tag": null
+}
+{% endschema %}

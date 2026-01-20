@@ -1,0 +1,139 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_MPQX6D": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_xN6TjE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Measurement Support",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xN6TjE"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_tCw3cy": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_yzmPkG": {
+          "type": "column",
+          "settings": {
+            "title": "Drapery Measurement Guide",
+            "text": "<p>Simplify your curtain measurement process with our Comprehensive Measurement Guide—a step-by-step resource designed to ensure precision and ease.</p>",
+            "link_label": "Drapey measurement guide",
+            "link": "shopify://pages/drapery-measurement-guide"
+          }
+        },
+        "column_y3NRMJ": {
+          "type": "column",
+          "settings": {
+            "title": "Drapery Measurement Tool",
+            "text": "<p>Measuring for custom drapery has never been easier. Our Drapery Measurement Tool guides you step by step, helping you input the necessary details to calculate the ideal dimensions for your curtains.</p>",
+            "link_label": "Drapery measurement tool",
+            "link": "https://luxdrape.com/pages/drapery-measurement-tool"
+          }
+        }
+      },
+      "block_order": [
+        "column_yzmPkG",
+        "column_y3NRMJ"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Drapery Measurement Support",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_gcmCDc": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_j7Khit": {
+          "type": "column",
+          "settings": {
+            "title": "Shade Measurement Guide",
+            "text": "<p>Our step-by-step guide walks you through the process, helping you measure with precision and confidence. By taking the time to measure correctly, you can ensure that your shades not only look stunning but also function perfectly, providing the ideal balance of privacy, light control, and style.</p>",
+            "link_label": "Shade measurement guide",
+            "link": "https://luxdrape.com/pages/shades-measuring-support"
+          }
+        },
+        "column_4LXYFL": {
+          "type": "column",
+          "settings": {
+            "title": "Shade Measurement Tool",
+            "text": "<p>This intuitive tool walks you through each step, ensuring you measure accurately for both inside mount and outside mount installations.</p><p>Simply follow the guided prompts, input your measurements, and receive the precise dimensions needed for a seamless look and optimal light control. Whether you're aiming for a sleek, built-in appearance or full window coverage, our tool takes the guesswork out of the process.</p>",
+            "link_label": "Shade measurement tool",
+            "link": "https://luxdrape.com/pages/roman-shades-measurement-tool"
+          }
+        }
+      },
+      "block_order": [
+        "column_j7Khit",
+        "column_4LXYFL"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Shade Measurement Support",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_MPQX6D",
+    "multicolumn_tCw3cy",
+    "multicolumn_gcmCDc"
+  ]
+}

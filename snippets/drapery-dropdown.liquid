@@ -1,0 +1,190 @@
+<div class="dropdown-container">
+  <div class="dropdown-content">
+    <div class="tabs-container" id="drapery-dropdown" style="display:flex;">
+      <div style="display:flex; width:42%;">
+        <div class="tab-navigation tab-list" style="width:100%; display:flex; gap:5px;">
+          <div class="tab-nav-wrapper">
+            <div class="tab-title">By Material</div>
+            {% for item in by_material %}
+              {% assign forloopindex = forloop.index | plus: 135 %}
+              <div style="position:relative;">
+              <a
+                class="tab-button {% if forloopindex == 136 %}active{% endif %}"
+                data-tab-target="#tabPanel{{ forloopindex }}"
+                href="{{ item.url }}"
+              >
+                {{ item.title }}
+              </a>
+              {% if item.title == 'Linen' %} <span class="toppick">top pick</span>{% endif %}
+              {% if item.title == 'Sheer' %} <span class="toppick">$50 off</span>{% endif %}
+              </div>
+            {% endfor %}
+
+            <div class="tab-title" style="margin-top:12px;">By Trend</div>
+            {% for item in by_trend %}
+              {% assign forloopindex = forloop.index | plus: 186 %}
+              <a
+                class="tab-button {% if forloopindex == 187 %}active{% endif %}"
+                data-tab-target="#tabPanel{{ forloopindex }}"
+                href="{{ item.url }}"
+              >
+                {{ item.title }}
+              </a>
+            {% endfor %}
+          </div>
+
+          <div class="tab-nav-wrapper">
+            <div class="tab-title">By Space</div>
+            {% for item in by_space %}
+              {% assign forloopindex = forloop.index | plus: 155 %}
+              <a
+                class="tab-button {% if forloopindex == 156 %}active{% endif %}"
+                data-tab-target="#tabPanel{{ forloopindex }}"
+                href="{{ item.url }}"
+              >
+                {{ item.title }}
+              </a>
+            {% endfor %}
+          </div>
+
+          <div class="tab-nav-wrapper">
+            <div class="tab-title">By Header</div>
+            {% for item in by_header %}
+              {% assign forloopindex = forloop.index | plus: 165 %}
+              <a
+                class="tab-button {% if forloopindex == 166 %}active{% endif %}"
+                data-tab-target="#tabPanel{{ forloopindex }}"
+                href="{{ item.url }}"
+              >
+                {{ item.title }}
+              </a>
+            {% endfor %}
+          </div>
+
+           <div class="tab-nav-wrapper">
+            <div class="tab-title">By Function</div>
+            {% for item in by_function %}
+              {% assign forloopindex = forloop.index | plus: 175 %}
+              <div style="position:relative;">
+              <a
+                class="tab-button {% if forloopindex == 176 %}active{% endif %}"
+                data-tab-target="#tabPanel{{ forloopindex }}"
+                href="{{ item.url }}"
+              >
+                {{ item.title }}
+              </a>
+              {% if item.title == 'Blackout Curtains' %} <span class="toppick" style="left:65%;">top pick</span>{% endif %}
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content-container">
+        {% for item in by_material %}
+          {% assign content_menu_item = item.content_menu_item.value %}
+          {% assign content_menu_item_image = content_menu_item.image.value %}
+          {% assign content_menu_item_text = content_menu_item.text %}
+          {% assign forloopindex = forloop.index | plus: 135 %}
+          <div
+            id="tabPanel{{ forloopindex }}"
+            class="tab-content tab-panel {% if forloop.index == 1 %}active{% endif %}"
+          >
+            <div class="left-content">
+              <div>{{ content_menu_item_text | metafield_tag }}</div>
+              <div>
+                <img
+                  src="{{ content_menu_item_image | image_url}}"
+                  alt=""
+                  height="250"
+                  width="370"
+                >
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+
+        {% for item in by_space %}
+          {% assign content_menu_item = item.content_menu_item.value %}
+          {% assign content_menu_item_image = content_menu_item.image.value %}
+          {% assign content_menu_item_text = content_menu_item.text %}
+          {% assign forloopindex = forloop.index | plus: 155 %}
+          <div id="tabPanel{{ forloopindex }}" class="tab-content tab-panel">
+            <div class="left-content">
+              <div>{{ content_menu_item_text | metafield_tag }}</div>
+              <div>
+                <img
+                  src="{{ content_menu_item_image | image_url}}"
+                  alt=""
+                  height="250"
+                  width="370"
+                >
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+
+        {% for item in by_header %}
+          {% assign content_menu_item = item.content_menu_item.value %}
+          {% assign content_menu_item_image = content_menu_item.image.value %}
+          {% assign content_menu_item_text = content_menu_item.text %}
+          {% assign forloopindex = forloop.index | plus: 165 %}
+          <div id="tabPanel{{ forloopindex }}" class="tab-panel">
+            <div class="left-content">
+              <div>{{ content_menu_item_text | metafield_tag }}</div>
+              <div>
+                <img
+                  src="{{ content_menu_item_image | image_url}}"
+                  alt=""
+                  height="250"
+                  width="370"
+                >
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+
+        {% for item in by_function %}
+          {% assign content_menu_item = item.content_menu_item.value %}
+          {% assign content_menu_item_image = content_menu_item.image.value %}
+          {% assign content_menu_item_text = content_menu_item.text %}
+          {% assign forloopindex = forloop.index | plus: 175 %}
+          <div id="tabPanel{{ forloopindex }}" class="tab-panel">
+            <div class="left-content">
+              <div>{{ content_menu_item_text | metafield_tag }}</div>
+              <div>
+                <img
+                  src="{{ content_menu_item_image | image_url}}"
+                  alt=""
+                  height="250"
+                  width="370"
+                >
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+
+
+        {% for item in by_trend %}
+          {% assign content_menu_item = item.content_menu_item.value %}
+          {% assign content_menu_item_image = content_menu_item.image.value %}
+          {% assign content_menu_item_text = content_menu_item.text %}
+          {% assign forloopindex = forloop.index | plus: 186 %}
+          <div id="tabPanel{{ forloopindex }}" class="tab-panel">
+            <div class="left-content">
+              <div>{{ content_menu_item_text | metafield_tag }}</div>
+              <div>
+                <img
+                  src="{{ content_menu_item_image | image_url}}"
+                  alt=""
+                  height="250"
+                  width="370"
+                >
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>

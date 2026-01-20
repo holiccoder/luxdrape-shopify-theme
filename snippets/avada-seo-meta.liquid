@@ -1,0 +1,73 @@
+{%- assign avada_seo_ovr_product_ids = "8851442041047" -%}
+{%- assign avada_seo_ovr_article_ids = "593419272407,593419600087,593421861079,593422352599,593422450903,593422516439,593425793239,593425924311,593426186455,593426251991,593425727703,593428447447,593428644055,593428775127,593428807895,593428840663,593432510679,593434706135,593440211159,593440538839,593440932055,593441685719,593446699223,593446731991,593447157975,593447846103,593449582807,593452728535,593453121751,593453351127,593453580503,593456136407,593456169175,593456201943,593456267479,593456496855,593458790615,593459118295,593459544279,593459740887,593461706967,593462132951,593462362327,593462984919,593467998423,593469210839,593469767895,593470128343,593473241303,593473798359,593474355415,593477927127,593478222039,593478516951,593478779095,593478877399,593502798039,593502961879,593503125719,593503322327,593503518935,593506435287,593506730199,593507188951,593512300759,593512366295,593512399063,593516200151,593526161623,593526718679,593529897175,593529929943,593530028247,593530454231,593537040599,593539137751,593539170519,593539268823,593543889111,593547362519,593547788503,593550115031,593550213335,593550278871,593550541015,593550934231,593553719511,593553752279,593553785047,593554112727,593554145495,593554211031,593557258455,593557520599,593557749975,593557946583,593561223383,593561288919,593561551063,593561682135,593565384919,593565909207,593569644759,593569677527,593569906903,593570201815,593570234583,593573347543,593573380311,593573544151,593573609687,593576722647,593576853719,593577017559,593577509079,593581048023,593581277399,593584292055,593584423127,593584521431,593584783575,593588191447,593588322519,593588584663,593588977879,593589141719,593589305559,593590550743,593590747351,593591337175,593591369943,593591402711,593591435479,593591599319,593592844503,593592910039,593593237719,593593499863,593593630935,593593696471,593593794775,593597300951,593597563095,593597759703,593613881559" -%}
+{%- assign avada_seo_ovr_page_ids = "" -%}
+  
+{%- if request.page_type == 'product' -%}
+{%-  if avada_seo_ovr_product_ids contains product.id  -%}
+{%- if product.metafields.multilingual_meta_tag.description_tag[shop.locale] -%}
+{%- capture avada_seo_meta_description -%}
+{{ product.metafields.multilingual_meta_tag.description_tag[shop.locale] }}
+{%- endcapture -%}
+{%- endif -%}
+{%- if product.metafields.multilingual_meta_tag.title_tag[shop.locale] -%}
+{%- capture avada_seo_meta_title -%}
+{{ product.metafields.multilingual_meta_tag.title_tag[shop.locale] }}
+{%- endcapture -%}
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}
+  
+{%- if request.page_type == 'collection' -%}
+{%-  if avada_seo_ovr_collection_ids contains collection.id  -%}
+{%- if collection.metafields.multilingual_meta_tag.description_tag[shop.locale] -%}
+{%- capture avada_seo_meta_description -%}
+{{ collection.metafields.multilingual_meta_tag.description_tag[shop.locale] }}
+{%- endcapture -%}
+{%- endif -%}
+{%- if collection.metafields.multilingual_meta_tag.title_tag[shop.locale] -%}
+{%- capture avada_seo_meta_title -%}
+{{ collection.metafields.multilingual_meta_tag.title_tag[shop.locale] }}
+{%- endcapture -%}
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}
+  
+{%- if request.page_type == 'article' -%}
+{%-  if avada_seo_ovr_article_ids contains article.id  -%}
+{%- if article.metafields.multilingual_meta_tag.description_tag[shop.locale] -%}
+{%- capture avada_seo_meta_description -%}
+{{ article.metafields.multilingual_meta_tag.description_tag[shop.locale] }}
+{%- endcapture -%}
+{%- endif -%}
+{%- if article.metafields.multilingual_meta_tag.title_tag[shop.locale] -%}
+{%- capture avada_seo_meta_title -%}
+{{ article.metafields.multilingual_meta_tag.title_tag[shop.locale] }}
+{%- endcapture -%}
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}
+  
+{%- if request.page_type == 'page' -%}
+{%-  if avada_seo_ovr_page_ids contains page.id  -%}
+{%- if page.metafields.multilingual_meta_tag.description_tag[shop.locale] -%}
+{%- capture avada_seo_meta_description -%}
+{{ page.metafields.multilingual_meta_tag.description_tag[shop.locale] }}
+{%- endcapture -%}
+{%- endif -%}
+{%- if page.metafields.multilingual_meta_tag.title_tag[shop.locale] -%}
+{%- capture avada_seo_meta_title -%}
+{{ page.metafields.multilingual_meta_tag.title_tag[shop.locale] }}
+{%- endcapture -%}
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}
+
+{%- if avada_seo_meta_title != blank -%}
+{%- assign seo_title = avada_seo_meta_title | strip_html | strip -%}
+{%- assign page_title = seo_title -%}
+{%- assign og_title = seo_title -%}
+{%- endif -%}
+{%- if avada_seo_meta_description != blank -%}
+{%- assign page_description = avada_seo_meta_description | strip_html | strip -%}
+{%- assign og_description = page_description -%}
+{%- endif -%}

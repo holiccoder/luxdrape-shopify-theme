@@ -1,0 +1,229 @@
+{% assign trustpilot_reviews =  shop.metafields.custom.trustpilot_reviews.value | reverse %}
+
+<div class="carousel-wrapper">
+  <button class="arrow arrow-left">&#10094;</button>
+  <div class="carousel-container">
+    <div class="carousel-track">
+
+      {% for item in trustpilot_reviews %}
+      <div class="carousel-item">
+         <div class="review-item">
+             <div class="review-top">
+                 <img src="https://images-static.trustpilot.com/supportcenter/Trustpilot_ratings_5star-RGB.png" class="review-stars">
+                 <div class="review-verified">
+                    <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M7 14C10.866 14 14 10.866 14 7C14 3.13401 10.866 0 7 0C3.13401 0 0 3.13401 0 7C0 10.866 3.13401 14 7 14ZM6.09217 7.81401L9.20311 4.7031C9.44874 4.45757 9.84688 4.45757 10.0923 4.7031C10.338 4.94864 10.338 5.34673 10.0923 5.59226L6.62009 9.06448C6.59573 9.10283 6.56682 9.13912 6.53333 9.17256C6.28787 9.41821 5.88965 9.41821 5.64402 9.17256L3.7059 7.11031C3.46046 6.86464 3.46046 6.46669 3.7059 6.22102C3.95154 5.97548 4.34968 5.97548 4.59512 6.22102L6.09217 7.81401Z" fill="currentColor"></path>
+                    </svg> 
+                    <span>Verified</span>
+                 </div>
+             </div>
+  
+             <a class="review-title" href="{{ item.url.value }}" rel="nofollow noopener" target="_blank">{{ item.title.value }}</a>
+
+  
+             <a class="review-content" href="{{ item.url.value }}" rel="nofollow noopener" target="_blank">{{ item.content.value.children.first.children.first.value }}...</a>
+  
+             <div class="review-name"><span>{{ item.name.value }}</span> <span> {{  item.date.value | date: "%B %d, %Y" }}</span></div>
+  
+         </div>
+      </div>
+      {% endfor %}
+
+    </div>
+  </div>
+  <button class="arrow arrow-right">&#10095;</button>
+</div>
+
+<style>
+ * {
+    box-sizing: border-box;
+  }
+
+  .carousel-wrapper {
+    display: flex;
+    align-items: center;
+    max-width:1720px;
+    margin:0 auto;
+    padding-left:10px;
+    padding-right:10px;
+  }
+
+  .carousel-container {
+    overflow: hidden;
+    flex: 1;
+    margin-left:8px;
+    margin-right:8px;
+  }
+
+  .carousel-track {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+  }
+
+  .carousel-item {
+    flex: 0 0 calc(100% / 5); 
+    
+  }
+
+  .carousel-item div {
+    display: flex;
+  }
+
+  a.review-title {
+      text-decoration:none;
+      color:#333;
+  }
+
+ 
+  @media (max-width: 992px) {
+    .carousel-item {
+      flex: 0 0 calc(100% / 4);
+    }
+  }
+
+ 
+  @media (max-width: 600px) {
+    .carousel-item {
+      flex: 0 0 calc(100% / 2);
+    }
+  }
+
+  .arrow {
+    background: transparent;
+    color: black;
+    border:1px solid #333333;
+    cursor: pointer;
+    border-radius: 100%;
+    font-size: 15px;
+    transition: background 0.3s;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+
+  .arrow:hover {
+    background: #000;
+    color:white;
+  }
+
+  .arrow:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+
+.review-top {
+  display:flex;
+}
+
+.review-stars {
+  width:100px;
+  margin-bottom:14px;
+}
+
+.review-verified {
+  margin-left:8px;
+  font-size:14px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-bottom:12px;
+}
+
+.review-verified svg{
+  height:18px;
+  width:18px;
+  padding-right:4px;
+}
+
+.review-item {
+  display:flex;
+  flex-direction:column;
+  background-color: #f8f9fa;
+  border-radius: 2px;
+  box-shadow: 0 1px 0 0 rgba(182, 196, 210, .4);
+  line-height: 16px;
+    margin: 0 24px 0 0;
+    padding: 15px;
+    position: relative;
+    vertical-align: middle;
+    white-space: normal;
+}
+
+.review-title {
+   font-size: 1.6rem;
+    font-weight: 700;
+    height: 16px;
+    margin: 0 0 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+a.review-content {
+    font-size: 1.4rem;
+    line-height: 16px;
+    height: 50px;
+    overflow: hidden;
+    word-wrap: break-word;
+    text-decoration:none;
+    color:#333;
+}
+
+.review-name {
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: rgba(82, 58, 40, 0.6) !important;
+    font-size:13px;
+    margin-top:10px;
+    display:flex;
+}
+
+.review-name span:nth-child(1) {
+  margin-right:5px;
+}
+</style>
+
+<script>
+    const track = document.querySelector('.carousel-track');
+  const items = document.querySelectorAll('.carousel-item');
+  const leftBtn = document.querySelector('.arrow-left');
+  const rightBtn = document.querySelector('.arrow-right');
+
+  let page = 0; // current page index
+
+  function getVisibleCount() {
+    if (window.innerWidth <= 600) return 2;
+    if (window.innerWidth <= 992) return 3;
+    return 4;
+  }
+
+  function getTotalPages() {
+    return Math.ceil(items.length / getVisibleCount());
+  }
+
+  function updateCarousel() {
+    const visibleCount = getVisibleCount();
+    const itemWidth = items[0].getBoundingClientRect().width;
+    const offset = page * visibleCount * itemWidth;
+    track.style.transform = `translateX(-${offset}px)`;
+
+    // Disable arrows at edges
+    leftBtn.disabled = page === 0;
+    rightBtn.disabled = page >= getTotalPages() - 1;
+  }
+
+  leftBtn.addEventListener('click', () => {
+    page = Math.max(page - 1, 0);
+    updateCarousel();
+  });
+
+  rightBtn.addEventListener('click', () => {
+    page = Math.min(page + 1, getTotalPages() - 1);
+    updateCarousel();
+  });
+
+  window.addEventListener('resize', updateCarousel);
+  window.addEventListener('load', updateCarousel);
+</script>

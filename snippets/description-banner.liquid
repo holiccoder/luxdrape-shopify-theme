@@ -1,0 +1,8 @@
+{% if product.metafields.custom.description_banner != blank %}
+  <img 
+    src="{{ product.metafields.custom.description_banner | image_url }}" 
+    alt="Uploaded image"
+    width="1600"
+    height="624"
+  >
+{% endif %}

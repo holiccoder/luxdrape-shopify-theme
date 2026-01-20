@@ -1,0 +1,274 @@
+{% doc %}
+  @prompt
+    Create a clean, single-row trust bar section for a premium custom curtain brand.
+    
+    The section should display one horizontal line of key benefits separated by dots or thin dividers, not cards.
+    
+    Content:
+    - Up to 25% Off Custom Curtains
+    - Made to order · Delivered in 7–12 business days
+    - Free U.S. shipping on curtain orders
+    - 24/7 expert design support
+    
+    Style:
+    - No cards, no boxes
+    - Minimal, editorial look
+    - Light background
+    - Subtle dividers or bullet dots
+    - Looks like a brand assurance bar, not a promotion banner
+    
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-trust-bar-{{ ai_gen_id }} {
+    display: block;
+    width: 100%;
+    background-color: {{ block.settings.background_color }};
+    padding: {{ block.settings.padding_vertical }}px 20px;
+  }
+
+  .ai-trust-bar-container-{{ ai_gen_id }} {
+    max-width: {{ block.settings.max_width }}px;
+    margin: 0 auto;
+  }
+
+  .ai-trust-bar-list-{{ ai_gen_id }} {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: {{ block.settings.item_spacing }}px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .ai-trust-bar-item-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    gap: {{ block.settings.item_spacing }}px;
+    color: {{ block.settings.text_color }};
+    font-size: {{ block.settings.font_size }}px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .ai-trust-bar-item-{{ ai_gen_id }}:not(:last-child)::after {
+    content: '';
+    display: block;
+    width: 1px;
+    height: {{ block.settings.divider_height }}px;
+    background-color: {{ block.settings.divider_color }};
+    opacity: {{ block.settings.divider_opacity | divided_by: 100.0 }};
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-trust-bar-list-{{ ai_gen_id }} {
+      flex-direction: column;
+      gap: {{ block.settings.mobile_spacing }}px;
+    }
+
+    .ai-trust-bar-item-{{ ai_gen_id }} {
+      font-size: {{ block.settings.mobile_font_size }}px;
+    }
+
+    .ai-trust-bar-item-{{ ai_gen_id }}:not(:last-child)::after {
+      display: none;
+    }
+  }
+{% endstyle %}
+
+<trust-bar-{{ ai_gen_id }} class="ai-trust-bar-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-trust-bar-container-{{ ai_gen_id }}">
+    <ul class="ai-trust-bar-list-{{ ai_gen_id }}">
+      {% if block.settings.item_1_text != blank %}
+        <li class="ai-trust-bar-item-{{ ai_gen_id }}">
+          {{ block.settings.item_1_text }}
+        </li>
+      {% endif %}
+
+      {% if block.settings.item_2_text != blank %}
+        <li class="ai-trust-bar-item-{{ ai_gen_id }}">
+          {{ block.settings.item_2_text }}
+        </li>
+      {% endif %}
+
+      {% if block.settings.item_3_text != blank %}
+        <li class="ai-trust-bar-item-{{ ai_gen_id }}">
+          {{ block.settings.item_3_text }}
+        </li>
+      {% endif %}
+
+      {% if block.settings.item_4_text != blank %}
+        <li class="ai-trust-bar-item-{{ ai_gen_id }}">
+          {{ block.settings.item_4_text }}
+        </li>
+      {% endif %}
+    </ul>
+  </div>
+</trust-bar-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class TrustBar{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+      }
+    }
+
+    customElements.define('trust-bar-{{ ai_gen_id }}', TrustBar{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Trust bar",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "item_1_text",
+      "label": "Item 1",
+      "default": "Up to 25% Off Custom Curtains"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "item_2_text",
+      "label": "Item 2",
+      "default": "Made to order · Delivered in 7–12 business days"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "item_3_text",
+      "label": "Item 3",
+      "default": "Free U.S. shipping on curtain orders"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "item_4_text",
+      "label": "Item 4",
+      "default": "24/7 expert design support"
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background",
+      "default": "#f3f3f3"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#323232"
+    },
+    {
+      "type": "range",
+      "id": "font_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Font size",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "mobile_font_size",
+      "min": 11,
+      "max": 16,
+      "step": 1,
+      "unit": "px",
+      "label": "Mobile font size",
+      "default": 13
+    },
+    {
+      "type": "header",
+      "content": "Dividers"
+    },
+    {
+      "type": "color",
+      "id": "divider_color",
+      "label": "Divider color",
+      "default": "#323232"
+    },
+    {
+      "type": "range",
+      "id": "divider_opacity",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Divider opacity",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "divider_height",
+      "min": 10,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "label": "Divider height",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_vertical",
+      "min": 8,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Vertical padding",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "item_spacing",
+      "min": 12,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Item spacing",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "mobile_spacing",
+      "min": 8,
+      "max": 24,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile spacing",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "min": 1000,
+      "max": 1600,
+      "step": 100,
+      "unit": "px",
+      "label": "Maximum width",
+      "default": 1400
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trust bar"
+    }
+  ]
+}
+{% endschema %}

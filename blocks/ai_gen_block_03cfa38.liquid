@@ -1,0 +1,650 @@
+{% doc %}
+  @prompt
+    Black Friday discount information section. One line contains two discount information, one is 27% off sitewide without any other additional conditions, and the other discount is 32% off sitewide when the order amount exceeds 1,200. Highlight the primary colors of Black Friday, increase the sense of urgency, and optimize for mobile devices
+    
+    
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-bf-discount-{{ ai_gen_id }} {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    padding: 24px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ai-bf-discount-{{ ai_gen_id }}::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+    animation: ai-bf-shine-{{ ai_gen_id }} 3s infinite;
+  }
+
+  @keyframes ai-bf-shine-{{ ai_gen_id }} {
+    0% {
+      left: -100%;
+    }
+    100% {
+      left: 100%;
+    }
+  }
+
+  .ai-bf-discount-container-{{ ai_gen_id }} {
+    max-width: {{ block.settings.max_width }}px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .ai-bf-discount-header-{{ ai_gen_id }} {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .ai-bf-discount-title-{{ ai_gen_id }} {
+    color: {{ block.settings.title_color }};
+    font-size: {{ block.settings.title_size }}px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .ai-bf-discount-subtitle-{{ ai_gen_id }} {
+    color: {{ block.settings.subtitle_color }};
+    font-size: {{ block.settings.subtitle_size }}px;
+    margin: 0;
+  }
+
+  .ai-bf-discount-offers-{{ ai_gen_id }} {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .ai-bf-discount-card-{{ ai_gen_id }} {
+    background: {{ block.settings.card_bg_color }};
+    border: 2px solid {{ block.settings.card_border_color }};
+    border-radius: {{ block.settings.card_radius }}px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .ai-bf-discount-card-{{ ai_gen_id }}:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.3);
+  }
+
+  .ai-bf-discount-badge-{{ ai_gen_id }} {
+    position: absolute;
+    top: -12px;
+    right: 12px;
+    background: {{ block.settings.badge_bg_color }};
+    color: {{ block.settings.badge_text_color }};
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .ai-bf-discount-percent-{{ ai_gen_id }} {
+    color: {{ block.settings.percent_color }};
+    font-size: {{ block.settings.percent_size }}px;
+    font-weight: 900;
+    margin: 0 0 8px 0;
+    line-height: 1;
+  }
+
+  .ai-bf-discount-label-{{ ai_gen_id }} {
+    color: {{ block.settings.label_color }};
+    font-size: {{ block.settings.label_size }}px;
+    font-weight: 600;
+    margin: 0 0 12px 0;
+    text-transform: uppercase;
+  }
+
+  .ai-bf-discount-condition-{{ ai_gen_id }} {
+    color: {{ block.settings.condition_color }};
+    font-size: {{ block.settings.condition_size }}px;
+    margin: 0;
+    line-height: 1.4;
+  }
+
+  .ai-bf-discount-timer-{{ ai_gen_id }} {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 215, 0, 0.2);
+  }
+
+  .ai-bf-discount-timer-label-{{ ai_gen_id }} {
+    color: {{ block.settings.timer_label_color }};
+    font-size: {{ block.settings.timer_label_size }}px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+  }
+
+  .ai-bf-discount-countdown-{{ ai_gen_id }} {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .ai-bf-discount-time-unit-{{ ai_gen_id }} {
+    background: rgba(255, 215, 0, 0.1);
+    border: 1px solid {{ block.settings.timer_border_color }};
+    border-radius: 8px;
+    padding: 8px 12px;
+    min-width: 60px;
+  }
+
+  .ai-bf-discount-time-value-{{ ai_gen_id }} {
+    color: {{ block.settings.timer_value_color }};
+    font-size: {{ block.settings.timer_value_size }}px;
+    font-weight: 700;
+    display: block;
+    line-height: 1;
+  }
+
+  .ai-bf-discount-time-label-{{ ai_gen_id }} {
+    color: {{ block.settings.timer_unit_color }};
+    font-size: 11px;
+    display: block;
+    margin-top: 4px;
+    text-transform: uppercase;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-bf-discount-{{ ai_gen_id }} {
+      padding: 20px 16px;
+    }
+
+    .ai-bf-discount-title-{{ ai_gen_id }} {
+      font-size: {{ block.settings.title_size | times: 0.8 }}px;
+    }
+
+    .ai-bf-discount-subtitle-{{ ai_gen_id }} {
+      font-size: {{ block.settings.subtitle_size | times: 0.9 }}px;
+    }
+
+    .ai-bf-discount-offers-{{ ai_gen_id }} {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .ai-bf-discount-card-{{ ai_gen_id }} {
+      padding: 16px;
+    }
+
+    .ai-bf-discount-percent-{{ ai_gen_id }} {
+      font-size: {{ block.settings.percent_size | times: 0.8 }}px;
+    }
+
+    .ai-bf-discount-label-{{ ai_gen_id }} {
+      font-size: {{ block.settings.label_size | times: 0.9 }}px;
+    }
+
+    .ai-bf-discount-condition-{{ ai_gen_id }} {
+      font-size: {{ block.settings.condition_size | times: 0.9 }}px;
+    }
+
+    .ai-bf-discount-countdown-{{ ai_gen_id }} {
+      gap: 8px;
+    }
+
+    .ai-bf-discount-time-unit-{{ ai_gen_id }} {
+      padding: 6px 8px;
+      min-width: 50px;
+    }
+
+    .ai-bf-discount-time-value-{{ ai_gen_id }} {
+      font-size: {{ block.settings.timer_value_size | times: 0.8 }}px;
+    }
+  }
+{% endstyle %}
+
+<black-friday-discount-{{ ai_gen_id }} class="ai-bf-discount-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-bf-discount-container-{{ ai_gen_id }}">
+    {% if block.settings.show_header %}
+      <div class="ai-bf-discount-header-{{ ai_gen_id }}">
+        {% if block.settings.title != blank %}
+          <h2 class="ai-bf-discount-title-{{ ai_gen_id }}">{{ block.settings.title }}</h2>
+        {% endif %}
+        {% if block.settings.subtitle != blank %}
+          <p class="ai-bf-discount-subtitle-{{ ai_gen_id }}">{{ block.settings.subtitle }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div class="ai-bf-discount-offers-{{ ai_gen_id }}">
+      <div class="ai-bf-discount-card-{{ ai_gen_id }}">
+        {% if block.settings.show_badge_1 %}
+          <span class="ai-bf-discount-badge-{{ ai_gen_id }}">{{ block.settings.badge_text_1 }}</span>
+        {% endif %}
+        <div class="ai-bf-discount-percent-{{ ai_gen_id }}">{{ block.settings.discount_1 }}% OFF</div>
+        <div class="ai-bf-discount-label-{{ ai_gen_id }}">{{ block.settings.label_1 }}</div>
+        <p class="ai-bf-discount-condition-{{ ai_gen_id }}">{{ block.settings.condition_1 }}</p>
+      </div>
+
+      <div class="ai-bf-discount-card-{{ ai_gen_id }}">
+        {% if block.settings.show_badge_2 %}
+          <span class="ai-bf-discount-badge-{{ ai_gen_id }}">{{ block.settings.badge_text_2 }}</span>
+        {% endif %}
+        <div class="ai-bf-discount-percent-{{ ai_gen_id }}">{{ block.settings.discount_2 }}% OFF</div>
+        <div class="ai-bf-discount-label-{{ ai_gen_id }}">{{ block.settings.label_2 }}</div>
+        <p class="ai-bf-discount-condition-{{ ai_gen_id }}">{{ block.settings.condition_2 }}</p>
+      </div>
+    </div>
+
+    {% if block.settings.show_timer %}
+      <div class="ai-bf-discount-timer-{{ ai_gen_id }}">
+        <p class="ai-bf-discount-timer-label-{{ ai_gen_id }}">{{ block.settings.timer_label }}</p>
+        <div class="ai-bf-discount-countdown-{{ ai_gen_id }}">
+          <div class="ai-bf-discount-time-unit-{{ ai_gen_id }}">
+            <span class="ai-bf-discount-time-value-{{ ai_gen_id }}" data-days>00</span>
+            <span class="ai-bf-discount-time-label-{{ ai_gen_id }}">Days</span>
+          </div>
+          <div class="ai-bf-discount-time-unit-{{ ai_gen_id }}">
+            <span class="ai-bf-discount-time-value-{{ ai_gen_id }}" data-hours>00</span>
+            <span class="ai-bf-discount-time-label-{{ ai_gen_id }}">Hours</span>
+          </div>
+          <div class="ai-bf-discount-time-unit-{{ ai_gen_id }}">
+            <span class="ai-bf-discount-time-value-{{ ai_gen_id }}" data-minutes>00</span>
+            <span class="ai-bf-discount-time-label-{{ ai_gen_id }}">Mins</span>
+          </div>
+          <div class="ai-bf-discount-time-unit-{{ ai_gen_id }}">
+            <span class="ai-bf-discount-time-value-{{ ai_gen_id }}" data-seconds>00</span>
+            <span class="ai-bf-discount-time-label-{{ ai_gen_id }}">Secs</span>
+          </div>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</black-friday-discount-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class BlackFridayDiscount{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+        this.endDate = null;
+        this.timerInterval = null;
+      }
+
+      connectedCallback() {
+        const endDateStr = '{{ block.settings.end_date }}';
+        const endTimeStr = '{{ block.settings.end_time }}';
+        
+        if (endDateStr && endTimeStr) {
+          this.endDate = new Date(endDateStr + 'T' + endTimeStr);
+          this.startCountdown();
+        }
+      }
+
+      disconnectedCallback() {
+        if (this.timerInterval) {
+          clearInterval(this.timerInterval);
+        }
+      }
+
+      startCountdown() {
+        this.updateCountdown();
+        this.timerInterval = setInterval(() => {
+          this.updateCountdown();
+        }, 1000);
+      }
+
+      updateCountdown() {
+        const now = new Date().getTime();
+        const distance = this.endDate.getTime() - now;
+
+        if (distance < 0) {
+          clearInterval(this.timerInterval);
+          this.querySelector('[data-days]').textContent = '00';
+          this.querySelector('[data-hours]').textContent = '00';
+          this.querySelector('[data-minutes]').textContent = '00';
+          this.querySelector('[data-seconds]').textContent = '00';
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        this.querySelector('[data-days]').textContent = String(days).padStart(2, '0');
+        this.querySelector('[data-hours]').textContent = String(hours).padStart(2, '0');
+        this.querySelector('[data-minutes]').textContent = String(minutes).padStart(2, '0');
+        this.querySelector('[data-seconds]').textContent = String(seconds).padStart(2, '0');
+      }
+    }
+
+    customElements.define('black-friday-discount-{{ ai_gen_id }}', BlackFridayDiscount{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Black Friday discount",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section header"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_header",
+      "label": "Show header",
+      "default": true
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Title",
+      "default": "Black Friday Sale"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Limited Time Offers - Don't Miss Out!"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 16,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "label": "Title size",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "subtitle_size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Subtitle size",
+      "default": 16
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title color",
+      "default": "#FFD700"
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Subtitle color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "header",
+      "content": "First discount"
+    },
+    {
+      "type": "range",
+      "id": "discount_1",
+      "min": 1,
+      "max": 99,
+      "step": 1,
+      "unit": "%",
+      "label": "Discount percentage",
+      "default": 27
+    },
+    {
+      "type": "inline_richtext",
+      "id": "label_1",
+      "label": "Label",
+      "default": "Sitewide"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "condition_1",
+      "label": "Condition",
+      "default": "No minimum purchase required"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_badge_1",
+      "label": "Show badge",
+      "default": true
+    },
+    {
+      "type": "inline_richtext",
+      "id": "badge_text_1",
+      "label": "Badge text",
+      "default": "Popular"
+    },
+    {
+      "type": "header",
+      "content": "Second discount"
+    },
+    {
+      "type": "range",
+      "id": "discount_2",
+      "min": 1,
+      "max": 99,
+      "step": 1,
+      "unit": "%",
+      "label": "Discount percentage",
+      "default": 32
+    },
+    {
+      "type": "inline_richtext",
+      "id": "label_2",
+      "label": "Label",
+      "default": "Sitewide"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "condition_2",
+      "label": "Condition",
+      "default": "On orders over $1,200"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_badge_2",
+      "label": "Show badge",
+      "default": true
+    },
+    {
+      "type": "inline_richtext",
+      "id": "badge_text_2",
+      "label": "Badge text",
+      "default": "Best Value"
+    },
+    {
+      "type": "header",
+      "content": "Countdown timer"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_timer",
+      "label": "Show countdown timer",
+      "default": true
+    },
+    {
+      "type": "inline_richtext",
+      "id": "timer_label",
+      "label": "Timer label",
+      "default": "Offer ends in"
+    },
+    {
+      "type": "text",
+      "id": "end_date",
+      "label": "End date (YYYY-MM-DD)",
+      "default": "2025-11-30"
+    },
+    {
+      "type": "text",
+      "id": "end_time",
+      "label": "End time (HH:MM:SS)",
+      "default": "23:59:59"
+    },
+    {
+      "type": "range",
+      "id": "timer_label_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Timer label size",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "timer_value_size",
+      "min": 16,
+      "max": 36,
+      "step": 2,
+      "unit": "px",
+      "label": "Timer value size",
+      "default": 24
+    },
+    {
+      "type": "color",
+      "id": "timer_label_color",
+      "label": "Timer label color",
+      "default": "#FFD700"
+    },
+    {
+      "type": "color",
+      "id": "timer_value_color",
+      "label": "Timer value color",
+      "default": "#FFD700"
+    },
+    {
+      "type": "color",
+      "id": "timer_unit_color",
+      "label": "Timer unit color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "timer_border_color",
+      "label": "Timer border color",
+      "default": "#FFD700"
+    },
+    {
+      "type": "header",
+      "content": "Card style"
+    },
+    {
+      "type": "range",
+      "id": "percent_size",
+      "min": 24,
+      "max": 64,
+      "step": 2,
+      "unit": "px",
+      "label": "Percentage size",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "label_size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Label size",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "condition_size",
+      "min": 11,
+      "max": 18,
+      "step": 1,
+      "unit": "px",
+      "label": "Condition size",
+      "default": 13
+    },
+    {
+      "type": "color",
+      "id": "card_bg_color",
+      "label": "Card background",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "color",
+      "id": "card_border_color",
+      "label": "Card border",
+      "default": "#FFD700"
+    },
+    {
+      "type": "color",
+      "id": "percent_color",
+      "label": "Percentage color",
+      "default": "#FFD700"
+    },
+    {
+      "type": "color",
+      "id": "label_color",
+      "label": "Label color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "condition_color",
+      "label": "Condition color",
+      "default": "#CCCCCC"
+    },
+    {
+      "type": "color",
+      "id": "badge_bg_color",
+      "label": "Badge background",
+      "default": "#FF0000"
+    },
+    {
+      "type": "color",
+      "id": "badge_text_color",
+      "label": "Badge text",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "range",
+      "id": "card_radius",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Card border radius",
+      "default": 8
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "min": 600,
+      "max": 1400,
+      "step": 50,
+      "unit": "px",
+      "label": "Maximum width",
+      "default": 1200
+    }
+  ],
+  "presets": [
+    {
+      "name": "Black Friday discount"
+    }
+  ]
+}
+{% endschema %}

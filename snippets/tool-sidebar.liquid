@@ -1,0 +1,35 @@
+  <div class="sidebar-overlay" id="sidebar-overlay">.</div>
+  
+  <div class="tool-sidebar" id="toolsidebar">
+    <div class="tool-wrapper">
+       <button class="close-btn" id="tool-sidebar-closeBtn">
+        <svg t="1757470264616" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="1735" width="38" height="38"><path d="M810.666667 273.493333L750.506667 213.333333 512 451.84 273.493333 213.333333 213.333333 273.493333 451.84 512 213.333333 750.506667 273.493333 810.666667 512 572.16 750.506667 810.666667 810.666667 750.506667 572.16 512z" p-id="1736" fill="#8a8a8a"></path></svg>
+       </button>
+    </div>
+    <div id="toolapp"></div>
+  </div>
+
+<script>
+
+    const openBtn = document.querySelector('.open-btn');
+    const sidebar_closeBtn = document.getElementById('tool-sidebar-closeBtn');
+    const sidebar = document.getElementById('toolsidebar');
+    const sidebar_overlay = document.getElementById('sidebar-overlay');
+    
+
+    openBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      sidebar.classList.add('active');
+      sidebar_overlay.classList.add('active');
+    });
+
+    sidebar_closeBtn.addEventListener('click', () => {
+      sidebar.classList.remove('active');
+      sidebar_overlay.classList.remove('active');
+    });
+
+    sidebar_overlay.addEventListener('click', () => {
+        sidebar.classList.remove('active');
+        sidebar_overlay.classList.remove('active'); 
+    });
+</script>

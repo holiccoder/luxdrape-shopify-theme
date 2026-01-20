@@ -1,0 +1,20 @@
+{% assign product_features = product.metafields.custom.product_features.value %}
+{% if product_features != blank %}
+<div>
+  <h1 style="margin-bottom:35px; margin-top:35px;font-size: calc(var(--font-heading-scale) * 3rem);">Product Features</h1>
+
+  <div class="instruction-card-list">
+    {% for item in product_features %}
+    <div class="instruction-card">
+      <div>
+         <img src="{{ item.icon.value|image_url }}" alt="item.title" width="120" height="120">
+      </div>
+      <div>
+      <div class="instruction-card-title" style="font-size:20px; font-weight:bold;">{{ item.title }}</div>
+      <div class="instruction-card-description">{{ item.description | metafield_tag }}</div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}

@@ -1,0 +1,105 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_571604437848556696": {
+      "settings": {
+        "checksum": "2436aed40155fb4a962605c71fc6728fdbfb4d45a0bc3acc45d56f235c1f1402_1_1_1_0_"
+      },
+      "type": "gp-section-571604437848556696"
+    },
+    "gp_section_571606326661088408": {
+      "settings": {
+        "checksum": "8a5d515b88ae8bf2af534cc2e9829dca45c001fb8040e13e746fcc9002dd92c9_1_1_1_0_",
+        "section_preload": "true"
+      },
+      "type": "gp-section-571606326661088408"
+    },
+    "gp_section_571614998552380288": {
+      "settings": {
+        "checksum": "2a81a58121953d25f48a0b9139ca0dc04b547f1c604d963fa3d2d685b802dd50_1_1_1_0_"
+      },
+      "type": "gp-section-571614998552380288"
+    },
+    "gp_section_571619363765880032": {
+      "settings": {
+        "checksum": "9829484094fd639ee90e01b58460aecd3f1b09bfe30c2eed35e763b49d361f36_1_1_1_0_"
+      },
+      "type": "gp-section-571619363765880032"
+    },
+    "gp_section_571619363832988824": {
+      "settings": {
+        "checksum": "62eae71092d0eb189c210cc55f2a75c3e880046b392be604c7ef55fb2d833c0b_1_1_1_0_"
+      },
+      "type": "gp-section-571619363832988824"
+    },
+    "gp_section_571619364000760984": {
+      "settings": {
+        "checksum": "94a8cc36d71fc675d89c6b06a8f2bf3b4d586643ec53c94af74219cd2f933283_1_1_1_0_"
+      },
+      "type": "gp-section-571619364000760984"
+    },
+    "gp_section_571619713101071232": {
+      "block_order": [
+        "whatmore_shoppable_videos_app_block_7Yj6hV"
+      ],
+      "blocks": {
+        "whatmore_shoppable_videos_app_block_7Yj6hV": {
+          "type": "shopify://apps/whatmore-shoppable-videos/blocks/app-block/20db8a72-315a-4364-8885-64219ee48303",
+          "settings": {
+            "heading": "LuxDrape In Real Life",
+            "template-type": "template-h",
+            "title-font-size": 30,
+            "title-font-size-portrait": 30,
+            "landscape-padding": 40,
+            "top-bottom-padding": 20,
+            "scroll-video-tile-size": 80,
+            "scroll-video-tile-size-portrait": 80,
+            "min-height": 380
+          }
+        }
+      },
+      "settings": {
+        "checksum": "324fc2ed911298c748e581a41babe90e187c6dc4bfdb5a85ba8d2f5b55fcd629_1_1_1_0_"
+      },
+      "type": "gp-section-571619713101071232"
+    },
+    "gp_section_571619899428832071": {
+      "settings": {
+        "checksum": "a71bf9cf5b3e1ae57245562ef287e353817081d5b8b7fd20d9a71b8c4fa6d154_1_1_1_0_"
+      },
+      "type": "gp-section-571619899428832071"
+    },
+    "gp_section_571620375281009479": {
+      "settings": {
+        "checksum": "f0a6bf6234bb388d82bad42901427c20ec15762ec90fe19977457f3ff5b1aa9a_1_1_1_0_"
+      },
+      "type": "gp-section-571620375281009479"
+    },
+    "gp_section_571714802401936256": {
+      "settings": {
+        "checksum": "c71d2c90efd4b28b3298fd292b69a6e679f5854f8e3309a30353b96d33bf2187_1_1_1_0_"
+      },
+      "type": "gp-section-571714802401936256"
+    }
+  },
+  "order": [
+    "gp_section_571606326661088408",
+    "gp_section_571604437848556696",
+    "gp_section_571614998552380288",
+    "gp_section_571619364000760984",
+    "gp_section_571619363765880032",
+    "gp_section_571714802401936256",
+    "gp_section_571619363832988824",
+    "gp_section_571619899428832071",
+    "gp_section_571620375281009479",
+    "gp_section_571619713101071232"
+  ]
+}

@@ -1,0 +1,396 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_JdNVWH": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_tFHPbn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Find Your Fabric",
+            "heading_size": "h1"
+          }
+        },
+        "text_4B79xG": {
+          "type": "text",
+          "settings": {
+            "text": "Fabric is the soul of a drape, stitching together texture, and personality in every fold.",
+            "text_style": "body"
+          }
+        },
+        "buttons_tafKtx": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop Swatches",
+            "button_link_1": "shopify://collections/fabric-booklets",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_tFHPbn",
+        "text_4B79xG",
+        "buttons_tafKtx"
+      ],
+      "custom_css": [],
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._httpss.mj.runKuyUcPBsJ3I_a_close-up_of_natur_97d0f9b7-800b-4e2f-94e7-a7780a23d943_2.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "multicolumn_gHwPFY": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_8fmrcL": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Linen_7e64692c-27d7-4a0e-bb87-afc136401eb7.png",
+            "title": "<strong>Florence Linen</strong>",
+            "text": "<p>10% linen 90% polyester<br/>350 gsm</p><p>24 Colors</p><p>Shading Rate: 55%-65%<br/>Usage: <strong>Curtains/Cafe Curtains/Roman Shades</strong></p><p>Soft texture and gentle light filtering make them perfect for modern, minimalist, and relaxed home styles — while staying easy to care for and always in style.<br/><br/></p>",
+            "link_label": "",
+            "link": "https://luxdrape.com/products/florence-linen-fabric-booklet-24-colors"
+          }
+        },
+        "column_UjpKKx": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/chevron_4eebac7b-5255-4604-abe6-d765477192d9.png",
+            "title": "<strong>Chevron Herringbone Weave Linen</strong>",
+            "text": "<p>20% Linen 80% polyester<br/>350 gsm</p><p>15 Colors</p><p>Shading Rate: 55%-65%</p><p>Usage: <strong>Curtains/Cafe Curtains/Roman Shades</strong></p><p>The subtle <strong>herringbone weave</strong> adds depth and quiet luxury, making them ideal for living rooms, bedrooms, and any home wanting a warm, elegant, and timeless style.</p>",
+            "link_label": "",
+            "link": "https://luxdrape.com/products/chevron-linen-booklet-18-colors"
+          }
+        },
+        "column_Y86pfr": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/striped_plaid.png",
+            "title": "<strong>Sienna Striped Linen</strong>",
+            "text": "<p>10% linen 90% polyester<br/>350 gsm</p><p>11  Colors</p><p>Shading Rate: 55%-65%</p><p>Usage: <strong>Curtains/Cafe Curtains/Roman Shades</strong></p><p><strong>Plaid and striped</strong> linen-blend curtains bring a cozy yet polished look to living rooms, bedrooms, and modern farmhouse or coastal-style homes — filtering light beautifully while staying easy to care for.<br/></p>",
+            "link_label": "",
+            "link": "https://luxdrape.com/products/sienna-windowpane-linen-booklet-11-patterns"
+          }
+        },
+        "column_3ViYpT": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/cotton_blend.png",
+            "title": "<strong>Breeza Cotton</strong>",
+            "text": "<p>24% Cotton 76% Polyester</p><p>500 gsm Heavyweight</p><p>24 Colors</p><p>Shading Rate: 60%-70%</p><p>Usage: <strong>Curtains/Cafe Curtains/Roman Shades</strong></p><p>Smooth texture and reliable light filtering make them ideal for living rooms, bedrooms, and any home that wants easy-care, everyday practicality with simple, modern style.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_eQ3BCn": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Velvet.png",
+            "title": "<strong>Velmor Velvet</strong>",
+            "text": "<p>100% Polyester Velvet<br/>300 gsm (Thick Fabric)</p><p>37 Colors</p><p>Shading Rate: 60%-70%</p><p>Usage: <strong>Curtains</strong></p><p>Velmor velvet curtains are perfect for creating <strong>a soft, luxurious </strong>with excellent drape and light control. Ideal for living rooms, bedrooms, dining rooms, and any home seeking a warm, elegant, hotel-style atmosphere.</p>",
+            "link_label": "",
+            "link": "https://luxdrape.com/products/velmor-velvet-booklet-24-colors"
+          }
+        },
+        "column_cGHHDE": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/sheer.png",
+            "title": "<strong>Auriel Semi Sheer</strong>",
+            "text": "<p>10% Acrylic 90% Polyester</p><p>90 gsm </p><p>9 Patterns</p><p>Shading Rate: 30%</p><p>Usage: <strong>Curtains/Cafe Curtains</strong></p><p>Semi-sheer curtains are perfect for spaces where you want <strong>soft daylight</strong>, <strong>gentle privacy</strong>, and a <strong>light, airy atmosphere</strong>. <br/><br/></p><p></p>",
+            "link_label": "",
+            "link": "https://luxdrape.com/products/auriel-sheer-booklet-9-colors"
+          }
+        }
+      },
+      "block_order": [
+        "column_8fmrcL",
+        "column_UjpKKx",
+        "column_Y86pfr",
+        "column_3ViYpT",
+        "column_eQ3BCn",
+        "column_cGHHDE"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Get Free Samples",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_cXVYW4": {
+      "type": "multirow",
+      "blocks": {
+        "row_U6bPFh": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/1W5A44554.jpg",
+            "caption": "",
+            "heading": "Linen – Natural and Breathable",
+            "text": "<p>Linen curtains offer a soft, natural drape that enhances the flow of natural light while providing a relaxed, organic texture. Made from flax fibers, linen is naturally breathable and moisture-resistant, making it ideal for creating a laid-back yet refined ambiance.</p><p><strong>Natural Texture:</strong> The slightly coarse texture creates a relaxed, organic aesthetic.</p><p><strong>Breathable and Moisture-Resistant:</strong> Linen naturally wicks moisture and allows air to circulate, keeping rooms comfortable.</p><p><strong>Softens Over Time:</strong> Linen fabric becomes softer with every wash, maintaining its charm for years.</p><p><strong>Casual Yet Elegant:</strong> The natural folds and drape of linen add understated elegance to any space.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_UqG8EG": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/QQ_20250317154549.png",
+            "caption": "",
+            "heading": "Velvet – Luxurious and Soft",
+            "text": "<p>Velvet curtains are known for their rich texture and luxurious appearance. The dense pile creates a soft, smooth feel while effectively blocking out light and noise. Ideal for adding warmth and sophistication to bedrooms and formal living areas.</p><p><strong>Key Features:</strong></p><p><strong>Luxurious Appearance:</strong> The rich texture and sheen of velvet elevate the aesthetic of any room.</p><p><strong>Light and Sound Blocking:</strong> The dense fabric effectively blocks out light and reduces noise.</p><p><strong>Soft to the Touch:</strong> Velvet’s smooth surface provides a soft, inviting feel.</p><p><strong>Excellent Thermal Insulation:</strong> Keeps rooms warm in winter and cool in summer.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_aFNBdQ": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/0_3.png",
+            "caption": "",
+            "heading": "Cotton – Soft and Versatile",
+            "text": "<p>Cotton curtains are lightweight and breathable, offering a soft and crisp texture. Cotton naturally resists wrinkles and is easy to care for, making it a versatile choice for both casual and formal interiors.</p><p><strong>Key Features:</strong></p><p><strong>Soft and Lightweight:</strong> Cotton offers a light and breathable feel, ideal for creating a relaxed atmosphere.</p><p><strong>Natural Texture:</strong> The smooth, matte finish works well with various interior styles.</p><p><strong>Hypoallergenic:</strong> Cotton is a natural fiber that is gentle on the skin, making it a great choice for allergy sufferers.</p><p><strong>Easy Maintenance:</strong> Machine washable and easy to care for.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_nFDTPY": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/0_3_3f843838-50e1-4f49-af6e-403cb25afaec.png",
+            "caption": "",
+            "heading": "Sheer – Light and Airy",
+            "text": "<p>Sheer curtains allow natural light to filter through while offering a soft and flowing drape. Their lightweight design creates a sense of openness, making them perfect for sunrooms and airy living spaces.</p><p><strong>Key Features:</strong></p><p><strong>Soft and Flowing:</strong> The lightweight design allows curtains to sway gently with the breeze.</p><p><strong>Natural Light Diffusion:</strong> Sheer fabric softens the incoming light, creating a warm and inviting glow.</p><p><strong>Layering-Friendly:</strong> Can be paired with heavier curtains for enhanced privacy and insulation.</p><p><strong>Modern and Minimalist:</strong> Ideal for contemporary spaces seeking a light and clean aesthetic.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_U6bPFh",
+        "row_UqG8EG",
+        "row_aFNBdQ",
+        "row_nFDTPY"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h2",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "scheme-9e9a9f47-733d-4bc9-8ece-88bbeb23fdfb",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_W4HGXi": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_R8fFhj": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Light Control</strong>",
+            "text": "<p>The fabric you choose will impact how much light enters your space.</p><p><strong>Sheer fabrics</strong> gently filter natural light, creating a soft and airy feel.</p><p><strong>Medium-weight fabrics</strong> like cotton provide moderate light control and privacy.</p><p><strong>Heavy fabrics</strong> such as velvet or lined linen offer maximum light-blocking for bedrooms or media rooms.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_VYBY6Q": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Privacy Level</strong>",
+            "text": "<p>Different fabrics provide varying levels of privacy.</p><p><strong>Sheer fabrics</strong> allow light to pass through but offer minimal privacy.</p><p><strong>Cotton and linen</strong> provide balanced privacy and light control.</p><p><strong>Blackout-lined velvet</strong> ensures complete privacy, perfect for bedrooms or street-facing windows.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_mhNYTL": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Fabric Weight and Drape</strong>",
+            "text": "<p>The weight of the fabric determines how the curtain will hang.</p><p><strong>Lightweight fabrics</strong> like sheer and cotton create a relaxed, flowing look.</p><p><strong>Medium-weight fabrics</strong> like linen offer a tailored but soft appearance.</p><p><strong>Heavy fabrics</strong> like velvet create a structured, elegant drape.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_R8fFhj",
+        "column_VYBY6Q",
+        "column_mhNYTL"
+      ],
+      "settings": {
+        "title": "If you're unsure which fabric fits your space, consider these key factors:",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_kBzDEz": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_UWkAiY": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Maintenance and Care</strong>",
+            "text": "<p>Each fabric requires different care methods.</p><p><strong>Cotton and linen</strong> are often machine washable for easy maintenance.</p><p><strong>Velvet</strong> and heavier fabrics may require dry cleaning to maintain their texture and color.</p><p><strong>Sheer fabrics</strong> are delicate and best suited for gentle hand washing or dry cleaning.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_wBXtmL": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Room Style and Aesthetic</strong>",
+            "text": "<p>The texture and finish of the fabric should complement your room's decor.</p><p><strong>Sheer fabrics</strong> suit minimalist and modern styles.</p><p><strong>Cotton and linen</strong> work well with casual and rustic interiors.</p><p><strong>Velvet</strong> adds a touch of luxury and sophistication to formal or traditional spaces.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_cHfxjX": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Insulation and Temperature Control</strong>",
+            "text": "<p>Curtains can improve your home’s energy efficiency by regulating temperature.</p><p><strong>Lined and heavier fabrics</strong> like velvet and lined cotton provide insulation, keeping rooms warmer in winter and cooler in summer.</p><p><strong>Sheer fabrics</strong> allow airflow, making them ideal for warmer climates.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_UWkAiY",
+        "column_wBXtmL",
+        "column_cHfxjX"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "collapsible_content_Pzf7LU": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_W8kMan": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I order fabric swatches?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes! We offer swatches so you can see and feel the fabric before making a decision.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cfgeDH": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is the best fabric for blackout?",
+            "icon": "check_mark",
+            "row_content": "<p>You can choose any of our window curtain fabrics (excluding sheer fabric) and add a blackout liner. This allows you to maintain the design and style of your selected curtain while gaining the light-blocking benefits of the liner.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_nkxaHB": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I measure my windows for custom curtains?",
+            "icon": "check_mark",
+            "row_content": "<p>Please refer to our <a href=\"/pages/drape-measuring-support\" title=\"Drape Measuring Support\">measurement guide</a></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_W8kMan",
+        "collapsible_row_cfgeDH",
+        "collapsible_row_nkxaHB"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "FAQ",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "image_banner_JdNVWH",
+    "multicolumn_gHwPFY",
+    "multirow_cXVYW4",
+    "multicolumn_W4HGXi",
+    "multicolumn_kBzDEz",
+    "main",
+    "collapsible_content_Pzf7LU"
+  ]
+}

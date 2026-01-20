@@ -1,0 +1,1241 @@
+{% doc %}
+  @prompt
+    Create an interactive product hotspot section.
+     Features:
+    
+     Allow admin to upload one background image.
+    
+    
+     Admin can add multiple hotspot markers on the image and position them manually.
+    
+    
+     Each hotspot can be linked to a specific product:
+    
+     Admin can upload product preview image.
+    
+    
+     Admin can set product title, description, price, and link to product page.
+    
+    
+    
+    
+     When a customer clicks on a hotspot:
+    
+     A popup modal appears with a slideshow-style display of the product information (preview image, name, price, and "View Details" button).
+    
+    
+     Customers can swipe/click through multiple marked products inside the same popup.
+    
+    
+    
+    
+     Design should be clean and modern: subtle round hotspot icons, smooth animations, and responsive behavior across desktop and mobile.
+    
+    
+     On mobile, the popup should be full width for clarity., please add a different background image for mobile screen so that I can setup different hotspots for mobile screen background image
+
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-hotspot-container-{{ ai_gen_id }} {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .ai-hotspot-image-wrapper-{{ ai_gen_id }} {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .ai-hotspot-image-{{ ai_gen_id }} {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .ai-hotspot-image-mobile-{{ ai_gen_id }} {
+    width: 100%;
+    height: auto;
+    display: none;
+  }
+
+  .ai-hotspot-placeholder-{{ ai_gen_id }} {
+    background-color: #f4f4f4;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .ai-hotspot-placeholder-{{ ai_gen_id }} svg {
+    width: 100%;
+    height: 100%;max-width: 300px;
+    max-height: 300px;
+  }
+
+  .ai-hotspot-empty-state-{{ ai_gen_id }} {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 20px;
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+    pointer-events: none;
+  }
+
+  .ai-hotspot-marker-{{ ai_gen_id }} {
+    position: absolute;
+    top: var(--hotspot-y);
+    left: var(--hotspot-x);
+    transform: translate(-50%, -50%);
+    z-index: 2;
+  }
+
+  .ai-hotspot-marker-mobile-{{ ai_gen_id }} {
+    position: absolute;
+    top: var(--hotspot-mobile-y);
+    left: var(--hotspot-mobile-x);
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    display: none;
+  }
+
+  .ai-hotspot-button-{{ ai_gen_id }} {
+    width: {{ block.settings.hotspot_size }}px;
+    height: {{ block.settings.hotspot_size }}px;
+    border-radius: 50%;
+    background-color: {{ block.settings.hotspot_color }};
+    border: 2px solid {{ block.settings.hotspot_border_color }};
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: {{ block.settings.hotspot_icon_color }};
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+  }
+
+  .ai-hotspot-button-{{ ai_gen_id }}:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  }
+
+  .ai-hotspot-button-{{ ai_gen_id }} svg {
+    width: calc({{ block.settings.hotspot_size }}px * 0.5);
+    height: calc({{ block.settings.hotspot_size }}px * 0.5);
+  }
+
+  .ai-hotspot-modal-{{ ai_gen_id }} {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+
+  .ai-hotspot-modal-{{ ai_gen_id }}.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .ai-hotspot-modal-content-{{ ai_gen_id }} {
+    background-color: {{ block.settings.modal_bg_color }};
+    border-radius: {{ block.settings.modal_border_radius }}px;
+    max-width: {{ block.settings.modal_width }}px;
+    width: 90%;
+    max-height: 80vh;
+    overflow: hidden;
+    position: relative;
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+  }
+
+  .ai-hotspot-modal-{{ ai_gen_id }}.active .ai-hotspot-modal-content-{{ ai_gen_id }} {
+    transform: translateY(0);
+  }
+
+  .ai-hotspot-modal-close-{{ ai_gen_id }} {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    color: {{ block.settings.modal_text_color }};
+    z-index: 10;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.9);
+  }
+
+  .ai-hotspot-modal-close-{{ ai_gen_id }}:hover {
+    background-color: rgba(255, 255, 255, 1);
+  }
+
+  .ai-hotspot-slideshow-{{ ai_gen_id }} {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .ai-hotspot-slide-{{ ai_gen_id }} {
+    display: none;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .ai-hotspot-slide-{{ ai_gen_id }}.active {
+    display: block;
+  }
+
+  .ai-hotspot-product-image-{{ ai_gen_id }} {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 20px;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .ai-hotspot-product-image-{{ ai_gen_id }} img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .ai-hotspot-product-placeholder-{{ ai_gen_id }} {
+    width: 100%;
+    height: 100%;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ai-hotspot-product-placeholder-{{ ai_gen_id }} svg {
+    width: 80px;
+    height: 80px;
+  }
+
+  .ai-hotspot-product-title-{{ ai_gen_id }} {
+    font-size: 24px;
+    font-weight:600;
+    margin: 0 0 10px;
+    color: {{ block.settings.modal_text_color }};
+  }
+
+  .ai-hotspot-product-description-{{ ai_gen_id }} {
+    font-size: 16px;
+    color: {{ block.settings.modal_text_color }};
+    margin: 0 0 15px;
+    opacity: 0.8;
+  }
+
+  .ai-hotspot-product-price-{{ ai_gen_id }} {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 20px;
+    color: {{ block.settings.modal_text_color }};
+  }
+
+  .ai-hotspot-product-button-{{ ai_gen_id }} {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: {{ block.settings.button_color }};
+    color: {{ block.settings.button_text_color }};
+    text-decoration: none;
+    border-radius: {{ block.settings.button_border_radius }}px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+  }
+
+  .ai-hotspot-product-button-{{ ai_gen_id }}:hover {
+    background-color: {{ block.settings.button_hover_color }};
+  }
+
+  .ai-hotspot-nav-{{ ai_gen_id }} {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    color: {{ block.settings.modal_text_color }};
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;}
+
+  .ai-hotspot-nav-{{ ai_gen_id }}:hover {
+    background-color: rgba(255, 255, 255, 1);
+  }
+
+  .ai-hotspot-nav-prev-{{ ai_gen_id }} {
+    left: 15px;
+  }
+
+  .ai-hotspot-nav-next-{{ ai_gen_id }} {
+    right: 15px;
+  }
+
+  .ai-hotspot-indicators-{{ ai_gen_id }} {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+
+  .ai-hotspot-indicator-{{ ai_gen_id }} {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .ai-hotspot-indicator-{{ ai_gen_id }}.active {
+    background-color: {{ block.settings.button_color }};
+  }
+
+  .ai-hotspot-empty-product-{{ ai_gen_id }} {
+    padding: 40px;
+    text-align: center;
+    color: #999;
+    font-style: italic;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-hotspot-image-{{ ai_gen_id }} {
+      display: none;
+    }
+
+    .ai-hotspot-image-mobile-{{ ai_gen_id }} {
+      display: block;
+    }
+
+    .ai-hotspot-marker-{{ ai_gen_id }} {
+      display: none;
+    }
+
+    .ai-hotspot-marker-mobile-{{ ai_gen_id }} {
+      display: block;
+    }
+
+    .ai-hotspot-modal-content-{{ ai_gen_id }} {
+      width: 95%;
+      max-width: none;
+      border-radius: 0;
+      max-height: 90vh;
+    }
+
+    .ai-hotspot-product-image-{{ ai_gen_id }} {
+      width: 150px;
+      height: 150px;
+    }
+
+    .ai-hotspot-slide-{{ ai_gen_id }} {
+      padding: 20px;
+    }
+
+    .ai-hotspot-button-{{ ai_gen_id }} {
+      width: calc({{ block.settings.hotspot_size }}px * 0.8);
+      height: calc({{ block.settings.hotspot_size }}px * 0.8);
+    }
+  }
+{% endstyle %}
+
+<product-hotspot-{{ ai_gen_id }}
+  class="ai-hotspot-container-{{ ai_gen_id }}"
+  {{ block.shopify_attributes }}
+>
+  <div class="ai-hotspot-image-wrapper-{{ ai_gen_id }}">
+    {% if block.settings.background_image or block.settings.mobile_background_image %}
+      {% if block.settings.background_image %}
+        <img
+          src="{{ block.settings.background_image | image_url: width: 2000 }}"
+          alt="{{ block.settings.background_image.alt | escape }}"
+          loading="lazy"
+          width="{{ block.settings.background_image.width }}"
+          height="{{ block.settings.background_image.height }}"
+          class="ai-hotspot-image-{{ ai_gen_id }}"
+        >
+      {% endif %}
+      
+      {% if block.settings.mobile_background_image %}
+        <img
+          src="{{ block.settings.mobile_background_image | image_url: width: 1000 }}"
+          alt="{{ block.settings.mobile_background_image.alt | escape }}"
+          loading="lazy"
+          width="{{ block.settings.mobile_background_image.width }}"
+          height="{{ block.settings.mobile_background_image.height }}"
+          class="ai-hotspot-image-mobile-{{ ai_gen_id }}"
+        >
+      {% endif %}
+    {% else %}
+      <div class="ai-hotspot-placeholder-{{ ai_gen_id }}">
+        {{ 'image' | placeholder_svg_tag }}<div class="ai-hotspot-empty-state-{{ ai_gen_id }}">
+          Upload background images to get started
+        </div>
+      </div>
+    {% endif %}
+
+    {% for i in (1..6) %}
+      {% liquid
+        assign enabled_key = 'hotspot_' | append: i | append: '_enabled'
+        assign x_key = 'hotspot_' | append: i | append: '_x'
+        assign y_key = 'hotspot_' | append: i | append: '_y'
+        assign mobile_x_key = 'hotspot_' | append: i | append: '_mobile_x'
+        assign mobile_y_key = 'hotspot_' | append: i | append: '_mobile_y'
+        assign image_key = 'hotspot_' | append: i | append: '_image'
+        assign title_key = 'hotspot_' | append: i | append: '_title'
+        assign description_key = 'hotspot_' | append: i | append: '_description'
+        assign price_key = 'hotspot_' | append: i | append: '_price'
+        assign link_key = 'hotspot_' | append: i | append: '_link'
+
+        assign enabled = block.settings[enabled_key]
+        assign x_pos = block.settings[x_key]
+        assign y_pos = block.settings[y_key]
+        assign mobile_x_pos = block.settings[mobile_x_key]
+        assign mobile_y_pos = block.settings[mobile_y_key]
+        assign product_image = block.settings[image_key]
+        assign product_title = block.settings[title_key]
+        assign product_description = block.settings[description_key]
+        assign product_price = block.settings[price_key]
+        assign product_link = block.settings[link_key]
+      %}
+
+      {% if enabled %}
+        <div
+          class="ai-hotspot-marker-{{ ai_gen_id }}"
+          style="--hotspot-x: {{ x_pos }}%; --hotspot-y: {{ y_pos }}%;"
+          data-hotspot="{{ i }}"
+          data-title="{{ product_title | escape }}"
+          data-description="{{ product_description | escape }}"
+          data-price="{{ product_price | escape }}"
+          data-link="{{ product_link | escape }}"
+          {% if product_image %}
+            data-image="{{ product_image | image_url: width: 400 }}"
+          {% endif %}
+        >
+          <button class="ai-hotspot-button-{{ ai_gen_id }}" aria-label="View product details">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+            </svg>
+          </button>
+        </div><div
+          class="ai-hotspot-marker-mobile-{{ ai_gen_id }}"
+          style="--hotspot-mobile-x: {{ mobile_x_pos }}%; --hotspot-mobile-y: {{ mobile_y_pos }}%;"
+          data-hotspot="{{ i }}"
+          data-title="{{ product_title | escape }}"
+          data-description="{{ product_description | escape }}"
+          data-price="{{ product_price | escape }}"
+          data-link="{{ product_link | escape }}"
+          {% if product_image %}
+            data-image="{{ product_image | image_url: width: 400 }}"
+          {% endif %}
+        >
+          <button class="ai-hotspot-button-{{ ai_gen_id }}" aria-label="View product details">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+            </svg>
+          </button>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <div class="ai-hotspot-modal-{{ ai_gen_id }}" id="ai-hotspot-modal-{{ ai_gen_id }}">
+    <div class="ai-hotspot-modal-content-{{ ai_gen_id }}">
+      <button class="ai-hotspot-modal-close-{{ ai_gen_id }}" aria-label="Close modal">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <button class="ai-hotspot-nav-{{ ai_gen_id }} ai-hotspot-nav-prev-{{ ai_gen_id }}" aria-label="Previous product">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+
+      <button class="ai-hotspot-nav-{{ ai_gen_id }} ai-hotspot-nav-next-{{ ai_gen_id }}" aria-label="Next product">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+
+      <div class="ai-hotspot-slideshow-{{ ai_gen_id }}" id="ai-hotspot-slideshow-{{ ai_gen_id }}">
+      </div>
+
+      <div class="ai-hotspot-indicators-{{ ai_gen_id }}" id="ai-hotspot-indicators-{{ ai_gen_id }}"></div>
+    </div>
+  </div>
+</product-hotspot-{{ ai_gen_id }}>
+
+<script>
+(function() {
+  class ProductHotspot{{ ai_gen_id }} extends HTMLElement {
+    constructor() {
+      super();
+      this.currentSlide = 0;
+      this.products = [];
+    }
+
+    connectedCallback() {
+      this.modal = this.querySelector('#ai-hotspot-modal-{{ ai_gen_id }}');
+      this.slideshow = this.querySelector('#ai-hotspot-slideshow-{{ ai_gen_id }}');
+      this.indicators = this.querySelector('#ai-hotspot-indicators-{{ ai_gen_id }}');
+      this.closeBtn = this.querySelector('.ai-hotspot-modal-close-{{ ai_gen_id }}');
+      this.prevBtn = this.querySelector('.ai-hotspot-nav-prev-{{ ai_gen_id }}');
+      this.nextBtn = this.querySelector('.ai-hotspot-nav-next-{{ ai_gen_id }}');
+
+      this.setupEventListeners();
+    }
+
+    setupEventListeners() {
+      const desktopHotspots = this.querySelectorAll('.ai-hotspot-marker-{{ ai_gen_id }}');
+      const mobileHotspots = this.querySelectorAll('.ai-hotspot-marker-mobile-{{ ai_gen_id }}');
+      [...desktopHotspots, ...mobileHotspots].forEach(hotspot => {
+        hotspot.addEventListener('click', () => {
+          this.openModal(hotspot);
+        });
+      });
+
+      this.closeBtn.addEventListener('click', () => {
+        this.closeModal();
+      });
+
+      this.prevBtn.addEventListener('click', () => {
+        this.previousSlide();
+      });
+
+      this.nextBtn.addEventListener('click', () => {
+        this.nextSlide();
+      });
+
+      this.modal.addEventListener('click', (e) => {
+        if (e.target === this.modal) {
+          this.closeModal();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (this.modal.classList.contains('active')) {
+          if (e.key === 'Escape') {
+            this.closeModal();
+          } else if (e.key === 'ArrowLeft') {
+            this.previousSlide();
+          } else if (e.key === 'ArrowRight') {
+            this.nextSlide();
+          }
+        }
+      });
+    }
+
+    openModal(clickedHotspot) {
+      this.products = [];
+      const isMobile = window.innerWidth <= 749;
+      const allHotspots = isMobile 
+        ? this.querySelectorAll('.ai-hotspot-marker-mobile-{{ ai_gen_id }}')
+        : this.querySelectorAll('.ai-hotspot-marker-{{ ai_gen_id }}');
+      
+      allHotspots.forEach(hotspot => {
+        const title = hotspot.dataset.title;
+        const description = hotspot.dataset.description;
+        const price = hotspot.dataset.price;
+        const link = hotspot.dataset.link;
+        const image = hotspot.dataset.image;
+
+        if (title || description || price) {
+          this.products.push({
+            title: title || 'Product',
+            description: description || '',
+            price: price || '',
+            link: link || '#',
+            image: image || null
+          });
+        }
+      });
+
+      if (this.products.length === 0) {
+        this.slideshow.innerHTML = '<div class="ai-hotspot-empty-product-{{ ai_gen_id }}">No products configured yet</div>';
+        this.indicators.innerHTML = '';
+        this.modal.classList.add('active');
+        return;
+      }
+
+      const clickedIndex = Array.from(allHotspots).indexOf(clickedHotspot);
+      this.currentSlide = Math.max(0, clickedIndex);
+
+      this.renderSlides();
+      this.renderIndicators();
+      this.showSlide(this.currentSlide);this.modal.classList.add('active');
+    }
+
+    closeModal() {
+      this.modal.classList.remove('active');
+    }
+
+    renderSlides() {
+      this.slideshow.innerHTML = this.products.map((product, index) => `
+        <div class="ai-hotspot-slide-{{ ai_gen_id }}" data-slide="${index}">
+          <div class="ai-hotspot-product-image-{{ ai_gen_id }}">
+            ${product.image ? 
+              `<img src="${product.image}" alt="${product.title}" loading="lazy">` :
+              `<div class="ai-hotspot-product-placeholder-{{ ai_gen_id }}"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+              </div>`
+            }
+          </div>
+          <h3 class="ai-hotspot-product-title-{{ ai_gen_id }}">${product.title}</h3>
+          ${product.description ? `<p class="ai-hotspot-product-description-{{ ai_gen_id }}">${product.description}</p>` : ''}
+          ${product.price ? `<div class="ai-hotspot-product-price-{{ ai_gen_id }}">${product.price}</div>` : ''}
+          <a href="${product.link}" class="ai-hotspot-product-button-{{ ai_gen_id }}">View Details</a>
+        </div>
+      `).join('');
+    }
+
+    renderIndicators() {
+      if (this.products.length <= 1) {
+        this.indicators.innerHTML = '';
+        return;
+      }
+
+      this.indicators.innerHTML = this.products.map((_, index) => 
+        `<button class="ai-hotspot-indicator-{{ ai_gen_id }}" data-slide="${index}" aria-label="Go to slide ${index + 1}"></button>`
+      ).join('');
+
+      this.indicators.querySelectorAll('.ai-hotspot-indicator-{{ ai_gen_id }}').forEach((indicator, index) => {
+        indicator.addEventListener('click', () => {
+          this.showSlide(index);
+        });
+      });
+    }
+
+    showSlide(index) {
+      this.currentSlide = index;
+
+      this.querySelectorAll('.ai-hotspot-slide-{{ ai_gen_id }}').forEach((slide, i) => {
+        slide.classList.toggle('active', i === index);
+      });
+
+      this.querySelectorAll('.ai-hotspot-indicator-{{ ai_gen_id }}').forEach((indicator, i) => {
+        indicator.classList.toggle('active', i === index);
+      });
+
+      this.prevBtn.style.display = this.products.length > 1 ? 'flex' : 'none';
+      this.nextBtn.style.display = this.products.length > 1 ? 'flex' : 'none';
+    }
+
+    previousSlide() {
+      const newIndex = this.currentSlide > 0 ? this.currentSlide - 1 : this.products.length - 1;
+      this.showSlide(newIndex);
+    }
+
+    nextSlide() {
+      const newIndex = this.currentSlide < this.products.length - 1 ? this.currentSlide + 1 : 0;
+      this.showSlide(newIndex);
+    }
+  }
+
+  customElements.define('product-hotspot-{{ ai_gen_id }}', ProductHotspot{{ ai_gen_id }});
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Product hotspots",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Background images"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Desktop background image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_background_image",
+      "label": "Mobile background image"
+    },
+    {
+      "type": "header",
+      "content": "Hotspot style"
+    },
+    {
+      "type": "range",
+      "id": "hotspot_size",
+      "min": 20,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "label": "Hotspot size",
+      "default": 40
+    },
+    {
+      "type": "color",
+      "id": "hotspot_color",
+      "label": "Hotspot background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "hotspot_border_color",
+      "label": "Hotspot border",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "hotspot_icon_color",
+      "label": "Hotspot icon",
+      "default": "#000000"
+    },
+    {
+      "type": "header",
+      "content": "Modal style"
+    },
+    {
+      "type": "range",
+      "id": "modal_width",
+      "min": 300,
+      "max": 600,
+      "step": 20,
+      "unit": "px",
+      "label": "Modal width",
+      "default": 500
+    },
+    {
+      "type": "range",
+      "id": "modal_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Modal border radius",
+      "default": 12
+    },
+    {
+      "type": "color",
+      "id": "modal_bg_color",
+      "label": "Modal background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "modal_text_color",
+      "label": "Modal text",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button background",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_color",
+      "label": "Button hover",
+      "default": "#333333"
+    },
+    {
+      "type": "range",
+      "id": "button_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Button border radius",
+      "default": 6
+    },
+    {
+      "type": "header",
+      "content": "Hotspot 1"
+    },
+    {
+      "type": "checkbox",
+      "id": "hotspot_1_enabled",
+      "label": "Enable hotspot 1",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "hotspot_1_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop horizontal position",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "hotspot_1_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop vertical position",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "hotspot_1_mobile_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile horizontal position",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "hotspot_1_mobile_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile vertical position",
+      "default": 25
+    },
+    {
+      "type": "image_picker",
+      "id": "hotspot_1_image",
+      "label": "Product image"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_1_title",
+      "label": "Product title",
+      "default": "Product Name"
+    },
+    {
+      "type": "textarea",
+      "id": "hotspot_1_description",
+      "label": "Product description",
+      "default": "Product description goes here"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_1_price",
+      "label": "Product price",
+      "default": "$99.00"
+    },
+    {
+      "type": "url",
+      "id": "hotspot_1_link",
+      "label": "Product link"
+    },
+    {
+      "type": "header",
+      "content": "Hotspot 2"
+    },
+    {
+      "type": "checkbox",
+      "id": "hotspot_2_enabled",
+      "label": "Enable hotspot 2"
+    },
+    {
+      "type": "range",
+      "id": "hotspot_2_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop horizontal position",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "hotspot_2_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop vertical position",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "hotspot_2_mobile_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile horizontal position",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "hotspot_2_mobile_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile vertical position",
+      "default": 50
+    },
+    {
+      "type": "image_picker",
+      "id": "hotspot_2_image",
+      "label": "Product image"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_2_title",
+      "label": "Product title"
+    },
+    {
+      "type": "textarea",
+      "id": "hotspot_2_description",
+      "label": "Product description"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_2_price",
+      "label": "Product price"
+    },
+    {
+      "type": "url",
+      "id": "hotspot_2_link",
+      "label": "Product link"
+    },
+    {
+      "type": "header",
+      "content": "Hotspot 3"
+    },
+    {
+      "type": "checkbox",
+      "id": "hotspot_3_enabled",
+      "label": "Enable hotspot 3"
+    },
+    {
+      "type": "range",
+      "id": "hotspot_3_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop horizontal position",
+      "default": 75
+    },
+    {
+      "type": "range",
+      "id": "hotspot_3_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop vertical position",
+      "default": 75
+    },
+    {
+      "type": "range",
+      "id": "hotspot_3_mobile_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile horizontal position",
+      "default": 75
+    },
+    {
+      "type": "range",
+      "id": "hotspot_3_mobile_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile vertical position",
+      "default": 75
+    },
+    {
+      "type": "image_picker",
+      "id": "hotspot_3_image",
+      "label": "Product image"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_3_title",
+      "label": "Product title"
+    },
+    {
+      "type": "textarea",
+      "id": "hotspot_3_description",
+      "label": "Product description"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_3_price",
+      "label": "Product price"
+    },
+    {
+      "type": "url",
+      "id": "hotspot_3_link",
+      "label": "Product link"
+    },
+    {
+      "type": "header",
+      "content": "Hotspot 4"
+    },
+    {
+      "type": "checkbox",
+      "id": "hotspot_4_enabled",
+      "label": "Enable hotspot 4"
+    },
+    {
+      "type": "range",
+      "id": "hotspot_4_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop horizontal position",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "hotspot_4_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop vertical position",
+      "default": 70
+    },
+    {
+      "type": "range",
+      "id": "hotspot_4_mobile_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile horizontal position",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "hotspot_4_mobile_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile vertical position",
+      "default": 70
+    },
+    {
+      "type": "image_picker",
+      "id": "hotspot_4_image",
+      "label": "Product image"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_4_title",
+      "label": "Product title"
+    },
+    {
+      "type": "textarea",
+      "id": "hotspot_4_description",
+      "label": "Product description"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_4_price",
+      "label": "Product price"
+    },
+    {
+      "type": "url",
+      "id": "hotspot_4_link",
+      "label": "Product link"
+    },
+    {
+      "type": "header",
+      "content": "Hotspot 5"
+    },
+    {
+      "type": "checkbox",
+      "id": "hotspot_5_enabled",
+      "label": "Enable hotspot 5"
+    },
+    {
+      "type": "range",
+      "id": "hotspot_5_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop horizontal position",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "hotspot_5_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop vertical position",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "hotspot_5_mobile_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile horizontal position",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "hotspot_5_mobile_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile vertical position",
+      "default": 30
+    },
+    {
+      "type": "image_picker",
+      "id": "hotspot_5_image",
+      "label": "Product image"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_5_title",
+      "label": "Product title"
+    },
+    {
+      "type": "textarea",
+      "id": "hotspot_5_description",
+      "label": "Product description"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_5_price",
+      "label": "Product price"
+    },
+    {
+      "type": "url",
+      "id": "hotspot_5_link",
+      "label": "Product link"
+    },
+    {
+      "type": "header",
+      "content": "Hotspot 6"
+    },
+    {
+      "type": "checkbox",
+      "id": "hotspot_6_enabled",
+      "label": "Enable hotspot 6"
+    },
+    {
+      "type": "range",
+      "id": "hotspot_6_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop horizontal position",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "hotspot_6_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Desktop vertical position",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "hotspot_6_mobile_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile horizontal position",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "hotspot_6_mobile_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Mobile vertical position",
+      "default": 20
+    },
+    {
+      "type": "image_picker",
+      "id": "hotspot_6_image",
+      "label": "Product image"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_6_title",
+      "label": "Product title"
+    },
+    {
+      "type": "textarea",
+      "id": "hotspot_6_description",
+      "label": "Product description"
+    },
+    {
+      "type": "text",
+      "id": "hotspot_6_price",
+      "label": "Product price"
+    },
+    {
+      "type": "url",
+      "id": "hotspot_6_link",
+      "label": "Product link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product hotspots"
+    }
+  ]
+}
+{% endschema %}

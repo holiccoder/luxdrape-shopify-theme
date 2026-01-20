@@ -1,0 +1,28 @@
+<div class="gpo-ov-wrapper horizontal" style="overflow-y: unset; height: auto;">
+  {% for item in dropdown %}
+    {% assign swatch_image = item.image.value %}
+    {% assign swatch_title = item.title %}
+    {% assign swatch_price = item.price %}
+    <div class="gpo-swatches image-swatches gpo-ov-item">
+      <input
+        type="radio"
+        value="{{ swatch_title }}"
+        name="{{ title }}"
+      >
+      <label>
+        <span class="gpo-swatch-inner">
+          <img
+            class="gpo-swatch"
+            src="{{ swatch_image | image_url: width: 108, height:108 }}"
+            loading="lazy"
+            width="108"
+            height="108"
+            data-option="{{ title }}"
+            data-title="{{ swatch_title }}"
+            data-price="{{ swatch_price }}"
+          >
+        </span>
+      </label>
+    </div>
+  {% endfor %}
+</div>

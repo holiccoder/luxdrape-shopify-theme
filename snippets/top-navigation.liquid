@@ -1,0 +1,87 @@
+{% assign top_menu = localization.market.metafields.custom.top_menu.value %}
+
+{% for top in top_menu %}
+  {% if top.title == 'swatches' %}
+    {% assign swatches_dropdown = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'measurement guide' %}
+    {% assign measurement_guide_dropdown = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'installation guide' %}
+    {% assign installation_guide_dropdown = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'fabric guide' %}
+    {% assign fabric_guide_dropdown = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'header style' %}
+    {% assign header_style_dropdown = top.dropdown.value %}
+  {% endif %}
+{% endfor %}
+
+<div class="top-navigation">
+  <div class="top-navigation-container">
+    <div class="navigation-wrapper">
+      <div class="logo">
+        <div class="header__heading">
+          <a href="{{ routes.root_url }}" class="header__heading-link link link--text focus-inset">
+            {%- if settings.logo != blank -%}
+              <div class="header__heading-logo-wrapper">
+                {%- assign logo_alt = settings.logo.alt | default: shop.name | escape -%}
+                {%- assign logo_height = settings.logo_width | divided_by: settings.logo.aspect_ratio -%}
+                {% capture sizes %}(max-width: {{ settings.logo_width | times: 2 }}px) 50vw, {{ settings.logo_width }}px{% endcapture %}
+                {% capture widths %}{{ settings.logo_width }}, {{ settings.logo_width | times: 1.5 | round }}, {{ settings.logo_width | times: 2 }}{% endcapture %}
+                {{
+                  settings.logo
+                  | image_url: width: 600
+                  | image_tag:
+                    class: 'header__heading-logo motion-reduce',
+                    widths: widths,
+                    height: logo_height,
+                    width: settings.logo_width,
+                    alt: logo_alt,
+                    sizes: sizes,
+                    preload: true
+                }}
+              </div>
+            {%- else -%}
+              <span class="h2">{{ shop.name }}</span>
+            {%- endif -%}
+          </a>
+        </div>
+      </div>
+      <ul class="top-nav">
+        <li class="menu-item">
+          <a href="https://luxdrape.com/collections/fabric-booklets"><span class="menu-link">Swatches</span>
+            {% render 'swatches-dropdown', swatches: swatches_dropdown %}
+          </a>  
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/pages/measurment-support" class="menu-link">Measurement Guide</a>
+          {% render 'measurement-guide', dropdown: measurement_guide_dropdown %}
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/pages/installation-guide" class="menu-link">Installation Guide</a>
+          {% render 'installation-guide', dropdown: installation_guide_dropdown %}
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/pages/fabric-introduction" class="menu-link">Fabric Guide</a>
+          {% render 'fabric-guide', dropdown: fabric_guide_dropdown %}
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/pages/header-style"><span class="menu-link">Header Style</span>
+            {% render 'header-style', dropdown: header_style_dropdown %}
+            </a>
+        </li>
+        <li class="menu-item">
+          <a href="#" class="menu-link">Support</a>
+          {% render 'support' %}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+

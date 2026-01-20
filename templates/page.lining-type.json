@@ -1,0 +1,405 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_7dpTcd": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_dXrb9G": {
+          "type": "heading",
+          "settings": {
+            "heading": "Guide to Curtain Linings",
+            "heading_size": "h1"
+          }
+        },
+        "text_UYL7Fm": {
+          "type": "text",
+          "settings": {
+            "text": "A curtain lining is an additional layer of fabric attached to your curtains, enhancing both their durability and appearance. Adding a lining can improve light control, insulation, and the overall drape of your curtains.At LuxDrape, we offer 6<strong> types of linings</strong> to suit different needs, with the flexibility to explore more options upon request. You can also order <strong>lining samples</strong> to see and feel the quality firsthand.Explore our available linings on the<strong> Swatches</strong> page.",
+            "text_style": "body"
+          }
+        },
+        "buttons_aVVWF9": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Linings swatches",
+            "button_link_1": "shopify://products/echo-blackout-coated-fabric-booklet-6-level-shades",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_dXrb9G",
+        "text_UYL7Fm",
+        "buttons_aVVWF9"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/4DAB96F98CBEFED5F98C4ABC5E9D71F0.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": true
+      }
+    },
+    "rich_text_Q68w6Y": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_tftCfD": {
+          "type": "heading",
+          "settings": {
+            "heading": "Guide to Curtain Linings",
+            "heading_size": "h1"
+          }
+        },
+        "text_tV9QTz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A curtain lining is an additional layer of fabric attached to your curtains, enhancing both their durability and appearance. Adding a lining can improve light control, insulation, and the overall drape of your curtains.</p><p>At LuxDrape, we offer 6<strong> types of linings</strong> to suit different needs, with the flexibility to explore more options upon request. You can also order <strong>lining samples</strong> to see and feel the quality firsthand.</p><p>Explore our available linings on the<strong> Swatches</strong> page.</p>"
+          }
+        },
+        "button_jdG9pk": {
+          "type": "button",
+          "settings": {
+            "button_label": "Linings swatches",
+            "button_link": "shopify://products/echo-blackout-coated-fabric-booklet-6-level-shades",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_tftCfD",
+        "text_tV9QTz",
+        "button_jdG9pk"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_jMrbaH": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_FTJAwt": {
+          "type": "heading",
+          "settings": {
+            "heading": "Soft Shade",
+            "heading_size": "h1"
+          }
+        },
+        "text_aAmdfG": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Shading Rate:</strong> 60%–80%</p><p><strong>Material:</strong> 90gsm Microfiber, White<br/>Lightweight and soft, Soft Shade offers moderate light control while maintaining a bright, airy feel—perfect for living rooms and kitchens.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_ziQACx": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_FTJAwt",
+        "text_aAmdfG",
+        "button_ziQACx"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/SoftShadeWhite.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_8TMtxC": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_PfKGqC": {
+          "type": "heading",
+          "settings": {
+            "heading": "Light Dim",
+            "heading_size": "h1"
+          }
+        },
+        "text_cDqbpF": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Shading Rate:</strong> 70%–85%</p><p><strong>Material:</strong> 117gsm Cotton, White<br/>Provides gentle light filtering with a natural cotton finish, creating a cozy and relaxed ambiance.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_hxyxDA": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_PfKGqC",
+        "text_cDqbpF",
+        "button_hxyxDA"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/SoftShadeWhite.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_d8eUX4": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_pW83JA": {
+          "type": "heading",
+          "settings": {
+            "heading": "Deep Dim",
+            "heading_size": "h1"
+          }
+        },
+        "text_mmymmU": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Shading Rate:</strong> 75%–90%</p><p><strong>Material:</strong> 140gsm Polyester, White<br/>Balances privacy and light control, offering a darker environment without completely blocking natural light.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_T6CwGQ": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_pW83JA",
+        "text_mmymmU",
+        "button_T6CwGQ"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/SoftShadeWhite.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_VQRCzD": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_AqetD8": {
+          "type": "heading",
+          "settings": {
+            "heading": "Enhanced Dark",
+            "heading_size": "h1"
+          }
+        },
+        "text_R7AbGT": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Shading Rate:</strong> 90%–95%</p><p><strong>Material:</strong> 220gsm Triple Weave Polyester, Greyish White<br/>Blocks most light for better privacy and comfort, ideal for bedrooms and media rooms.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_KfeMfY": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_AqetD8",
+        "text_R7AbGT",
+        "button_KfeMfY"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/GrayishWhite.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_Xy7GRP": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_DHVWFW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Complete Block",
+            "heading_size": "h1"
+          }
+        },
+        "text_WawUrX": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Shading Rate:</strong> 100%</p><p><strong>Material:</strong> 150gsm Microfiber, 2-Pass Coated, Greyish White<br/>Effectively blocks out all light, ensuring a dark and restful atmosphere for undisturbed sleep.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_eHY74V": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_DHVWFW",
+        "text_WawUrX",
+        "button_eHY74V"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/GrayishWhite.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_KG3dYU": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_LVapgV": {
+          "type": "heading",
+          "settings": {
+            "heading": "Thermal Shield",
+            "heading_size": "h1"
+          }
+        },
+        "text_xxgwfM": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Shading Rate:</strong> 100%</p><p><strong>Material:</strong> 250gsm Microfiber, 3-Pass Coated, White<br/>Combines complete blackout with enhanced insulation, maintaining room temperature while reducing noise.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_HprrK3": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_LVapgV",
+        "text_xxgwfM",
+        "button_HprrK3"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/SoftShadeWhite.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_7dpTcd",
+    "rich_text_Q68w6Y",
+    "image_with_text_jMrbaH",
+    "image_with_text_8TMtxC",
+    "image_with_text_d8eUX4",
+    "image_with_text_VQRCzD",
+    "image_with_text_Xy7GRP",
+    "image_with_text_KG3dYU"
+  ]
+}

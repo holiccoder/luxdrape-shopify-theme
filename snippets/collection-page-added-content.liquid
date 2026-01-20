@@ -1,0 +1,11 @@
+<div class="collection-added-content">
+     {% comment %} {% assign collection_image_content_section_array = collection.metafields.custom.collection_title_and_description.value %}
+     {% assign collection_bullets = collection.metafields.custom.collection_bullets.value %}
+
+     {% for item in collection_image_and_content_section %}
+         {% render 'image-and-content', collection_image_and_content_section:item, collection_image:item.image.value %}
+     {% endfor %} {% endcomment %}
+
+     this is collection page added content!
+     
+</div>

@@ -1,0 +1,362 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_RfqCee": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_kmeahy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Drapery Measurement Guide",
+            "heading_size": "h1"
+          }
+        },
+        "text_K7X7WA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Streamline your curtain measurement process with our Measurement Guide, a guide created to walk you through each step seamlessly for a stress-free experience.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_kmeahy",
+        "text_K7X7WA"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_pGhMV7": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_MnbCxQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Step 1: Measure Your Window/Door",
+            "heading_size": "h2"
+          }
+        },
+        "text_mGPRjK": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Install the Rod or Track</strong> <em>(Recommended)</em></p><p>We recommend mounting the rod or track <strong>as close to the ceiling as possible</strong> to create the illusion of a taller room.</p><p>The rod should extend <strong>6-15 inches</strong> beyond the window frame on each side to minimize light gaps and allow enough space for curtain stacking.</p><p><strong>This is a suggested guideline — you can adjust the height and width based on your room’s design.</strong></p><p><strong>Measure the Rod/Track Width</strong></p><p>Measure the total width of the rod or track (including the extra 6-15 inches on both sides).</p><p>If you haven't installed a rod or track yet, measure the window width and add the extra space on both sides to estimate the final rod/track width.</p><p><strong>This measurement will be required when entering product details at checkout.</strong></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MnbCxQ",
+        "text_mGPRjK"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/1_6a5c0ab2-5637-4466-b0c2-e708a25f82a7.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_6X9Gmw": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_7qEepp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Step 2: Calculate Panel Width",
+            "heading_size": "h2"
+          }
+        },
+        "text_VAqGWh": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li><strong>Flat Top Styles</strong> <em>(Grommet, Rod Pocket, Back Tab, Tab Top, Flat Panel)</em><br/>Panel Width = (Rod/Track Width <em><strong>× Fullness</strong></em>) ÷ Panel Quantity</li><li><strong>Pleated Top Styles</strong> <em>(Pinch Pleat, Euro Pleat – Double/Triple)</em><br/>Panel Width = Rod/Track Width ÷ Panel Quantity</li><li><strong>Ripple Fold:</strong><br/>Panel Width = Rod/Track Width ÷ Panel Quantity (<em>The bottom panel width will be    approximately 2.1x the top width when hanging</em>)</li></ul><p><strong>You will need to enter the exact rod/track width and fullness preference when placing your order.</strong></p><p>If you are unsure about the header style, please consult our <a href=\"/pages/header-style\" target=\"_blank\" title=\"Drapery Header Style\">Header Style Guide</a> to select your preferred header style.</p><p></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_7qEepp",
+        "text_VAqGWh"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/01_f4950f4b-201e-448c-abe0-8b0a5fadae90.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_JFpxeM": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_VwHYKM": {
+          "type": "heading",
+          "settings": {
+            "heading": "Step 3: Determine the Curtain Length",
+            "heading_size": "h2"
+          }
+        },
+        "text_tRqbhW": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li><strong>Flat Top Styles</strong> <em>(Grommet, Rod Pocket, Back Tab)</em><br/>Length = Top of rod to floor + top and bottom allowance</li><li><strong>Pleated Top Styles</strong> <em>(Pinch Pleat, Euro Pleat – Double/Triple)</em><br/>Length = Top of pleat to floor + bottom allowance</li><li><strong>Ripple Fold:</strong><br/>Length = Bottom of track to floor + bottom allowance</li></ul><p><strong> Bottom Options:</strong></p><p><strong>Above the Floor:</strong> Clean and practical, prevents dust buildup.</p><p><strong>Kiss the Floor:</strong> Just touching the floor for a tailored, polished look.</p><p><strong>Puddling:</strong> 2-4 inches of fabric pooling on the floor for a luxurious, dramatic effect (best for decorative use).</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_VwHYKM",
+        "text_tRqbhW"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/4.2-01_ee74784d-5865-46b8-ba13-2de66f6703db.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_4aAWkY": {
+      "type": "rich-text",
+      "blocks": {
+        "text_gMePww": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Key Terms</h1>"
+          }
+        },
+        "text_Xpyicd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you have questions about the tutorial, this supplementary explanation may help.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_gMePww",
+        "text_Xpyicd"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_pdXT7k": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_kzKXpd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1_d11a0bd2-1628-4427-8afb-c36093bf3c3f.png",
+            "title": "<strong>Fullness Levels:</strong>",
+            "text": "<p><strong>1.0x Fullness</strong> – Flat and minimal gathering (<strong>Not recommended</strong>).</p><p><strong>1.5x Fullness</strong> – Light gathering; suitable for decorative panels that are rarely opened.</p><p><strong>2.0x Fullness</strong> – Balanced and tailored; creates soft waves and pleats (<strong>Recommended for most styles</strong>).</p><p><strong>2.5x Fullness</strong> – Lush and dramatic; ideal for sheer or decorative curtains.</p><p><strong>Example:</strong></p><p>A 42-inch wide panel to cover a 42-inch window = <strong>1.0x fullness</strong> → Flat look</p><p>An 84-inch wide panel to cover a 42-inch window = <strong>2.0x fullness</strong> → Pleated and stylish look</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_YkECKc": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Which Header Styles Require Fullness?</strong>",
+            "text": "<p><strong>Soft Top and Grommet Style</strong></p><p>You need to select the desired fullness when ordering these styles to create a tailored look.</p><p><em>If you are unsure about the header style, please consult our </em><a href=\"/pages/header-style\" target=\"_blank\" title=\"Drapery Header Style\"><em>Header Style Guide</em></a><em> to select your preferred header style.</em></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_UFYeyQ": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Header Styles with Built-In Fullness</strong>",
+            "text": "<p><strong>Pleated Styles and Ripple Fold Style</strong></p><p>These styles are crafted with permanent pleats using <strong>200%–230% fabric width</strong> — no need to adjust fullness manually.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_kzKXpd",
+        "column_YkECKc",
+        "column_UFYeyQ"
+      ],
+      "settings": {
+        "title": "Fullness Explained",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_pF4NTL": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_E4JyXF": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Above_Floor.png",
+            "title": "Above the Floor",
+            "text": "<p>Hangs just above the floor for a clean, crisp look.</p><p>Easy to maintain — less likely to collect dust, fur, or debris.</p><p>Ideal for high-traffic areas and busy households.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_qczYYG": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Kiss_Floor.png",
+            "title": "Kiss the Floor",
+            "text": "<p>The curtain gently touches the floor for a polished, tailored finish.</p><p>Creates a smooth, streamlined effect without excess fabric.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_gkU6r4": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Pudding.png",
+            "title": "Puddling",
+            "text": "<p>Extra 2–4 inches of fabric resting on the floor, creating a soft, draped effect.</p><p>Not recommended for high-traffic areas as it can collect dust easily.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_E4JyXF",
+        "column_qczYYG",
+        "column_gkU6r4"
+      ],
+      "settings": {
+        "title": "\"Bottom Allowance\" Explained",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_aCXzjf": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_zLDt9t": {
+          "type": "heading",
+          "settings": {
+            "heading": "What If Your Curtains Exceed the Maximum Size?",
+            "heading_size": "h2"
+          }
+        },
+        "text_iAmhfR": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our fabric samples indicate the maximum available length. If your measured curtain size exceeds this limit, here’s how we handle it:</p><p><strong>Fabric Roll Width</strong></p><p>Our standard fabric roll width is typically <strong>110 inches</strong>. This determines the maximum width for a single panel without additional adjustments.</p><p><strong>Rotation</strong></p><p>For curtain lengths over <strong>104 inches</strong>, the fabric may be rotated to accommodate extra length.</p><p><strong>Splicing</strong></p><p>If both the width and length exceed <strong>104 inches</strong>, two fabric panels will be carefully joined together.</p><p>Visible seams may be present, but they will be sewn neatly for a seamless and polished look.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_JYMnWk": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_zLDt9t",
+        "text_iAmhfR",
+        "button_JYMnWk"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/1-01_38f08cff-4b5a-493c-9ee7-a19f556b669a.png",
+        "height": "small",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_RfqCee",
+    "image_with_text_pGhMV7",
+    "image_with_text_6X9Gmw",
+    "image_with_text_JFpxeM",
+    "rich_text_4aAWkY",
+    "multicolumn_pdXT7k",
+    "multicolumn_pF4NTL",
+    "image_with_text_aCXzjf"
+  ]
+}

@@ -1,0 +1,92 @@
+{% comment %}
+  Renders a megamenu for the header.
+
+  Usage:
+  {% render 'header-mega-menu' %}
+{% endcomment %}
+
+<nav class="header__inline-menu">
+  <ul class="list-menu list-menu--inline" role="list">
+    <li>
+      <header-menu>
+        <details id="Details-HeaderMenu-1">
+          <summary
+            id="HeaderMenu-home"
+            class="header__menu-item list-menu__item link focus-inset"
+            role="button"
+            aria-expanded="false"
+            aria-controls="HeaderMenu-MenuList-1"
+          >
+            <span class="header__active-menu-item">Home</span>
+            <svg class="icon icon-caret" viewBox="0 0 10 6">
+              <path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path>
+            </svg>
+          </summary>
+          <ul
+            id="HeaderMenu-MenuList-1"
+            class="header__submenu list-menu list-menu--disclosure color-scheme-1 gradient caption-large motion-reduce global-settings-popup"
+            role="list"
+            tabindex="-1"
+          >
+            <li>
+              <a
+                id="HeaderMenu-home-home1"
+                href="/"
+                class="header__menu-item list-menu__item link link--text focus-inset caption-large list-menu__item--active"
+                aria-current="page"
+              >
+                home1
+              </a>
+            </li>
+            <li>
+              <a
+                id="HeaderMenu-home-home2"
+                href="/"
+                class="header__menu-item list-menu__item link link--text focus-inset caption-large list-menu__item--active"
+                aria-current="page"
+              >
+                home2
+              </a>
+            </li>
+          </ul>
+        </details>
+      </header-menu>
+    </li>
+    <li>
+      <a
+        id="HeaderMenu-custom-drapes-curtains"
+        href="/collections/all"
+        class="header__menu-item list-menu__item link link--text focus-inset"
+      >
+        <span>Custom Drapes &amp; Curtains</span>
+      </a>
+    </li>
+    <li>
+      <a
+        id="HeaderMenu-custom-shades"
+        href="/collections/custom-shade"
+        class="header__menu-item list-menu__item link link--text focus-inset"
+      >
+        <span>Custom Shades</span>
+      </a>
+    </li>
+    <li>
+      <a
+        id="HeaderMenu-contact"
+        href="/pages/contact"
+        class="header__menu-item list-menu__item link link--text focus-inset"
+      >
+        <span>Contact</span>
+      </a>
+    </li>
+    <li>
+      <a
+        id="HeaderMenu-measurements-tool"
+        href="/pages/drape-measuring-support"
+        class="header__menu-item list-menu__item link link--text focus-inset"
+      >
+        <span>Measurements Tool</span>
+      </a>
+    </li>
+  </ul>
+</nav>

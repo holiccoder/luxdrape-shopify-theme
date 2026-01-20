@@ -1,0 +1,110 @@
+<div style="width:100%;">
+<h2 style="margin-top:2.5rem; margin-bottom:2.5rem; size:calc(var(--font-heading-scale) * 3rem));">Two Mounting Types</h2>
+
+  <div class="mounting-types">
+    <!-- Inside Mount -->
+    <div class="mounting-type">
+      <img src="https://neutralcurtains.com/cdn/shop/files/inside-1.png?v=1743995041&width=1080" alt="Inside Mount" width="500" height="500">
+      <ul>
+        <li>Order Width = Actual Inside Window Width</li>
+        <li>Order Height = Inside Window Height</li>
+        <li>Recommended window frame depth: 2 inches.</li>
+        <li>Subtract 3/8 inches on each side.</li>
+        <li>If the width has a 1/16" or 1/32" increment, round it down to the nearest 1/8".</li>
+      </ul>
+      <a href="https://luxdrape.com/pages/shade-measurement-tool" class="measure-btn">Measuring</a>
+    </div>
+
+    <!-- Outside Mount -->
+    <div class="mounting-type">
+      <img src="https://neutralcurtains.com/cdn/shop/files/outside-2_e19c0f79-d2f1-4c58-832c-ade541a09d1a.png?v=1744954403&width=1080" width="500" height="500" alt="Outside Mount">
+      <ul>
+        <li>A taller appearance.</li>
+        <li>Outside window frame.</li>
+        <li>No minimum depth requirement.</li>
+        <li>Ordered Width = Outside Headrail Width</li>
+        <li>Please add 4 to 6 inches to the measured width of the sash to avoid light gaps.</li>
+        <li>For height, add 4 inches to the measurement.</li>
+      </ul>
+      <a href="https://luxdrape.com/pages/shade-measurement-tool" class="measure-btn">Measuring</a>
+    </div>
+  </div>
+</div>  
+
+<style>
+ .mounting-types {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .mounting-type {
+    background-color: #fff;
+    flex: 1 1 400px;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  .mounting-type img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 20px;
+  }
+
+  .mounting-type h3 {
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 10px;
+  }
+
+  .mounting-type ul {
+    list-style: none;
+    padding-left: 20px;
+  }
+
+  .mounting-type ul li {
+    position: relative;
+    margin-bottom: 8px;
+    line-height: 1.5;
+  }
+
+  .mounting-type ul li::before {
+    content: "•";
+    position: absolute;
+    left: -15px;
+    color: #a28b67;
+  }
+
+  .measure-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    border: 1px solid #333;
+    background: transparent;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+
+a.measure-btn {
+   text-decoration:none;
+   color:#333;
+}
+
+  .measure-btn:hover {
+    background: #333;
+    color: #fff;
+  }
+
+  @media (max-width: 768px) {
+    .mounting-types {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+</style>

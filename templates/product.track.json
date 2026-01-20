@@ -1,0 +1,192 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "square"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "avada_boost_sales_trust_badge_app_badge_v2_block_xHnULt": {
+          "type": "shopify://apps/avada-boost-sales-trust-badge/blocks/app-badge-v2-block/45454b7f-f6a7-4852-b770-8e0c3992a226",
+          "settings": {
+            "badge_id": "AVD-73132246"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "avada_boost_sales_trust_badge_app_badge_v2_block_xHnULt",
+        "description",
+        "share"
+      ],
+      "custom_css": [
+        "h1 {font-size: 30px !important;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "multirow_M8FyQ9": {
+      "type": "multirow",
+      "blocks": {
+        "row_hxePFb": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/single.png",
+            "caption": "",
+            "heading": "Single Ceiling Mount Track",
+            "text": "<ul><li>Number of Tracks: 1</li><li>Curtain Layers: 1 (single curtain）</li><li>Light Control: Basic</li><li>Space Usage: Minimal</li><li>Style: Clean, Minimalist</li><li>Best For: Simple setups</li></ul>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_h6bUhk": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/double.png",
+            "caption": "",
+            "heading": "Double Ceiling Mount Track",
+            "text": "<ul><li>Number of Tracks: <strong>2 </strong>(You need to order two tracks, please update the quantity just above the “<strong>Add to Cart</strong>” button.)</li><li>Curtain Layers: 2 (sheer+ blackout）</li><li>Light Control: Flexible (day/night adjustment)</li><li>Space Usage: Slightly more space</li><li>Style: Layered, Elegant</li><li>Best For: Luxury designs, bedrooms, hotels</li></ul>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_hxePFb",
+        "row_h6bUhk"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_description_AdwKhw": {
+      "type": "product-description",
+      "custom_css": [
+        "#product-description-section {background-color: #f8f7f6;}"
+      ],
+      "settings": {
+        "custom_text": "Welcome to my section"
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "174096849476c8ba6d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_cLLTTM": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_cLLTTM"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "multirow_M8FyQ9",
+    "product_description_AdwKhw",
+    "related-products",
+    "174096849476c8ba6d"
+  ]
+}

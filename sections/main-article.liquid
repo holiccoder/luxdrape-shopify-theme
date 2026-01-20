@@ -1,0 +1,482 @@
+{{ 'section-blog-post.css' | asset_url | stylesheet_tag }}
+
+<style>
+  .article-layout-wrapper {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  .article-sidebar {
+    flex: 0 0 30%;
+    position: sticky;
+    top: 20px;
+  }
+  .article-main {
+    flex: 0 0 70%;
+  }
+
+  @media (max-width: 1024px) {
+    .article-layout-wrapper {
+      flex-direction: column;
+    }
+    .article-main {
+      order: 1;
+      flex-basis: 100%;
+      width: 100%;
+    }
+    .article-sidebar {
+      order: 2;
+      flex-basis: 100%;
+      width: 100%;
+      position: static; /* 手机端取消粘性 */
+    }
+  }
+
+  .sidebar-block {
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+  }
+  .sidebar-block h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.15rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 6px;
+  }
+  .sidebar-block ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sidebar-block ul li {
+    margin-bottom: 8px;
+  }
+  .sidebar-block ul li a {
+    text-decoration: none;
+    color: #007acc;
+    transition: color 0.3s, font-weight 0.3s;
+  }
+  .sidebar-block ul li a.active {
+    font-weight: bold;
+    color: #005f99;
+    text-decoration: underline;
+  }
+
+  /* Random Articles 样式 */
+  .random-articles {
+    margin-top: 40px;
+  }
+  .random-articles h3 {
+    margin-bottom: 15px;
+  }
+  
+  .random-item {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 6px;
+    display: flex;
+    gap: 10px;
+  }
+  .random-item img {
+    width: 90px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+  .random-item-content {
+    flex: 1;
+  }
+  .random-item-content a {
+    font-weight: 600;
+    color: #007acc;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .random-item-content p {
+    font-size: 14px;
+    color: #555;
+    margin: 0;
+    line-height: 1.2;
+  }
+
+  /* 文章导航 */
+  .article-navigation {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .article-navigation a {
+    background-color: #007acc;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+  }
+  .article-navigation a:hover {
+    background-color: #005f99;
+  }
+  .article-navigation span {
+    color: #999;
+    padding: 8px 14px;
+  }
+  .article-navigation a.prev-article {
+    margin-right: 5px;
+  }
+  .article-navigation a.next-article {
+    margin-left: 5px;
+  }
+
+  .random-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  @media (max-width: 768px) {
+    .random-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<article class="article-template">
+  <div class="article-layout-wrapper">
+    <!-- 侧栏 -->
+    <aside class="article-sidebar" aria-label="Sidebar">
+      <!-- Table of Contents（语义增强） -->
+      <nav class="sidebar-block" id="toc" aria-label="Table of Contents">
+        <h3 style="font-size: 1.5em;">Table of Contents</h3>
+        <ul id="article-directory"></ul>
+      </nav>
+
+      <!-- Latest Articles -->
+      <div class="sidebar-block">
+        <h3 style="font-size: 1.5em;">Latest Articles</h3>
+        <ul>
+          {% for latest_article in blog.articles limit:10 %}
+            <li style="display: flex; align-items: center; margin-bottom: 10px;">
+              {% if latest_article.image %}
+                <a href="{{ latest_article.url }}" style="flex-shrink: 0; margin-right: 10px;">
+                  <img src="{{ latest_article.image | image_url: width: 60 }}" alt="{{ latest_article.title }}" style="width: 60px; height: auto; object-fit: cover; border-radius: 4px;">
+                </a>
+              {% endif %}
+              <a href="{{ latest_article.url }}" style="flex-grow: 1; text-decoration: none; color: #333;">{{ latest_article.title }}</a>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 主体内容 -->
+    <div class="article-main">
+      {%- for block in section.blocks -%}
+        {%- case block.type -%}
+          {%- when '@app' -%}
+            <div class="page-width page-width--narrow">{% render block %}</div>
+
+          {%- when 'featured_image' -%}
+            {%- if article.image -%}
+              <div class="article-template__hero-container" {{ block.shopify_attributes }}>
+                <div class="article-template__hero-{{ block.settings.image_height }} media"
+                  {% if block.settings.image_height == 'adapt' %}
+                    style="padding-bottom: {{ 1 | divided_by: article.image.aspect_ratio | times: 100 }}%;"
+                  {% endif %}>
+                  <img
+                    src="{{ article.image | image_url: width: 1100 }}"
+                    alt="{{ article.image.alt | escape }}"
+                    width="{{ article.image.width }}"
+                    height="{{ article.image.height }}">
+                </div>
+              </div>
+            {%- endif -%}
+
+          {%- when 'title' -%}
+            <header class="page-width page-width--narrow" {{ block.shopify_attributes }}>
+              <nav class="breadcrumb" role="navigation" aria-label="Breadcrumb" style="font-size:16px; color:#354444; text-align:left ; margin-bottom:1rem;">
+                <a href="{{ routes.root_url }}" style="color:#354444; text-decoration:none;">Home</a>
+                {%- if template.name == 'article' -%}
+                  &nbsp;/&nbsp;<a href="{{ blog.url }}" style="color:#354444; text-decoration:none;">{{ blog.title }}</a>
+                  &nbsp;/&nbsp;<span aria-current="page" style="color:#354444;">{{ article.title }}</span>
+                {%- elsif template.name == 'blog' -%}
+                  &nbsp;/&nbsp;<span aria-current="page" style="color:#354444;">{{ blog.title }}</span>
+                {%- elsif template.name == 'page' -%}
+                  &nbsp;/&nbsp;<span aria-current="page" style="color:#354444;">{{ page.title }}</span>
+                {%- endif -%}
+              </nav>
+              <br>
+              <h1 class="article-template__title">{{ article.title | escape }}</h1>
+              <div style="display:flex; align-items:center; flex-wrap:wrap; font-size:14px; color:#666; gap:15px; margin-top:5px;">
+                <span>👤 <strong>{{ article.author }}</strong></span>
+                <span>📅 {{ article.published_at | date: "%B %e, %Y" }}</span>
+                <span>⏱ <span id="reading-time-estimate">0</span> min read</span>
+                <span>🕒 <span id="time-on-page">0:00</span> stay</span>
+              </div>
+            </header>
+
+          {%- when 'content' -%}
+            <div class="article-template__content page-width page-width--narrow rte" {{ block.shopify_attributes }}>
+              {{ article.content }}
+            </div>
+
+          {%- when 'share' -%}
+            <div class="article-template__social-sharing page-width page-width--narrow" {{ block.shopify_attributes }}>
+              {% assign share_url = request.origin | append: article.url %}
+              {% render 'share-button', block: block, share_link: share_url %}
+            </div>
+        {%- endcase -%}
+      {%- endfor -%}
+
+      <!-- 文章导航 -->
+      {% assign articles = blog.articles %}
+      {% assign current_index = 0 %}
+      {% for art in articles %}
+        {% if art.id == article.id %}
+          {% assign current_index = forloop.index0 %}
+        {% endif %}
+      {% endfor %}
+
+      <div class="article-navigation page-width page-width--narrow">
+        {% assign prev_index = current_index | minus: 1 %}
+        {% assign next_index = current_index | plus: 1 %}
+        {% if prev_index >= 0 %}
+          {% assign prev_article = articles[prev_index] %}
+          <a class="prev-article" href="{{ prev_article.url }}">← Previous: {{ prev_article.title }}</a>
+        {% else %}
+          <span>← No previous article</span>
+        {% endif %}
+        {% if next_index < articles.size %}
+          {% assign next_article = articles[next_index] %}
+          <a class="next-article" href="{{ next_article.url }}">Next: {{ next_article.title }} →</a>
+        {% else %}
+          <span>No next article →</span>
+        {% endif %}
+      </div>
+
+      <!-- Random Articles -->
+      {% assign all_articles = blog.articles | where_exp: "item", "item.id != article.id" %}
+      {% assign total_articles = all_articles.size %}
+
+      {% if total_articles > 4 %}
+        {% assign offset = 'now' | date: '%s' | modulo: total_articles %}
+        {% assign random_articles = all_articles | slice: offset, 4 %}
+      {% else %}
+        {% assign random_articles = blog.articles | slice: 0, 4 %}
+      {% endif %}
+
+      {% if random_articles.size > 0 %}
+        <div class="random-articles page-width page-width--narrow">
+          <h3>Random Articles</h3>
+          <div class="random-grid">
+            {% for ra in random_articles %}
+              <div class="random-item">
+                {% if ra.image %}
+                  <a href="{{ ra.url }}"><img src="{{ ra.image | image_url: width: 180 }}" alt="{{ ra.title }}"></a>
+                {% endif %}
+                <div class="random-item-content">
+                  <a href="{{ ra.url }}">{{ ra.title }}</a>
+                  <p>{{ ra.excerpt | strip_html | truncate: 100 }}</p>
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
+      <br>
+    </div>
+  </div>
+</article>
+
+<!-- Shopify 文章结构化数据（保留） -->
+<script type="application/ld+json">
+  {{ article | structured_data }}
+</script>
+
+<!-- 目录生成 + 阅读时间 + 停留时长（保留原有逻辑） -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  // 生成目录及高亮功能
+  var directory = document.getElementById("article-directory");
+  if (!directory) return;
+  var contentArea = document.querySelector(".article-template__content");
+  if (!contentArea) return;
+
+  var headings = contentArea.querySelectorAll("h2, h3");
+  if (headings.length === 0) {
+    directory.innerHTML = "<li><em>No directory available</em></li>";
+    return;
+  }
+
+  // 生成目录
+  headings.forEach(function(heading, index) {
+    if (!heading.id) {
+      heading.id = "section-" + (index + 1);
+    }
+    var li = document.createElement("li");
+    var a = document.createElement("a");
+    a.href = "#" + heading.id;
+    a.textContent = heading.textContent.trim();
+    a.style.textDecoration = "none";
+    a.style.color = "#007acc";
+    li.appendChild(a);
+    directory.appendChild(li);
+  });
+
+  var links = directory.querySelectorAll("a");
+
+  function onScroll() {
+    var scrollPosition = window.scrollY || window.pageYOffset;
+    var offset = 100;
+
+    var currentId = null;
+    for (var i = 0; i < headings.length; i++) {
+      var headingTop = headings[i].getBoundingClientRect().top + window.pageYOffset;
+      if (scrollPosition + offset >= headingTop) {
+        currentId = headings[i].id;
+      }
+    }
+
+    links.forEach(function(link) {
+      if (link.getAttribute("href") === "#" + currentId) {
+        link.classList.add("active");
+      } else {
+        link.classList.remove("active");
+      }
+    });
+  }
+
+  window.addEventListener("scroll", onScroll);
+  onScroll(); 
+
+  var contentText = contentArea.innerText || "";
+  var words = contentText.trim().split(/\s+/).length;
+  var readingTime = Math.ceil(words / 200);
+  document.getElementById("reading-time-estimate").textContent = readingTime;
+
+  var seconds = 0;
+  function updateTime() {
+    seconds++;
+    var minutes = Math.floor(seconds / 60);
+    var sec = seconds % 60;
+    document.getElementById("time-on-page").textContent = minutes + ":" + (sec < 10 ? "0" + sec : sec);
+  }
+  setInterval(updateTime, 1000);
+});
+</script>
+
+<!-- ✅ TOC 结构化数据（ItemList + WebPage.hasPart） -->
+<script>
+/**
+ * Inject TOC Structured Data:
+ * - 读取 .article-template__content 内的 h2/h3
+ * - 确保与可视 TOC 锚点 id 完全一致（无 id 时按 section-1..n 补齐）
+ * - 以 @graph 注入 ItemList 与 WebPage.hasPart，避免与 Article 冲突
+ */
+(function () {
+  var contentArea = document.querySelector(".article-template__content");
+  if (!contentArea) return;
+
+  // 获取 canonical；若缺失使用当前 URL（去掉 #）
+  var canonicalLink = document.querySelector('link[rel="canonical"]');
+  var canonical = (canonicalLink && canonicalLink.href) || (location.origin + location.pathname);
+
+  // 选择 h2/h3 作为章节
+  var headings = contentArea.querySelectorAll("h2, h3");
+  if (!headings.length) return;
+
+  var items = [];
+  var parts = [];
+
+  headings.forEach(function (h, idx) {
+    if (!h.id) {
+      h.id = "section-" + (idx + 1);
+    }
+    var name = (h.textContent || h.innerText || "").trim().replace(/\s+/g, " ").slice(0, 120);
+    var url = canonical + "#" + encodeURIComponent(h.id);
+
+    items.push({
+      "@type": "ListItem",
+      "position": idx + 1,
+      "name": name,
+      "url": url
+    });
+
+    parts.push({
+      "@type": "WebPageElement",
+      "name": name,
+      "url": url,
+      "isPartOf": { "@id": canonical }
+    });
+  });
+
+  var ld = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ItemList",
+        "@id": canonical + "#toc",
+        "name": "Table of Contents",
+        "itemListOrder": "http://schema.org/ItemListOrderAscending",
+        "itemListElement": items
+      },
+      {
+        "@type": "WebPage",
+        "@id": canonical,
+        "hasPart": parts
+      }
+    ]
+  };
+
+  // 避免重复注入
+  if (!document.getElementById("ldjson-toc")) {
+    var el = document.createElement("script");
+    el.type = "application/ld+json";
+    el.id = "ldjson-toc";
+    el.text = JSON.stringify(ld);
+    document.head.appendChild(el);
+  }
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Main Article",
+  "tag": "section",
+  "class": "section",
+  "blocks": [
+    { "type": "@app" },
+    {
+      "type": "featured_image",
+      "name": "Featured Image",
+      "limit": 1,
+      "settings": [
+        { "type": "select", "id": "image_height", "options": [{ "value": "adapt", "label": "Adapt" }, { "value": "small", "label": "Small" }, { "value": "medium", "label": "Medium" }, { "value": "large", "label": "Large" }], "default": "adapt", "label": "Image Height" }
+      ]
+    },
+    {
+      "type": "title",
+      "name": "Title",
+      "limit": 1,
+      "settings": [
+        { "type": "checkbox", "id": "blog_show_date", "default": true, "label": "Show date" },
+        { "type": "checkbox", "id": "blog_show_author", "default": false, "label": "Show author" }
+      ]
+    },
+    { "type": "content", "name": "Content", "limit": 1 },
+    {
+      "type": "share",
+      "name": "Share",
+      "limit": 2,
+      "settings": [
+        { "type": "text", "id": "share_label", "label": "Share Label", "default": "Share" }
+      ]
+    }
+  ]
+}
+{% endschema %}

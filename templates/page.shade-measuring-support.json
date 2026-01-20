@@ -1,0 +1,219 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_pbQgKB": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_4ybQnb": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shade Measurement Guide",
+            "heading_size": "h1"
+          }
+        },
+        "text_xnhPP4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Proper measurement is key to achieving a perfect fit and optimal light control for your shades. Whether you prefer a sleek inside mount or a bold outside mount, following these guidelines will help you measure accurately and select the best option for your space.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4ybQnb",
+        "text_xnhPP4"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_VPKM6n": {
+      "type": "rich-text",
+      "blocks": {
+        "text_FxWPVh": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>The Two Main Installation Choices</h2>"
+          }
+        },
+        "text_nYQNex": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Prior to measuring your windows for blinds or shades, you need to determine the best mounting type for your needs. Inside and outside mounts each provide unique advantages and are ideal for specific scenarios.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_FxWPVh",
+        "text_nYQNex"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_gAypkg": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_NWQVQU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Inside Mount",
+            "heading_size": "h2"
+          }
+        },
+        "text_dfgmh4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Inside mounting creates a clean, streamlined look by fitting the shades within the window frame, highlighting the window trim. This option works best when:</p><ul><li>The window frame has at least <strong>2 3/8 inches of depth</strong> for mounting hardware.</li><li>The window trim is visually appealing and worth showcasing.</li><li>The windows are well-shaped and sturdy enough to support the hardware.</li><li>A deep or extended window sill may prevent proper installation of an outside mount.</li></ul><p>If the window frame lacks sufficient depth, consider an outside mount instead.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_NWQVQU",
+        "text_dfgmh4"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/insideshade___1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_Neif4Y": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_UqyLDn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Outside Mount",
+            "heading_size": "h2"
+          }
+        },
+        "text_FNm8YF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Mounting shades outside the window frame offers a versatile solution that can cover imperfections and create a more substantial appearance. Consider an outside mount when:</p><ul><li><strong>Insufficient Depth:</strong> The window frame is too shallow or fragile to support an inside mount.</li><li><strong>Irregular Shape:</strong> The window is not perfectly rectangular or has an uneven frame.</li><li><strong>Light Blocking:</strong> Enhanced light control and privacy are needed when the shades are closed.</li><li><strong>Window Enlargement:</strong> To create the impression of larger, taller windows.</li><li><strong>Unobtrusive Roll-Up:</strong> When rolled up, the window treatment should be discreet and inconspicuous</li></ul>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_UqyLDn",
+        "text_FNm8YF"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/outsideshade___1__1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_r8VwKH": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_dwjHBf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Insideshade___1_74d45f36-1ef2-4e8d-a897-b08085b2dd9e.png",
+            "title": "<strong>Inside Mount</strong>",
+            "text": "<p>1.<strong> Measure Window Width:</strong></p><ul><li>Measure the exact inside width of the window frame at three points—top, middle, and bottom.</li><li>Use the <strong>narrowest measurement</strong> to ensure the shade fits within the frame.</li></ul><p>2.<strong> Determine Final Width for Order:</strong></p><ul><li>Enter the exact measured width when placing the order.</li><li><em>For a perfect fit, the factory will automatically deduct </em><em><strong>⅜ inch</strong></em><em> from the width to prevent tightness—no need to adjust your measurement.</em></li></ul><p>3.<em><strong> </strong></em><strong>Measure Window Height:</strong></p><ul><li>Measure the inside height of the window frame at three points—left, middle, and right.</li><li>Use the <strong>longest measurement</strong> to ensure full coverage.</li></ul><p>4.<strong> Determine Final Height for Order:</strong></p><ul><li>Enter the exact measured height when placing the order.</li></ul><p></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_jfBLnX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/insideshade_-2__1.png",
+            "title": "<strong>Outside Mount</strong>",
+            "text": "<p>1. <strong>Measure Window Width:</strong></p><ul><li>Measure the exact width from edge to edge of the window frame.</li><li>To ensure better light control and coverage, we recommend adding <strong>2–4 inches on each side.</strong></li></ul><p>2. <strong>Determine Final Width for Order:</strong></p><ul><li>Final order width = Measured window width + added width on both sides (recommended 2–4 inches each side).</li></ul><p>3. <strong>Measure Window Height:</strong></p><ul><li>Measure the exact height of the window frame from top to bottom.</li><li>To maximize coverage and allow room for stacking when the shade is open, we recommend installing the headrail <strong>at least 6 inches</strong> above the window frame (ideal range: <strong>6–8 inches</strong>).</li><li>For optimal coverage when the shade is down, we recommend extending the fabric <strong>4–6 inches</strong> below the window frame.<br/></li></ul><p>4. <strong>Determine Final Height for Order:</strong></p><ul><li>Final order height = Measured window height + headrail height above the window (recommended 6–8 inches) + extra length below the window (recommended 4–6 inches).</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_RWRjna": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Note:</strong>",
+            "text": "<ul><li><strong>Use a Steel Measuring Tape</strong>: Opt for a steel measuring tape to ensure precise measurements, as cloth tapes may stretch and lead to inaccuracies.</li><li><strong>Measure to the Nearest 1/8 Inch</strong>: Accuracy is essential, so measure precisely to the nearest 1/8 inch without rounding.</li><li><strong>Check for Obstructions</strong>: Examine the window area for any hardware, handles, or obstacles that could hinder the shade’s functionality.</li><li><strong>Allow Space for Mounting Hardware</strong>: For outside mounts, confirm there is adequate space above the window to accommodate the mounting brackets.</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_dwjHBf",
+        "column_jfBLnX",
+        "column_RWRjna"
+      ],
+      "settings": {
+        "title": "Measuring for 2 Mount Types:",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_pbQgKB",
+    "rich_text_VPKM6n",
+    "image_with_text_gAypkg",
+    "image_with_text_Neif4Y",
+    "multicolumn_r8VwKH"
+  ]
+}

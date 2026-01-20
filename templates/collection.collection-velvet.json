@@ -1,0 +1,159 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_gMEBVV": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_Kw3JgW": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Velvet curtains for living room</strong>",
+            "text": "<p>Velvet curtains bring luxurious charm to the living room, elevating the space with timeless elegance.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_YDiMVz": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Velvet curtains for bedroom</strong>",
+            "text": "<p>In the bedroom, velvet drapes envelop the space in softness and sophistication, enhancing its sense of calm and comfort.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_P3Cnqj": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Velvet curtains for dining room</strong>",
+            "text": "<p>Whether framing a dressing room with elegance or adding drama to a window display, velvet curtains offer a touch of luxury and style.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_AKNQcn": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Velvet curtains for boutiques</strong>",
+            "text": "<p>In the dining room, velvet drapes add a sense of formality and grace, setting the stage for memorable meals and elegant entertaining.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Kw3JgW",
+        "column_YDiMVz",
+        "column_P3Cnqj",
+        "column_AKNQcn"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Velvet, Refined and Reliable",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_DPxX4C": {
+      "type": "multirow",
+      "blocks": {
+        "row_tydAqj": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/christmasbatman._Velvet_fabric_is_known_for_its_soft_texture__30ea1064-06d1-4e7d-8bdb-ad332aab2693_0.png",
+            "caption": "",
+            "heading": "What is Velvet?",
+            "text": "<p>Velvet fabric is known for its soft texture, elegant sheen, and rich colors. Woven on special looms from various fibers, it features a raised surface that feels smooth to the touch and looks luxurious. Thanks to its softness and visual appeal, velvet is widely used in fashion and home décor—especially curtains.</p><p>At LuxDrape, we offer high-quality polyester velvet curtains in a range of styles and colors, including green, black, and blue. Whether you prefer a vintage distressed look or a sleek, lustrous finish, there's an option to suit your taste.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_PwYh7R": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/Pleated_Velvet_Curtains3.png",
+            "caption": "",
+            "heading": "Benefits of Velvet",
+            "text": "<p><strong>Elegant Look:</strong> Velvet adds instant luxury with its rich texture and soft sheen.<br/><br/><strong>Soft & Comfortable:</strong> Its smooth, plush surface enhances comfort and coziness.<br/><br/><strong>Durable:</strong> The dense pile resists wear, maintaining its beauty over time.<br/><br/><strong>Versatile:</strong> Available in a range of colors and finishes to suit any style—from classic to modern.<br/></p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_tydAqj",
+        "row_PwYh7R"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "multicolumn_gMEBVV",
+    "multirow_DPxX4C"
+  ]
+}

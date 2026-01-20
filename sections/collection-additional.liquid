@@ -1,0 +1,121 @@
+<div class="collection-added-content">
+     {% assign collection_image_and_content_section = collection.metafields.custom.image_and_content_section.value %}
+     {% assign collection_bullets = collection.metafields.custom.collection_bullets.value %}
+     {% assign collection_title_and_description = collection.metafields.custom.collection_title_and_description.value %}
+     {% assign custom_css = collection.metafields.custom.customstyle.value %}
+     {% assign bullets_layout = collection.metafields.custom.bullets_layout.value %}
+
+     {% for item in collection_image_and_content_section %}
+         {% render 'image-and-content', collection_image_and_content_section:item, collection_image:item.image.value, index:forloop.index %}
+     {% endfor %}
+     
+     {% if collection_bullets != blank %}
+        <div class="bullets-wrapper">
+            <div class="luxdrape-section-wrapper">
+               <div class="section-background"></div>
+            </div>
+         {% if bullets_layout == 'left' %}
+           {% render 'left-and-right-collection-bullets', collection_bullets:collection_bullets %}
+         {% else %}
+           {% render 'collection-bullets', collection_bullets:collection_bullets %}
+         {% endif %}
+        </div> 
+     {% endif %}
+
+     {% if collection_title_and_description != blank %}
+        {% render 'collection-title-and-description', title_and_description:collection_title_and_description %}
+     {% endif %}
+     
+</div>
+
+{% schema %}
+{
+  "name": "Collection Additional",
+  "presets": [
+    {
+      "name": "Collection Additional",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+
+{% style %}
+
+.luxdrape-section-wrapper {
+    width: 100%;
+    max-width: 100%;
+    background-image: url(https://cdn.shopify.com/s/files/1/0744/8598/9591/files/oceanwave.svg?v=1756367875);
+    background-repeat: repeat-x;
+    background-color: #f6f2ec;
+    padding-top: 100px;
+    background-size: 1280px auto;
+    background-position: -25% 0;
+}
+
+.luxdrape-section-wrapper .section-background {
+    bottom: 0;
+    display: block;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100%;
+}
+
+.bullets-wrapper {
+    background-color:#f6f2ec; 
+    margin-left:-140px; 
+    margin-right:-140px;
+    position:relative;
+}
+
+.collection-added-content {
+    max-width:160rem;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+}
+
+.right-section {
+    gap:0;
+}
+
+.right-section-title {
+    font-size: 3.5rem;
+}
+
+.collection-image-content-section {
+    padding:4rem;
+    gap:12rem;
+}
+
+.row-reverse {
+    flex-direction:row-reverse;
+}
+
+{{ custom_css }}
+
+@media only screen and (max-width:768px){
+    .collection-image-content-section {
+         padding: 1.2rem;
+         gap: 1.2rem;
+         flex-direction:column;
+    }
+
+    .collection-image-content-section .left-section img, .collection-image-content-section .left-section {
+        width:100%;
+    }
+
+    .row-reverse {
+       flex-direction:column;
+    }
+
+    .bullets-wrapper {
+        margin-left:0px; 
+        margin-right:0px;
+    }
+}
+
+{% endstyle %}

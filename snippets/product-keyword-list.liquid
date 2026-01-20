@@ -1,0 +1,119 @@
+{% assign product_keywords = product.metafields.custom.keywords.value %}
+       
+{% if product_keywords != blank %}
+<div class="option-choose__list">
+    {% for item in product_keywords %}
+    {% assign keyword = item.keyword.value %}
+       {% for key in keyword %}
+        
+                      <a class="option-choose__item" href="javacript:void(0)">
+                            
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12.676 5.018C10.8399 4.97682 9.05248 5.61079 7.65266 6.79971C6.25285 7.98863 5.33793 9.64985 5.08138 11.4684C4.82482 13.287 5.24445 15.1365 6.26072 16.6662C7.27699 18.196 8.81925 19.2997 10.5951 19.7681C12.3709 20.2365 14.2569 20.037 15.8955 19.2075C17.534 18.3779 18.8112 16.976 19.485 15.2674C20.1587 13.5589 20.1821 11.6625 19.5508 9.93789L20.9593 9.42224C21.717 11.4918 21.6889 13.7674 20.8804 15.8177C20.0719 17.8679 18.5393 19.5503 16.573 20.5457C14.6067 21.5412 12.3436 21.7806 10.2125 21.2185C8.08153 20.6564 6.23082 19.332 5.0113 17.4963C3.79178 15.6605 3.28821 13.4412 3.59608 11.2589C3.90395 9.07659 5.00185 7.08313 6.68163 5.65643C8.3614 4.22973 10.5063 3.46897 12.7096 3.51838C14.913 3.56779 17.0216 4.42394 18.6357 5.92451L17.6144 7.02311C16.2693 5.77264 14.5121 5.05918 12.676 5.018ZM22.4054 5.90539L11.5625 16.7482L7.84472 13.0304L8.90538 11.9697L11.5625 14.6269L21.3447 4.84473L22.4054 5.90539Z" fill="#523A28"></path>
+             </svg>
+                            <span>{{ key }}</span>
+                        </a>
+                      
+    {% endfor %} 
+{% endfor %}                     
+</div>
+
+<style>
+.option-choose__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin: 32px 0;
+}
+
+.option-choose__list .option-choose__item {
+    height: 43px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 12px;
+    gap: 8px;
+    cursor: default;
+}
+
+.option-choose__list .option-choose__item {
+    background-color: #fcf8f5;
+}
+
+.option-choose__list .option-choose__item span {
+    color: #5f5f5f;
+}
+
+.option-choose__list .option-choose__item span {
+    font-family: Montserrat, sans-serif !important;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+
+.option-choose__list a {
+    color: #000;
+    text-decoration: none;
+    background: transparent;
+}
+
+@media screen and (max-width: 768px) {
+     .option-choose__item {
+        height: unset;
+        width: max-content;
+     }    
+  
+     .option-choose__list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        row-gap: 8px;
+        margin: 24px 0;
+        padding: 0 26px;
+    }
+  
+    .option-choose__item span {
+        font-size: 12px;
+        line-height: 21px;
+        letter-spacing: .05px;
+    }
+    
+     .option-choose__item:nth-child(2){
+        grid-row: 2 / span x 1;
+     }
+  
+    .option-choose__item span {
+        font-size: 14px;
+        line-height: 21px;
+        letter-spacing: .05px;
+    }
+    
+    .option-choose__item svg {
+        width: 16px;
+        height: 16px;
+    }
+    
+     .option-choose__list .option-choose__item span {
+       font-size:14px;
+   }
+    
+    #content-html > img {
+        display:none;
+    }
+
+    div.left-section {
+        width:100%;
+    }
+
+    div.sw-image-viewer {
+        width:100%;
+    }
+}
+
+</style>
+
+{% endif %}

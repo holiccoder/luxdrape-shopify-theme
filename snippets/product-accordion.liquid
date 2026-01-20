@@ -1,0 +1,34 @@
+{% assign tieback = product.metafields.custom.tieback.value  %}
+{% assign shapelock = product.metafields.custom.shapelock.value %}
+{% assign lining = product.metafields.custom.lining.value %}
+
+{% render 'bullet-points' %}
+
+<div id="product-accordion">
+  {% render 'product-accordion-item', number: 1, title: 'color' %}
+  {% render 'product-accordion-item', number: 2, title: 'header' %}
+  {% render 'product-accordion-item', number: 3, title: 'size' %}
+  
+  {% if lining != nil %}
+  {% render 'product-accordion-item', number: 4, title: 'lining' %}
+  {% endif %}
+  
+  {% if tieback != nil %}
+  {% render 'product-accordion-item', number: 5, title: 'tieback' %}
+  {% endif %}
+  
+  {% if shapelock != nil %}
+  {% render 'product-accordion-item', number: 6, title: 'shapelock' %}
+  {% endif %}
+
+  
+  {% render 'product-accordion-item', number: 7, title: 'roomlabel' %}
+
+  <div style="display:flex; align-items:center; gap:5px; margin-top:5px; cursor:pointer;" onclick="toggleWarranty(event)" data-toggle="drapery-warranty" data-title="Luxdrape Lifetime Limited Warranty">
+      <svg t="1768105178072" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="8157" width="18" height="18"><path d="M737.6 172.8L512 0 290.4 172.8h-240s10.4 233.6 24.8 340C145.6 913.6 504 1024 504 1024s284.8-31.2 439.2-506.4c28-148.8 31.2-344.8 31.2-344.8H737.6zM479.2 744.8L286.4 587.2l46.4-55.2 135.2 106.4L678.4 392l59.2 52.8-258.4 300z" p-id="8158" fill="#2c2c2c"></path></svg>
+      <span>Lifetime Limited Warranty </span><span style="color:grey; text-decoration:underline;"> Details</span>
+  </div>
+  
+</div>
+
+{% render 'selected-items-list' %}

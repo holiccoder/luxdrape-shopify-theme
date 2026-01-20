@@ -1,0 +1,147 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_MPQX6D": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_xN6TjE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Installation Guide",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xN6TjE"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_Ua4p6i": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_LqPAdX": {
+          "type": "heading",
+          "settings": {
+            "heading": "Drapery Installation Guide",
+            "heading_size": "h2"
+          }
+        },
+        "text_wwCcDq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From selecting the right rod type to ensuring perfect drape length and fullness, our step-by-step instructions make installation simple and stress-free.</p><p>With the right tools and guidance, your curtains will hang beautifully, enhancing your space with effortless elegance.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_EWntVt": {
+          "type": "button",
+          "settings": {
+            "button_label": "Install your drapes",
+            "button_link": "shopify://pages/drape-installation-support",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_LqPAdX",
+        "text_wwCcDq",
+        "button_EWntVt"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._httpss.mj.runmzWyU5d6RSM_Modern_solid-color__1825c720-98b2-4a17-81d0-01b16a823271_2.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_mAMGag": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_cVKbdk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shades Installation Guide",
+            "heading_size": "h2"
+          }
+        },
+        "text_94cMn3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>With easy-to-follow steps, essential tips, and expert recommendations, you'll have your shades installed quickly and securely, achieving both style and functionality.</p><p>Follow our guide and enjoy perfectly fitted shades in no time!</p>",
+            "text_style": "body"
+          }
+        },
+        "button_aacRVb": {
+          "type": "button",
+          "settings": {
+            "button_label": "Install your shades",
+            "button_link": "shopify://pages/shades-installation-support",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_cVKbdk",
+        "text_94cMn3",
+        "button_aacRVb"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/d369e3ed7d168b1d5a6b459d38435974.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_MPQX6D",
+    "image_with_text_Ua4p6i",
+    "image_with_text_mAMGag"
+  ]
+}

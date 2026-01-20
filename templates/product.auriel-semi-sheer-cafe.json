@@ -1,0 +1,331 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "text_nNEj7U": {
+          "type": "text",
+          "settings": {
+            "text": "<a href=\"/collections/fabric-booklets\" title=\"Fabric Booklets\">Order Swatches</a>",
+            "text_style": "body"
+          }
+        },
+        "judge_me_reviews_preview_badge_qBcai8": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "square"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "avada_boost_sales_trust_badge_app_badge_v2_block_EMztdh": {
+          "type": "shopify://apps/avada-boost-sales-trust-badge/blocks/app-badge-v2-block/45454b7f-f6a7-4852-b770-8e0c3992a226",
+          "settings": {
+            "badge_id": "AVD-73132246"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "complementary_fT447q": {
+          "type": "complementary",
+          "settings": {
+            "block_heading": "Pairs well with",
+            "make_collapsible_row": false,
+            "icon": "price_tag",
+            "product_list_limit": 10,
+            "products_per_page": 2,
+            "pagination_style": "dots",
+            "image_ratio": "portrait",
+            "enable_quick_add": false
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_nNEj7U",
+        "judge_me_reviews_preview_badge_qBcai8",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "avada_boost_sales_trust_badge_app_badge_v2_block_EMztdh",
+        "description",
+        "share",
+        "complementary_fT447q"
+      ],
+      "custom_css": [
+        "h1 {font-size: 30px !important;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "1746496837a54d79d2": {
+      "type": "apps",
+      "blocks": {
+        "fether_widget_block_wUMqey": {
+          "type": "shopify://apps/fether/blocks/widget-block/f96a0d1a-35b8-40ef-ad54-1cb7fb011e11",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "fether_widget_block_wUMqey"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "multicolumn_FV6dAf": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_WmmKTz": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/895-1_78bc504a-7d7b-47b5-b757-ddb9aae4ebeb.jpg",
+            "title": "895-1-Textured Ivory",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_kCH9TY": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/895-2_0f014ddb-18ff-4784-89ee-724e8680cc64.jpg",
+            "title": "895-2-Linear Charm",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_LKHpfQ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/895-3_83b79839-02fd-42f0-95f8-63f4b3ad62f1.jpg",
+            "title": "895-3-Textured Lines",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_RTYbje": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/895-4_c3d92ac8-a98b-44e8-9fbf-874b22c3efec.jpg",
+            "title": "895-4-Scallop White",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_PWEhkU": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/895-5_d60d21e9-b972-4fff-898c-22f1dca73098.jpg",
+            "title": "895-5-Pure Linen",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_xHdUp4": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/895-6_032567bd-e0c2-46ad-a97c-adaa452a1fb7.jpg",
+            "title": "895-6-Textured Weave",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_gFHCGY": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/895-7_277ee5f6-9943-44f0-87f1-1c49fb532335.jpg",
+            "title": "895-7-Smooth Canvas",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_yWjLkE": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/895-8_b8720213-6cbc-4d58-b219-abf24e1ef97c.jpg",
+            "title": "895-8-Delicate Lines",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_fwkMqb": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/895-9_c7274c37-d39a-43a2-afc7-230741e5af96.jpg",
+            "title": "895-9-Herringbone Ivory",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_WmmKTz",
+        "column_kCH9TY",
+        "column_LKHpfQ",
+        "column_RTYbje",
+        "column_PWEhkU",
+        "column_xHdUp4",
+        "column_gFHCGY",
+        "column_yWjLkE",
+        "column_fwkMqb"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Auriel Sheer Patterns",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_description_AdwKhw": {
+      "type": "product-description",
+      "custom_css": [],
+      "settings": {
+        "custom_text": "Welcome to my section"
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "174953039302f3faa8": {
+      "type": "apps",
+      "blocks": {
+        "whatmore_shoppable_videos_app_block_6hbNRq": {
+          "type": "shopify://apps/whatmore-shoppable-videos/blocks/app-block/20db8a72-315a-4364-8885-64219ee48303",
+          "settings": {
+            "heading": "Watch and Buy",
+            "template-type": "template-h",
+            "title-font-size": 40,
+            "title-font-size-portrait": 24,
+            "landscape-padding": 40,
+            "top-bottom-padding": 20,
+            "scroll-video-tile-size": 80,
+            "scroll-video-tile-size-portrait": 80,
+            "min-height": 380
+          }
+        }
+      },
+      "block_order": [
+        "whatmore_shoppable_videos_app_block_6hbNRq"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "174096849476c8ba6d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_cLLTTM": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_cLLTTM"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1746496837a54d79d2",
+    "multicolumn_FV6dAf",
+    "product_description_AdwKhw",
+    "related-products",
+    "174953039302f3faa8",
+    "174096849476c8ba6d"
+  ]
+}

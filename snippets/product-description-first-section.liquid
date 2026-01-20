@@ -1,0 +1,24 @@
+{% assign first_section = product.metafields.custom.product_description_first_section.value %}
+{% assign first_section_image = first_section.image.value %}
+
+<div class="product-description-first-section">
+
+  <div class="left-section">
+    <img
+      src="{{ first_section_image | image_url: width: 1240, height: 820 }}"
+      alt="{{ first_section.title }}"
+      width="670"
+      height="443"
+    >
+  </div>
+
+  <div class="right-section">
+    <div class="right-section-title">
+      {{ first_section.title }}
+    </div>
+    <div>
+      {{ first_section.description | metafield_tag }}
+    </div>
+  </div>
+
+</div>

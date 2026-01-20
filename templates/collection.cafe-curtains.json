@@ -1,0 +1,244 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_VKa6rx": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_qaEkAm": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>What Are Cafe Curtains?</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "text_UHnpb9": {
+          "type": "text",
+          "settings": {
+            "text": "<p><br/>Cafe curtains, short curtains tied to European cafes, are hung in the middle with a rod or rings and drape down to the sill. This curtain provides privacy while allowing natural light to filter through. <br/><br/>LuxDrape cafe curtains are available in a variety of materials, colors, and patterns to suit almost any decor style, from country to modern. The simple look and unique charm of these curtains make them a great choice for spaces such as kitchens, breakfast nooks, and bathrooms.<br/><br/></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qaEkAm",
+        "text_UHnpb9"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/cafe_curtains_in_bathroom.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_qRiqq4": {
+      "type": "rich-text",
+      "blocks": {
+        "text_9fQEyt": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><strong>What Are Standard Cafe Curtain Lengths?</strong></h2>"
+          }
+        },
+        "text_TLfgfN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Standard cafe curtains usually range from <strong>24 to 36 inches</strong> in length, tailored to decor style and window dimensions. Check out common size recommendations and selection tips.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_9fQEyt",
+        "text_TLfgfN"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_zMhFzV": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_EDWCKW": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>24-inch cafe curtains</strong>",
+            "text": "<p>Great for smaller windows, such as those in bathrooms or compact kitchens.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_tdjwFr": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>30-inch cafe curtains</strong>",
+            "text": "<p>Often used for medium-sized windows, providing a balanced look.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_3fWdpV": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>36-inch cafe curtains</strong>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_6rjKqp": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Selection Tips</strong>",
+            "text": "<p>Typically, the length of cafe curtains should be close to half the total height of the window (or slightly longer).</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_EDWCKW",
+        "column_tdjwFr",
+        "column_3fWdpV",
+        "column_6rjKqp"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 12,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_fpm3ch": {
+      "type": "rich-text",
+      "blocks": {
+        "text_qUj9Tr": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><strong>What Are the Popular Styles of Cafe Curtains?</strong></h2>"
+          }
+        },
+        "text_xNk6YN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We have a variety of styles of cafe curtains to suit different tastes and home decor aesthetics. Here are some popular cafe curtain styles:</p><p><strong>Classic Solid Color:</strong> Solid color cafe curtains are usually made of linen blended fabrics, suitable for modern minimalist, Nordic, and pastoral homes. Modern cafe curtains such as off-white, gray, soft pink or light blue are very suitable for modern and simple styles.</p><p><strong>Herringbone:</strong> Café curtains feature a refined chevron weave that adds depth and texture, while the breathable linen fabric gently filters light and maintains just the right amount of privacy. Perfect for kitchens, breakfast nooks, bathrooms, or laundry rooms, these half-height curtains hang gracefully from a mid-window rod to create a warm and inviting atmosphere.<br/><br/><strong>Plaid or Stripe:</strong> Classic plaid and striped cafe curtains are perfect for country, farmhouse or Americana.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_qUj9Tr",
+        "text_xNk6YN"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_CdPQta": {
+      "type": "rich-text",
+      "blocks": {
+        "text_EnwNXG": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><strong>Incorporating Cafe Curtains Into Your Decor</strong></h2>"
+          }
+        },
+        "text_k86Qfk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Cafe curtains are versatile, offering light-blocking, light-transmitting, and decorative functions, enhancing the charm of various interior settings. Here are some common applications:</p><p><strong>Kitchen:</strong> Cafe curtains in the kitchen can obscure part of the view outside the window while allowing light to enter from the top. Their lightweight design seamlessly integrates with the kitchen’s functional needs, saving space and being easy to clean.</p><p><strong>Bathroom: </strong>Cafe curtains curtains in the bathroom are designed to block the view while preserving ventilation and natural light. It is advisable to select moisture-resistant fabrics to ensure their durability.</p><p><strong>Dining Room/Breakfast Corner: </strong>The simplicity and elegance of café curtains make them ideal for small or family dining areas, adding warmth to the dining space while maintaining a moderate level of privacy.</p><p><strong>Living Room:</strong> Provide privacy for street-facing windows without completely obstructing the view outside. They can be paired with other living room curtains to add a touch of comfort and style to your space.</p><p><strong>Studio or Study:</strong> Cafe curtains can prevent glare from direct sunlight, ensuring a well-lit and non-oppressive workspace that is conducive to productivity.</p><p><strong>Shop or Cafe:</strong> Cafe curtains have a strong casual and warm atmosphere, which is very suitable for the atmosphere of cafes or small shops. Used in shop doors and windows, it can attract attention while maintaining privacy in the store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_EnwNXG",
+        "text_k86Qfk"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "image_with_text_VKa6rx",
+    "rich_text_qRiqq4",
+    "multicolumn_zMhFzV",
+    "rich_text_fpm3ch",
+    "rich_text_CdPQta"
+  ]
+}

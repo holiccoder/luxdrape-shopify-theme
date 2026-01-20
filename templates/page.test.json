@@ -1,0 +1,52 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "17612117619dc8f5d8": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_3003075_XrV7he": {
+          "type": "ai_gen_block_3003075",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/c99c4f12133640ec8a2c6c118a19c6eb.mp4",
+            "section_height": 800,
+            "z_index": 10,
+            "overlay_color": "#000000",
+            "overlay_opacity": 50,
+            "title": "<p>Halloween Sale</p>",
+            "description": "<p>25% OFF Sitewide | Code: Boo25</p>",
+            "text_color": "#ffffff",
+            "title_size": 48,
+            "description_size": 18,
+            "custom_css": ".header-section-group {\n   width:100%;\n   z-index:1001;\n   position:fixed;\n   top:0;\n   left:0;\n}\n\n.header__icon {\n  color:white;\n}\n\n.menu-link {\n  color:white !important;\n}\n\n.tab-nav-wrapper .menu-item a {\n  color:gray !important;\n}\n\n.top-navigation, .primary-navigation {\n    background: transparent;\n}\n\n.top-navigation ul.top-nav {\n   background: transparent;\n}\n\n.header-wrapper {\n   background:transparent;\n}\n\n.top-navigation a {\n   font-size:1.4rem;\n}",
+            "custom_js": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_3003075_XrV7he"
+      ],
+      "settings": {}
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "17612117619dc8f5d8",
+    "main"
+  ]
+}

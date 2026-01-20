@@ -1,0 +1,83 @@
+{% assign primary_menu = localization.market.metafields.custom.primay_menu.value %}
+
+{% for top in primary_menu %}
+  {% if top.title == 'by header' %}
+    {% assign by_header = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'by material' %}
+    {% assign by_material = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'by space' %}
+    {% assign by_space = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'by function' %}
+    {% assign by_function = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'By Trend' %}
+    {% assign by_trend = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'hardware' %}
+    {% assign hardware = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'shades' %}
+    {% assign shades = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'inspiration' %}
+    {% assign inspiration = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'Collaboration' %}
+    {% assign collaboration = top.dropdown.value %}
+  {% endif %}
+
+  {% if top.title == 'Black Friday Sale' %}
+    {% assign black_friday_sale = top.dropdown.value %}
+  {% endif %}
+{% endfor %}
+
+<div class="top-navigation primary-navigation">
+  <div class="top-navigation-container">
+    <div class="navigation-wrapper">
+      <ul class="top-nav">
+        <li class="menu-item">
+          <a href="https://luxdrape.com/collections/newest-products" class="menu-link">New</a>
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/collections/best-selling-products" class="menu-link">Best Seller</a>
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/collections/custom-drapes" class="menu-link">Drapery</a>
+          {% render 'drapery-dropdown' by_material:by_material, by_space:by_space, by_header:by_header, by_function:by_function, by_trend:by_trend; %}
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/collections/custom-shade" class="menu-link">Shades</a>
+          {% render 'shades-dropdown', dropdown: shades %}
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/collections/hardware" class="menu-link">Hardware</a>
+          {% render 'hardware-dropdown', dropdown: hardware %}
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/pages/gallery" class="menu-link">Inspiration</a>
+          {% render 'inspiration-dropdown', dropdown: inspiration %}
+        </li>
+        <li class="menu-item">
+          <a href="https://luxdrape.com/pages/influencers" class="menu-link">Collaboration</a>
+          {% render 'collaboration-dropdown', dropdown: collaboration %}
+        </li>
+      
+
+        <li class="menu-item">
+          <a href="https://luxdrape.com/pages/check-your-order" class="menu-link">Track Your Order</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

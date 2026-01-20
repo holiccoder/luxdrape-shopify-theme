@@ -1,0 +1,264 @@
+{% doc %}
+  @prompt
+    please add a full width hero section where I can put a video as a background, the video should be added in the form of link, the section height should be limited to 800 pixels, the video should be in full width covering the hero section,  there is a half transparent overlay on top this video, where i can put a title and description. the z-index of the section should be less than 100, thanks. the default video url input should be https://cdn.shopify.com/videos/c/o/v/dcb8d93ba6e047008ee51148b5f2a093.mp4
+    
+    please add a custom style input where I can input css for further customization.
+    please add a custom javascript input where I can add some custom javascript, thanks.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-video-hero-{{ ai_gen_id }} {
+    position: relative;
+    width: 100%;
+    display:block;
+    height: {{ block.settings.section_height }}px;
+    overflow: hidden;
+    z-index: {{ block.settings.z_index }};
+  }
+
+  .ai-video-hero-background-{{ ai_gen_id }} {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .ai-video-hero-overlay-{{ ai_gen_id }} {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: {{ block.settings.overlay_color }};
+    opacity: {{ block.settings.overlay_opacity | divided_by: 100.0 }};
+    z-index: 1;
+  }
+
+  .ai-video-hero-content-{{ ai_gen_id }} {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .ai-video-hero-title-{{ ai_gen_id }} {
+    color: {{ block.settings.text_color }};
+    font-size: {{ block.settings.title_size }}px;
+    max-width: 800px;
+  }
+
+  .ai-video-hero-description-{{ ai_gen_id }} {
+    color: {{ block.settings.text_color }};
+    font-size: {{ block.settings.description_size }}px;
+    margin: 0;
+    max-width: 600px;
+    line-height: 1.6;
+  }
+
+  {{ block.settings.custom_css }}
+
+  @media screen and (max-width: 749px) {
+    .ai-video-hero-{{ ai_gen_id }} {
+      height: {{ block.settings.section_height | times: 0.6 }}px;
+    }
+
+    .ai-video-hero-title-{{ ai_gen_id }} {
+      font-size: {{ block.settings.title_size | times: 0.7 }}px;
+    }
+
+    .ai-video-hero-description-{{ ai_gen_id }} {
+      font-size: {{ block.settings.description_size | times: 0.8 }}px;
+    }
+  }
+{% endstyle %}
+
+<video-hero-{{ ai_gen_id }}
+  class="ai-video-hero-{{ ai_gen_id }}"
+  {{ block.shopify_attributes }}
+>
+  {% if block.settings.video_url != blank %}
+    <video
+      class="ai-video-hero-background-{{ ai_gen_id }}"
+      autoplay
+      muted
+      loop
+      playsinline
+    >
+      <source src="{{ block.settings.video_url }}" type="video/mp4">
+    </video>
+  {% else %}
+    <div class="ai-video-hero-background-{{ ai_gen_id }}" style="background-color: #f4f4f4;"></div>
+  {% endif %}
+
+  <div class="ai-video-hero-overlay-{{ ai_gen_id }}"></div>
+
+  <div class="ai-video-hero-content-{{ ai_gen_id }}">
+    {% if block.settings.title != blank %}
+      <h1 class="ai-video-hero-title-{{ ai_gen_id }}">{{ block.settings.title }}</h1>
+    {% endif %}
+
+    {% if block.settings.description != blank %}
+      <div class="ai-video-hero-description-{{ ai_gen_id }}">{{ block.settings.description }}</div>
+    {% endif %}
+
+    <div><a href="https://luxdrape.com/collections/best-selling-products" class="shopnowbtn" style="background-color:#000000">shop now</a></div>
+
+  </div>
+</video-hero-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class VideoHero{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+      }
+
+      connectedCallback() {
+        const video = this.querySelector('video');
+        if (video) {
+          video.addEventListener('loadedmetadata', function() {
+            video.play().catch(function(error) {
+              console.log('Video autoplay failed:', error);
+            });
+          });
+        }
+
+        {% if block.settings.custom_js != blank %}
+          {{ block.settings.custom_js }}
+        {% endif %}
+
+      }
+    }
+
+    customElements.define('video-hero-{{ ai_gen_id }}', VideoHero{{ ai_gen_id }});
+  })();
+</script>
+
+<script src="{{ 'home.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "Video hero",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Video"
+    },
+    {
+      "type": "text",
+      "id": "video_url",
+      "label": "Video URL",
+      "default": "https://cdn.shopify.com/videos/c/o/v/dcb8d93ba6e047008ee51148b5f2a093.mp4"
+    },
+    {
+      "type": "range",
+      "id": "section_height",
+      "min": 300,
+      "max": 1000,
+      "step": 50,
+      "unit": "px",
+      "label": "Section height",
+      "default": 800
+    },
+    {
+      "type": "range",
+      "id": "z_index",
+      "min": 0,
+      "max": 99,
+      "step": 1,
+      "label": "Z-index",
+      "default": 10
+    },
+    {
+      "type": "header",
+      "content": "Overlay"
+    },
+    {
+      "type": "color",
+      "id": "overlay_color",
+      "label": "Overlay color",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Overlay opacity",
+      "default": 50
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "richtext",
+      "id": "title",
+      "label": "Title",
+      "default": "<p>Welcome to our store</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Discover our amazing collection</p>"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 20,
+      "max": 80,
+      "step": 2,
+      "unit": "px",
+      "label": "Title size",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "description_size",
+      "min": 12,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Description size",
+      "default": 18
+    },
+    {
+      "type": "header",
+      "content": "Custom code"
+    },
+    {
+      "type": "html",
+      "id": "custom_css",
+      "label": "Custom CSS"
+    },
+    {
+      "type": "html",
+      "id": "custom_js",
+      "label": "Custom JavaScript"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video hero"
+    }
+  ]
+}
+{% endschema %}

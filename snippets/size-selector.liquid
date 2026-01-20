@@ -1,0 +1,73 @@
+{% assign widths = product.metafields.custom.size_selector.value %}
+{% assign heights = product.metafields.custom.height_selector.value %}
+{% assign width_final_key = widths.size | minus:1 %}
+{% assign heights_final_key = heights.size | minus:1 %}
+
+{% assign min_width = widths[0].key %}
+{% assign max_width = widths[width_final_key].key %}
+
+{% assign min_height = heights[0].key %}
+{% assign max_height = heights[heights_final_key].key %}
+
+<div class="product-form">
+
+{% for collection in product.collections %}
+  {% if collection.handle == "pleated-drapes" %}
+    
+      <div style="padding: 20px; font-size: 15px; background-color: #F7F5F3; border-radius: 5px; margin-top: 15px; margin-bottom:15px;">
+               <span style="font-weight:bold;">! Important:</span><br> <span style="font-weight:bold;">Curtain Width Guide </span><br>
+<span style="font-weight:bold;">Pleated Head Style</span><br>
+Split Panels (two sides): Fill in <span style="font-weight:bold;">Each panel = half of the rod’s width</span><br>
+Single Panel (one side): Fill in <span style="font-weight:bold;">Each panel = same as the rod width</span>
+</div>
+  {% endif %}
+
+   {% if collection.handle == "grommet-drapes" %}
+
+    <div style="padding: 20px; font-size: 15px; background-color: #F7F5F3; border-radius: 5px; margin-top: 15px; margin-bottom:15px;">
+               <span style="font-weight:bold;">! Important:</span><br> <span style="font-weight:bold;">Curtain Width Guide </span><br>
+<span style="font-weight:bold;">Grommet Head Style</span><br>
+Split Panels (two sides): Fill in <span style="font-weight:bold;">Each panel = same as the rod’s width</span><br>
+Single Panel (one side): Fill in <span style="font-weight:bold;">Each panel = double the rod width</span>
+</div>
+
+   {% endif %}
+
+
+   {% if collection.handle == "soft-top-drapes" %}
+
+    <div style="padding: 20px; font-size: 15px; background-color: #F7F5F3; border-radius: 5px; margin-top: 15px; margin-bottom:15px;">
+               <span style="font-weight:bold;">! Important:</span><br> <span style="font-weight:bold;">Curtain Width Guide </span><br>
+<span style="font-weight:bold;">Soft Top Head Style</span><br>
+Split Panels (two sides): Fill in <span style="font-weight:bold;">Each panel = same as the rod width</span><br>
+Single Panel (one side): Fill in <span style="font-weight:bold;">Each panel = double the rod width</span>
+</div>
+
+   {% endif %}
+
+
+{% endfor %}
+
+
+  
+<div class="dimension-wrapper">
+    <div class="title">Dimensions</div>
+    <input type="hidden" value="" id="size_and_width" name="{{ title }}" form="{{ 'product-form-' | append: section.id }}">
+    <div class="image-input">
+        <div class="image-con size-image"><img src="{{ 'size.svg' | asset_url }}" width="340" height="340" style="width:100%;" /></div>
+        <div class="input-con">
+            <div class="input-wrapper">
+                <div class="input-label">Width (inches)</div>
+                <input type="number" step="1" min="{{ min_width }}" max="{{ max_width }}" id="dwidth" price="0" />
+                <div class="error-text error-360 error-width">input from {{ min_width }} to {{ max_width }}.</div>
+            </div>
+            <div class="input-wrapper last-input">
+                <div class="input-label">Length (inches)</div>
+                <input type="number" step="1" min="{{ min_height }}" max="{{ max_height }}" id="dheight" price="0" />
+                <div class="error-text error-360 error-height">input from {{ min_height }} to {{ max_height }}.</div>
+            </div>
+            <button type="button" class="confirm-size" onclick="calculateSizePrice()"><span>Confirm Size</span></button>
+        </div>
+    </div>
+</div>
+</div>

@@ -1,0 +1,361 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_NTPmwc": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_dRxLBe": {
+          "type": "heading",
+          "settings": {
+            "heading": "ShapeLock Technique",
+            "heading_size": "hxl"
+          }
+        },
+        "text_iPCmeQ": {
+          "type": "text",
+          "settings": {
+            "text": "Using advanced high-temperature shapelock technique, we ensure every curtain features neat pleats and an elegant, lasting finish",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "heading_dRxLBe",
+        "text_iPCmeQ"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._httpss.mj.runjyKIeA3E1eo_Design_an_elegant_v_a745e233-cdb2-40dc-8138-ab2fe972f4b4_0.png",
+        "image_overlay_opacity": 20,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-5",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "image_with_text_LRnBkd": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_KgfWaU": {
+          "type": "heading",
+          "settings": {
+            "heading": "What is ShapeLock Technique?",
+            "heading_size": "h2"
+          }
+        },
+        "text_cRXzDK": {
+          "type": "text",
+          "settings": {
+            "text": "<p><br/>ShapeLock is a technique that helps curtains hold their shape and pleats over time. Through steaming and setting, the fabric retains a crisp, elegant look—open or closed—adding lasting polish to any space.<br/><br/></p>",
+            "text_style": "body"
+          }
+        },
+        "button_PWLyxf": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_KgfWaU",
+        "text_cRXzDK",
+        "button_PWLyxf"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Above_Floor_0963efc5-5cf0-469e-a33a-6ba9f9aa5014.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_wXFcfD": {
+      "type": "rich-text",
+      "blocks": {
+        "text_7HDmTw": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Why We Choose Shapelock Tech?</h1>"
+          }
+        },
+        "text_66Ea79": {
+          "type": "text",
+          "settings": {
+            "text": "<p><br/>Training your drapery helps it hold its shape, allowing the folds to fall <em><strong>neatly</strong></em> and <em><strong>consistently</strong></em>. <br/>This simple step gives your curtains a tailored, elegant look that lasts—<em><strong>without constant adjustment</strong></em>.<br/><br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_7HDmTw",
+        "text_66Ea79"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "multicolumn_3fzNYJ": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_qaj6NW": {
+          "type": "column",
+          "settings": {
+            "title": "Enhanced Drape and Structure",
+            "text": "<p>The ShapeLock Technique creates uniform pleats and a natural drape, delivering a sophisticated look that complements any modern interior.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_G3BpTe": {
+          "type": "column",
+          "settings": {
+            "title": "Easy Maintenance",
+            "text": "<p>ShapeLocked curtains resist deformation, maintaining their elegant shape even after washing, reducing the need for frequent ironing.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_wC9YgL": {
+          "type": "column",
+          "settings": {
+            "title": "Sterilization and Formaldehyde Removal",
+            "text": "<p>High-temperature treatment sterilizes the fabric and reduces formaldehyde residues, ensuring a safer experience for you and your family.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_qaj6NW",
+        "column_G3BpTe",
+        "column_wC9YgL"
+      ],
+      "settings": {
+        "title": "Benefits Section",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 24,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_WqxLhC": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_MgYb6m": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/image2.jpg",
+            "title": "Before",
+            "text": "<p>Before ShapeLock, curtains often have uneven pleats and lack drape.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_tHtxMm": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/image_6b256f44-3b4a-42e6-b6c5-b5f3aca42d1d.jpg",
+            "title": "After",
+            "text": "<p>After ShapeLock, they exhibit neat pleats, a natural flow, and a significantly elevated aesthetic.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_MgYb6m",
+        "column_tHtxMm"
+      ],
+      "settings": {
+        "title": "Before & After",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_cW4Hkx": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_HxRU4G": {
+          "type": "heading",
+          "settings": {
+            "heading": "How LuxDrape Shapes Its Curtains",
+            "heading_size": "h2"
+          }
+        },
+        "text_8X8UxE": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Step 1:</strong> Molds are prepared specifically for shaping the drapes.<br/><strong>Step 2:</strong> The drapery panels are carefully placed into each mold.<br/><strong>Step 3:</strong> These molds are then arranged onto a shaping rack.<br/><strong>Step 4:</strong> The entire rack is inserted into a specialized steaming chamber.<br/><strong>Step 5:</strong> The chamber is securely sealed.<br/><strong>Step 6:</strong> The process begins with high-temperature steaming, typically lasting two hours.<br/><strong>Step 7:</strong> Once complete, the rack is removed, and the curtains are ready.</p><p><strong>Limitations:</strong></p><ul><li><strong>Maximum Curtain Size:</strong><br/>Width: 160 inches<br/>Length: 246 inches</li><li><strong>Unsupported Header Styles:</strong><br/>Memory Training is not available for the following styles:<br/>Inverted box pleat, rod pocket, grommet, back tape, flat hooks, 4-in-1, tab top, and ripple fold.<br/></li></ul><p><br/><br/></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_HxRU4G",
+        "text_8X8UxE"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._httpss.mj.rune96is69V4pw_How_LuxDrape_Shapes_b3ca7133-5e2a-4f89-bd55-b9231cc23b8d_0_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_7dAKtR": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_yhC97d": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will the hot-pressing process damage my curtains?",
+            "icon": "check_mark",
+            "row_content": "<p>No, the ShapeLock Technique process is carefully controlled to ensure the safety of your curtains. We use precise temperatures (typically between 120°C and 180°C) and professional equipment tailored to the fabric type, such as polyester or velvet, to avoid damage. This process actually strengthens the fabric’s structure, making your curtains more durable and resistant to deformation.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_JGdTpR": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does ShapeLock Technique work on all types of curtains?",
+            "icon": "check_mark",
+            "row_content": "<p><br/>ShapeLock Technique is best suited for thicker fabrics like polyester, velvet, or blackout curtains, which benefit from enhanced pleats and drape. However, it may not be ideal for very lightweight or delicate fabrics, such as sheer silk as these materials are designed for a more natural, flowing look. If you’re unsure about your curtain type, feel free to contact our support team for personalized advice.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_D7m3pG": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How does this process affect the maintenance of my curtains?",
+            "icon": "check_mark",
+            "row_content": "<p>Curtains treated with ShapeLock Technique are easier to maintain. The hot-pressing process sets the pleats and shape, so they resist deformation even after washing. You can clean your curtains as recommended (e.g., machine wash on a gentle cycle or dry clean, depending on the fabric), and they’ll retain their elegant drape without frequent ironing. Always check the care label for specific instructions.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_8RAHHa": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will the curtains lose their shape over time after using this process?",
+            "icon": "check_mark",
+            "row_content": "<p>No, one of the key benefits of ShapeLock Technique is its ability to create a lasting shape. The high-temperature treatment restructures the fabric fibers, ensuring the pleats and drape remain intact even after extended use or washing. This durability makes your curtains a long-term investment for your home.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7tBpmX": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does this process add to the cost of the curtains?",
+            "icon": "check_mark",
+            "row_content": "<p>The ShapeLock Technique process does involve additional steps in production, but we strive to keep our pricing competitive. The added value—such as improved drape, durability, and easier maintenance—makes it a worthwhile investment. You’re paying for a premium product that enhances both the aesthetic and functionality of your space.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_PGKBtM": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I request this process for custom-made curtains?",
+            "icon": "check_mark",
+            "row_content": "<p>Absolutely! At Luxdrape, we offer ShapeLock Technique for custom-made curtains. When placing a custom order, simply let us know your preferences, and we’ll ensure the process is applied to your curtains for a flawless finish. Contact our team if you have specific requirements or questions about customization.<br/><br/><br/><br/></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_yhC97d",
+        "collapsible_row_JGdTpR",
+        "collapsible_row_D7m3pG",
+        "collapsible_row_8RAHHa",
+        "collapsible_row_7tBpmX",
+        "collapsible_row_PGKBtM"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "FAQ",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_NTPmwc",
+    "image_with_text_LRnBkd",
+    "rich_text_wXFcfD",
+    "multicolumn_3fzNYJ",
+    "multicolumn_WqxLhC",
+    "image_with_text_cW4Hkx",
+    "collapsible_content_7dAKtR"
+  ]
+}

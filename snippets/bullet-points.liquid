@@ -1,0 +1,17 @@
+{% assign bullet_points = product.metafields.custom.bullet_points.value %}
+<div class="bullet-points">
+  <ul>
+    {% for item in bullet_points %}
+       <li>
+         <img
+          src="{{ item.icon.value | image_url }}"
+          alt="{{ item.point }}"
+          width="25"
+          height="25"
+        >
+         <span>{{ item.point }}</span>
+       </li>
+    {% endfor %}
+  </ul>
+  
+</div>

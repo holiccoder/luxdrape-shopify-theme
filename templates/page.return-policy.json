@@ -1,0 +1,67 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_mJPxj7": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_PMhEtQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Return & Refund Policy",
+            "heading_size": "h1"
+          }
+        },
+        "text_Q9g3Kc": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Order Cancellation </strong> <br/>You may cancel your order anytime before production or shipping for a full refund. Once your custom product is completed or shipped, cancellations are no longer possible due to its personalized nature.  </p><p><strong>Returns & Refunds </strong> </p><p>Custom Products (Curtains, Shades, Tracks, Pillow Covers)  </p><p>Since each item is handcrafted to your specifications (including cut-to-size hardware), returns are not accepted unless there is a quality defect.  </p><p> Not Satisfied? How We Help:  </p><p>✅ Quality Issues? (Wrong size/color, defects)  </p><p>→ Contact us within 30 days for a free remake or fix, including shipping.  </p><p>✅ Measurement Errors on Your Part?  </p><p>- If adjustments are possible (e.g., panel too wide), we’ll modify them—you cover shipping/fees.  </p><p>- If unfixable (e.g., too short/narrow), get a 50% discount on a new set (within 30 days).  </p><p> </p><p><strong>Non-Custom Products</strong>  </p><p>Adjustable Hardware (Rods, Rings, etc.) → Returnable in original packaging (customer pays return shipping).  </p><p>Swatch Booklets → Final sale, non-returnable.  </p><p><strong>Refund Processing  </strong></p><p>- Approved refunds are issued to your original payment method within 5–10  working days.  </p><p>- For quality-related returns, we cover all shipping costs (no restocking fees).  </p><p><strong>Missing Refunds?  </strong></p><p>1. Check your bank/credit card statement (processing may take 3–5 days).  </p><p>2. Contact your payment provider.  </p><p>3. Still unresolved? Email:    contact@luxdrape.com.  </p>"
+          }
+        },
+        "button_MBN3Um": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_PMhEtQ",
+        "text_Q9g3Kc",
+        "button_MBN3Um"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_mJPxj7"
+  ]
+}

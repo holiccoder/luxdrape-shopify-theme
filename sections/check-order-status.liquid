@@ -1,0 +1,478 @@
+
+<div class="track_order_area">
+<div class="header">
+        <h1>Track Your Order</h1>
+</div>
+
+    <div class="tracking-card">
+        <div class="tracking-section">
+
+            <div class="input-group">
+                <label for="order-number">Order Number</label>
+                <input type="text" id="track_order_id" name="order_id">
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="track_email" name="email">
+            </div>
+
+            <div class="input-group" style="display: flex; justify-content: center;">
+              <button class="track-button" id="track_order">Track</button>
+            </div>
+            
+        </div>
+
+
+        <div class="tracking-result">
+
+
+
+<div class="stepper">
+  <div class="step step-one completed">
+    <div class="circle"><span>&#10003;</span></div>
+    <div class="label">In production</div>
+  </div>
+
+  <div class="step step-two">
+    <div class="circle">02</div>
+    <div class="label">In Laundry and packing</div>
+  </div>
+
+  <div class="step step-three">
+    <div class="circle">03</div>
+    <div class="label">Fulfilled</div>
+  </div>
+</div>
+
+<div class="tracking-table" style="display:flex; justify-content:center;">
+  <table>
+  <thead>
+    <tr>
+      <th>Tracking Carrier</th>
+      <th>Tracking Number</th>
+      <th>Tracking Link</th>
+    </tr>
+  </thead>
+  <tbody class="track-body"></tbody>
+</table>
+</div>
+
+
+ <div class="input-group" style="display: flex; justify-content: center; gap:20px;">
+    
+    <button class="track-button" id="return">RETURN</button>
+</div>
+
+</div>    
+    </div>
+
+    
+
+
+</div>
+
+<style>
+
+.tracking-result {
+    display:none;
+}    
+
+.tracking-result .stepper {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 1200px;
+  margin: 30px auto;
+  justify-content: space-between;
+}
+
+.tracking-result .step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 50px;
+  position:relative;
+}
+
+.tracking-result .circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: black;
+  background: white;
+  font-size: 20px;
+}
+
+.tracking-result .label {
+  font-size: 16px;
+  color: black;
+}
+
+.tracking-result .step.completed .circle {
+  background: black;
+  border-color: black;
+  color: #fff;
+}
+.tracking-result .step.completed .label {
+  color: black;
+  font-weight: 600;
+}
+
+.tracking-result .step.active .circle {
+  border-color: black;
+  color: black;
+}
+.tracking-result .step.active .label {
+  color: black;
+  font-weight: 600;
+}
+
+.tracking-result .curve {
+  flex: 1;
+  height: 40px;
+  position: relative;
+}
+
+.tracking-result .curve::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 18px;
+  height: 6px;
+  border-top: 2px solid #dcdcdc;
+  border-radius: 50%;
+}
+
+
+ 
+     :root {
+            --primary-text-color: #333;
+            --secondary-text-color: #777;
+            --background-color: #f8f8f8;
+            --card-background: #ffffff;
+            --button-color: #000000;
+            --input-border: #ccc;
+        }
+
+
+        .track_order_area {
+            display:flex;
+            max-width:1200px;
+            margin:0 auto;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .track_order_area .header {
+            width: 100%;
+            display:flex;
+            justify-content:center;
+            margin-bottom: 30px;
+            margin-top:100px;
+        }
+
+        .track_order_area .header h1 {
+            font-size: 2.5rem;
+            font-weight: 500;
+            margin: 0;
+        }
+
+      
+        .track_order_area .info-box {
+            width: 100%;
+            margin-bottom: 25px;
+            font-size: 1.5rem;
+            line-height: 1.5;
+            color: var(--secondary-text-color);
+        }
+
+    
+        .track_order_area .tracking-card {
+            background-color: var(--card-background);
+            border: 1px solid #eee;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            padding: 40px;
+            width:100%;
+            display: flex;
+            flex-direction: column; /* Default for desktop/tablet */
+            gap: 40px;
+            position: relative;
+            margin-bottom:130px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Responsive adjustments for mobile */
+        @media (max-width: 768px) {
+            .track_order_area .tracking-card {
+                flex-direction: column; /* Stack vertically on small screens */
+                padding: 20px;
+            }
+            
+            .track_order_area .tracking-section {
+                padding-top: 20px; /* Add padding between stacked sections */
+                border-top: 1px solid #eee;
+            }
+            .track_order_area .tracking-section:first-child {
+                border-top: none;
+            }
+
+
+            .tracking-result .stepper {
+                flex-direction: column;
+                gap: 20px;
+                align-items: flex-start;
+            }
+
+            .step::before, .step::after {
+                display: none;
+            }
+
+        }
+
+        .track_order_area .tracking-section {
+            flex-grow: 1;
+            flex-basis: 0;
+        }
+
+        .track_order_area .input-group {
+            margin-bottom: 25px;
+        }
+
+        .track_order_area .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--primary-text-color);
+        }
+
+        .track_order_area .input-group input[type="text"], .input-group input[type="email"] {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--input-border);
+            border-radius: 4px;
+            box-sizing: border-box; /* Important for padding/border calculation */
+            font-size: 1rem;
+        }
+
+        /* Button Styling */
+        .track_order_area .track-button {
+            background-color: var(--button-color);
+            color: var(--card-background);
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1.4rem;
+            font-weight: 600;
+            transition: background-color 0.2s;
+            width: auto;
+            margin-top:15px;
+            display: inline-block;
+        }
+
+        .track_order_area .track-button:hover {
+            background-color: #333;
+        }
+        
+        /* Specific alignment for the right-side button in the screenshot */
+        .track_order_area .right-button-container {
+            display: flex;
+            justify-content: flex-start;
+            margin-top: 32px; /* Align with the second button on the left */
+        }
+
+
+        /* OR Separator Styling (The most complex part) */
+        .track_order_area .separator-container {
+            position: relative;
+            width: 0; /* Takes no horizontal space */
+            flex-shrink: 0; /* Prevents resizing */
+        }
+        
+        .track_order_area .separator-line {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%; /* Center the line */
+            width: 1px;
+    
+            background-image: linear-gradient(to bottom, #ccc 33%, rgba(255, 255, 255, 0) 0%);
+            background-size: 1px 10px; /* Width 1px, dash length 10px */
+            transform: translateX(-50%);
+        }
+
+        .step::before {
+    transform-origin: center bottom;
+    transform: translateY(-100%) rotate(-25deg);
+}
+
+.step::after {
+    transform-origin: center top;
+    transform: rotate(25deg);
+}
+
+.step::before, .step::after {
+    content: "";
+    height: 45px;
+    width: 1px;
+    background-color: #d1d5da;
+    position: absolute;
+    right: 0;
+    top: 50%;
+}
+
+.step:nth-child(3)::before,
+.step:nth-child(3)::after {
+  display: none;
+}
+
+  table, th, td {
+    border: 1px solid black; /* This creates the border */
+    border-collapse: collapse; 
+    padding: 8px; 
+  }
+   
+    
+</style>
+
+<script>
+
+const postEndpoint = 'https://app.luxdrape.com/api/get-order-status';
+
+document.getElementById("return").addEventListener("click", function(){
+    window.location.reload(); 
+});
+
+
+document.getElementById("track_order").addEventListener("click", function(){
+
+const email = document.getElementById("track_email").value;
+
+const order_id = document.getElementById("track_order_id").value;
+
+
+function renderTableRows(data) {
+  // Use .map() to transform each data object into a template literal string
+  const rowStrings = data.map(item => {
+    if(item.length > 0){
+    return `
+      <tr>
+        <td>${item.company}</td>
+        <td>${item.number}</td>
+        <td><a href="${item.number}" target="_blank">Redirect to Carrier</a></td>
+      </tr>
+    `; 
+    }
+  });
+
+  return rowStrings.join('');
+}
+
+
+const orderQuery = {
+  order_id: order_id,
+  email: email
+};
+
+    if(email == ''){
+        alert("please input your email");
+        return;
+    }
+
+    if(order_id == ""){
+        alert("please input your order id!");
+        return;
+    }
+
+
+           fetch(postEndpoint, {
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/json',
+  },
+  
+  body: JSON.stringify(orderQuery),
+})
+.then(response => {
+  if (!response.ok) {
+    throw new Error(`HTTP error! Status: ${response.status}`);
+  }
+  // APIs often return the newly created resource, so we parse it
+  return response.json();
+})
+.then(data => {
+
+    if(data.message == 'order not found'){
+        alert("Order not found. Please check your Order ID and Email.");
+        return;
+    }
+
+    if(data.message == 'in production'){
+        document.querySelector('.tracking-result').style.display = 'block';
+        document.querySelector(".tracking-section").style.display = 'none';
+        document.querySelector(".tracking-table").style.display = "none";
+        return;
+    }
+
+
+    if(data.message == 'in laundry and packing'){
+      document.querySelector('.tracking-result').style.display = 'block';
+      document.querySelector(".tracking-section").style.display = 'none'; 
+      document.querySelector(".tracking-table").style.display = "none"; 
+      document.querySelector(".step-two > .circle").innerHTML = `<div class="circle"><span>&#10003;</span></div>`;
+      document.querySelector(".step-two").classList.add("completed");
+      return;
+    }
+
+   
+    
+
+   if(data.message == 'fulfilled'){
+      document.querySelector('.tracking-result').style.display = 'block';
+      document.querySelector(".tracking-section").style.display = 'none';
+      document.querySelector(".step-three > .circle").innerHTML = `<div class="circle"><span>&#10003;</span></div>`;
+      document.querySelector(".step-two > .circle").innerHTML = `<div class="circle"><span>&#10003;</span></div>`;
+      document.querySelector(".step-three").classList.add("completed");
+      document.querySelector(".step-two").classList.add("completed");
+
+      const trackinginfo = data.trackinginfo;
+      const tracking_table = document.querySelector('.track-body');
+
+      if(trackinginfo.length > 0){
+          trackinginfo.forEach(item => {
+            if(item.trackingInfo.length > 0){
+                 tracking_table.innerHTML += `
+              <tr>
+                <td>${item.trackingInfo[0].company}</td>
+                <td>${item.trackingInfo[0].number}</td>
+                <td><a href="${item.trackingInfo[0].url}" target="_blank">Redirect to Carrier</a></td>
+              </tr>`;
+            }
+          })       
+      }
+      
+   } else {
+    alert("Order not found or not fulfilled yet.");
+   }
+})
+.catch(error => {
+  console.error('--- POST Error ---');
+  console.error(error);
+});
+    });
+
+</script>

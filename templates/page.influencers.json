@@ -1,0 +1,295 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "slideshow_yCWPpD": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_Rt6gwg": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/christmasbatman._Best_Curtains_for_Sliding_Glass_Doors_Stylis_bbfab87f-4ff1-46cb-93dd-c620ccd484d8_0.png",
+            "heading": "Influencers Program",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 20,
+            "color_scheme": "scheme-5",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_Rt6gwg"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": false,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "multicolumn_YDwMBp": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_JptA8b": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Instagram2.jpg",
+            "title": "",
+            "text": "<p><strong>Instagram Influencer</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_cTt9KT": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Tiktok_icon_svg.png",
+            "title": "",
+            "text": "<p><strong>TikTok Creator</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_TKEQfc": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/youtube-logo-png-46016-1.png",
+            "title": "",
+            "text": "<p><strong>YouTube Influencer</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_UjXHF9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/images.png",
+            "title": "",
+            "text": "<p><strong>Content Creator Blogger</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_JptA8b",
+        "column_cTt9KT",
+        "column_TKEQfc",
+        "column_UjXHF9"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "<strong>Who Can Join Us</strong>",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1752747665e4b5a73a": {
+      "type": "apps",
+      "blocks": {
+        "whatmore_shoppable_videos_app_block_qwLYmH": {
+          "type": "shopify://apps/whatmore-shoppable-videos/blocks/app-block/20db8a72-315a-4364-8885-64219ee48303",
+          "settings": {
+            "heading": "Join Us",
+            "template-type": "template-e",
+            "title-font-size": 40,
+            "title-font-size-portrait": 24,
+            "landscape-padding": 40,
+            "top-bottom-padding": 20,
+            "scroll-video-tile-size": 80,
+            "scroll-video-tile-size-portrait": 80,
+            "min-height": 380
+          }
+        }
+      },
+      "block_order": [
+        "whatmore_shoppable_videos_app_block_qwLYmH"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "rich_text_JiAn9L": {
+      "type": "rich-text",
+      "blocks": {
+        "text_eXTkeF": {
+          "type": "text",
+          "settings": {
+            "text": "<h1><strong>Collaborate for Benefits</strong></h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_eXTkeF"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_XNW38n": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_yekPni": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/usd.png",
+            "title": "",
+            "text": "<p><strong>Up to 10% commission</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_DqBGQq": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/63f426dbb199c5f7483b9bdf01382ebe.png",
+            "title": "",
+            "text": "<p><strong>Free custom curtains</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_G88bfa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/e0008a55ec0c15d7a8656de27da5c580.png",
+            "title": "",
+            "text": "<p><strong>Unique discount for fans</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Y7xwTW": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/68c1048faf6ca2f0aaf41a837c2c3c7b.png",
+            "title": "",
+            "text": "<p><strong>Tailored Design Assistance</strong><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_yekPni",
+        "column_DqBGQq",
+        "column_G88bfa",
+        "column_Y7xwTW"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_kwBPRg": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Y73gap": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>How It Works……</strong>",
+            "heading_size": "h0"
+          }
+        },
+        "text_ntPQCx": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong><br/></strong></p><ul><li><strong>Search for “LuxDrape” on LTK<br/><br/></strong></li><li><strong>Apply to Join Our Creator Campaign<br/><br/></strong></li><li><strong>Start Earning with Every Sale</strong><br/></li></ul>",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Y73gap",
+        "text_ntPQCx"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ltk_luxdrape_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "page-faq-section": {
+      "type": "page-faq-section",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_yCWPpD",
+    "multicolumn_YDwMBp",
+    "1752747665e4b5a73a",
+    "rich_text_JiAn9L",
+    "multicolumn_XNW38n",
+    "image_with_text_kwBPRg",
+    "page-faq-section"
+  ]
+}

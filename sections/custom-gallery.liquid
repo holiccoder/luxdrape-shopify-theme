@@ -1,0 +1,196 @@
+
+<div id="shopify-section-template--19183070281943__banner" class="shopify-section section">
+<link href="//luxdrape.com/cdn/shop/t/1/assets/component-collection-hero.css?v=125511329265726850081740637434" rel="stylesheet" type="text/css" media="all">
+<style data-shopify="">@media screen and (max-width: 749px) {
+    .collection-hero--with-image .collection-hero__inner {
+      padding-bottom: calc(4px + 2rem);
+    }
+  }</style><div class="collection-hero color-scheme-1 gradient">
+  <div class="collection-hero__inner page-width  scroll-trigger animate--fade-in">
+    <div class="collection-hero__text-wrapper">      
+      <h1 class="collection-hero__title">
+        <span class="visually-hidden">Collection: </span>Image Gallery</h1><div class="collection-hero__description rte"><ul>
+<li data-start="20" data-end="115">Get inspired by real home curtain photos.</li>
+<li>See How our curtains can improve overall feel of your home from real examples.</li>
+<li>Click and shop the actual curtains from Luxdrape.</li>
+</ul></div></div></div>
+</div>
+</div>
+
+<section class="gallery-container">
+
+    {% assign gallery = shop.metafields.custom.gallery.value %}
+
+  
+<ul class="gallery-horizontal-list">
+  <li><button type="button">All</button></li>
+  {% for item in gallery %}
+  <li><button type="button" data-category="{{ item.category.value | replace: " ", "-" }}">{{ item.category.value }}</button></li>
+  {% endfor %}
+</ul>
+  
+
+<div class="gallery-grid">
+
+{% for item in gallery %}
+       {% for gallery_item in item.gallery.value %}
+      <a class="gallery-card {{ item.category.value | replace: " ", "-" }}" href="{{ gallery_item.product_url.value }}">
+        <img src="{{ gallery_item.image.value | image_url: width: 500, height: 666 }}" width="500" height="666" alt="{{ gallery_item.title.value }}">
+        <div class="gallery-card-body">
+          <h3>{{ gallery_item.title.value }}</h3>
+          <p>{{ gallery_item.header.value }}</p>
+          <p>Panel Size: {{ gallery_item.panel_width.value }}" W * {{ gallery_item.panel_length.value }}" L</p>
+          <p>Lining: {{ gallery_item.lining.value }}</p>
+        </div>
+      </a>
+       {% endfor %}
+  {% endfor %}
+    </div>
+  </section>
+
+
+<style>
+
+
+  .collection-hero__inner {
+    background: linear-gradient(to right, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0)), url(//luxdrape.com/cdn/shop/files/solid_color.png?v=1756007379);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+  h1.main-page-title {
+     display:none;
+  }
+
+   .gallery-container {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+
+.gallery-grid a {
+  text-decoration:none;
+}
+
+  
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    
+    @media (min-width: 768px) {
+      .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+   
+    .gallery-card {
+      background: #fff;
+      overflow: hidden;
+      text-align: center;
+    }
+
+   
+    .gallery-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .gallery-card-body {
+      padding: 1rem;
+    }
+
+    a.gallery-card h3 {
+      font-size: 2rem;
+      width:fit-content;
+      margin:0 auto;
+      margin-bottom:10px;
+      border-bottom:1px solid #ccc;
+      color:#76774a;
+    }
+
+    .gallery-card p {
+      font-size: 1.5rem;
+      color: #555;
+      margin-top:5px;
+      margin-bottom:5px;
+    }
+
+.gallery-horizontal-list {
+  display: flex;
+  gap: 1rem;           
+  list-style: none;     
+  padding: 0;
+  margin: 0;
+  align-items: center;
+  margin-bottom:20px;
+  border-bottom:1px solid #ccc;
+}
+
+.gallery-horizontal-list li {
+  margin: 0;
+}
+
+/* Button base */
+.gallery-horizontal-list button {
+  background: none;     
+  border: none;        
+  padding: 0.5rem 1rem;
+  font: inherit;       
+  cursor: pointer;
+  text-decoration: none; 
+  color: inherit;
+  font-size:2rem;
+  font-weight:400;
+}
+
+.gallery-horizontal-list button:hover,
+.gallery-horizontal-list button:focus {
+  border-bottom:2px solid black;
+  outline: none; 
+}
+
+.gallery-horizontal-list li:first-child button {
+  border-bottom:2px solid black;
+}
+
+
+@media (max-width: 420px) {
+  .gallery-horizontal-list {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}   
+
+</style>
+
+<script>
+
+document.querySelectorAll('.gallery-horizontal-list button').forEach(button => {
+  button.addEventListener('click', function() {
+    const category = this.getAttribute('data-category');
+    document.querySelector(".gallery-horizontal-list button").style.borderBottom = "none";
+    document.querySelectorAll(".gallery-grid > a").forEach( a => {
+       a.style.display = "none";
+    });
+
+    document.querySelectorAll("."+category).forEach(item => {
+        item.style.display = "block";
+    })
+  });
+});
+
+document.querySelector(".gallery-horizontal-list button").addEventListener('click', function() {
+    document.querySelectorAll(".gallery-grid > a").forEach( a => {
+       a.style.display = "block";
+    });
+
+    document.querySelector(".gallery-horizontal-list button").style.borderBottom = "2px solid black";
+})
+
+</script>

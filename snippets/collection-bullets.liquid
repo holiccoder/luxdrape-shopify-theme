@@ -1,0 +1,179 @@
+<div class="page-width section-bullets">
+    <div class="section-header">
+        <h2 class="title">{{ collection_bullets.title.value }}</h2>
+        <div class="subtitle"></div>
+    </div>
+  <div class="section-content cgrid cgrid--1-col cgrid--2-col-desktop cgrid--2-col-tablet">
+
+      {% for item in collection_bullets.bullet_points.value %}
+    
+        <div class="cgrid__item">
+        
+            <div class="cgrid-item-wrapper">
+
+                <div class="section-content--logo">
+                    <div class="section-logo__wrapper">
+                      <div class="section-logo--number">
+                          <span>{{ forloop.index }}</span>
+                      </div>
+                    </div>
+                </div>
+                
+                <div class="section-content--copy">
+                    <h3 class="section-copy-title">{{ item.title }}</h3>
+                    <div class="section-copy-description">
+                        {{ item.description | metafield_tag }}
+                    </div>
+                </div>
+            </div>
+        </div>
+    {% endfor %}  
+          
+   </div>
+</div>
+
+{% style %}
+
+.section-bullets .section-header h2 {
+    font-size:4rem;
+}
+   .section-bullets .section-header {
+        width: 100%;
+        max-width: 1500px !important;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 36px;
+        text-align: center;
+    }
+
+.section-bullets .section-content {
+    width: 100%;
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding:0;
+}
+
+.section-bullets .cgrid__item {
+  -webkit-box-flex: 1;
+  flex-grow: 1;
+  flex-shrink: 0;
+  width:100%;
+}
+
+.section-bullets .cgrid-item-wrapper {
+    padding: 20px 30px;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.section-bullets .section--kik-logo-wtext .cgrid-item-wrapper {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    height: 100%;
+    padding: 32px;
+    position: relative;
+}
+
+.section-content--logo {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.section-bullets .cgrid__item--logo_with_text_mpR4DP .section-content--logo .section-logo__wrapper {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+}
+
+.section-bullets .section-content--logo .section-logo__wrapper {
+    width: 100%;
+    max-width: 48px !important;
+}
+
+.section-bullets .section-content--logo .section-logo__wrapper .section-logo--number {
+    width: 100%;
+    max-width: 48px !important;
+    height: 48px !important;
+    max-height: 48px !important;
+}
+
+.section-bullets .section-content--logo .section-logo__wrapper .section-logo--number {
+    background-color: #76774a;
+    border-radius: 50%;
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 100%;
+    text-align: center;
+   display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+}
+
+.section-bullets .section--kik-logo-wtext .section-content--logo .section-logo__wrapper .section-logo--number {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    color: #523a28;
+}
+
+@media screen and (min-width: 990px) {
+    .section-bullets .cgrid--2-col-desktop>.cgrid__item {
+        max-width: calc(50% - 8px / 2);
+        width: calc(50% - 4px);
+        width: calc(50% - 8px / 2);
+    }
+}
+
+.section-bullets .cgrid__item--logo_with_text_mpR4DP .section-content--copy .section-copy-title {
+    text-align: left !important;
+}
+
+.section-bullets h3 {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.section-bullets .section--kik-logo-wtext .section-content--copy .section-copy-title {
+    font-size: 28px;
+    line-height: 115%;
+    margin-bottom: 0;
+    width: 100%;
+}
+
+.section-bullets .section--kik-logo-wtext .section-content--copy .section-copy-description {
+    margin-top: 5px;
+    width: 100%;
+}
+
+.collection-bullet > .section-copy-description > .metafield-rich_text_field {
+    font-size:2.2rem;
+}
+
+.section-bullets ul {
+    margin: 0 0 15px 30px;
+    padding: 0;
+    text-rendering: optimizeLegibility;
+}
+
+@media only screen and (max-width:768px){
+    .section-bullets .cgrid-item-wrapper {
+        padding:0;
+    }
+}
+{% endstyle %}

@@ -1,0 +1,65 @@
+{% assign tieback = product.metafields.custom.tieback.value  %}
+{% assign shapelock = product.metafields.custom.shapelock.value %}
+{% assign lining = product.metafields.custom.lining.value %}
+{% assign discounted_price = product.price | times: 0.8 %}
+
+<div class="review-list" id="selected-list">
+
+  <div style="display:flex; justify-content:space-between; font-weight:bold;">
+     <span>Total Prices</span>
+     <span class="bottom-total-price">{{ product.price | money_with_currency }}</span>
+  </div>
+
+  <!-- <div style="display:flex; justify-content:space-between; font-weight:bold;">
+     <span>Discount Prices</span>
+     <div class="bottom-total-price-discount" style="color:red;">(20% Discount Code Has been Applied)$<span class="discount_price">{{ discounted_price | money_without_currency }}</span> USD</div>
+  </div> -->
+
+  <div style="display:flex; flex-direction:column; margin-top:20px;font-weight:bold; line-height:25px;">
+    <div>
+      You've selected:
+    </div>
+
+    <div class="" style="display:flex;">
+      <div class="color-title">Color:</div>
+      <div class="color-value"><span>{{ product.selected_or_first_available_variant.option1 }}</span></div>
+    </div>
+
+    <div class="" style="display:flex;">
+      <div class="color-title">Header:</div>
+      <div class="header-value"></div>
+    </div>
+
+    <div class="" style="display:flex;">
+      <div class="color-title">Size:</div>
+      <div class="size-value"></div>
+    </div>
+{% if lining != nil %}
+    <div class="" style="display:flex;">
+      <div class="color-title">Lining:</div>
+      <div class="lining-value"></div>
+    </div>
+{% endif %}
+
+ {% if tieback != nil %}   
+    <div class="" style="display:flex;">
+      <div class="color-title">Tieback:</div>
+      <div class="tieback-value"></div>
+    </div>
+ {% endif %}   
+
+    {% if shapelock != nil %}
+    <div class="" style="display:flex; gap:5px;">
+      <div class="color-title">Shapelock:</div>
+      <div class="shapelock-value"></div>
+    </div>
+    {% endif %}
+
+    <div class="" style="display:flex;">
+      <div class="color-title">Quantity:</div>
+      <div class="quantity-value">1</div>
+    </div>
+    
+  </div>
+  
+</div>

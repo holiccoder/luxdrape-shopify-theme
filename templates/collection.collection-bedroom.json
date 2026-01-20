@@ -1,0 +1,233 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_BCynqj": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_XHWB7h": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to Choose Drapes for Your Bedroom?",
+            "heading_size": "h2"
+          }
+        },
+        "text_LrAPGN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Finding the perfect bedroom curtains means choosing the right fabric to match your needs for <strong>light control, temperature, privacy</strong>, and <strong>style</strong>. Here’s how to make the right choice:<br/><strong><br/>🌙 Light Control</strong></p><ul><li>Go for <strong>blackout curtains</strong> made of <strong>velvet or polyester</strong> — ideal for blocking sunlight and improving sleep quality.</li><li>Choose <strong>linen or cotton sheers</strong> that gently filter natural light while maintaining a cozy, private feel.</li></ul><p><br/><strong>🌡️ Temperature & Comfort</strong></p><ul><li>For colder seasons, <strong>velvet or thermal-lined polyester</strong> help retain warmth and reduce drafts.</li><li>In warmer climates, <strong>cotton and linen</strong> are breathable, helping regulate temperature while keeping your room airy and fresh.</li></ul><p><br/><strong>🔒 Privacy Protection</strong></p><ul><li>Live near the street or in a high-traffic area? <strong>Layered curtains</strong> (sheer + blackout) give you flexibility — light during the day, full coverage at night.</li><li><strong>Textured linen or cotton fabrics</strong> offer subtle privacy with a soft, natural look.</li></ul><p><br/><strong>✨ Style & Ambience</strong></p><ul><li><strong>Linen & cotton</strong> suit minimalist, Scandinavian, or nature-inspired interiors.</li><li><strong>Velvet </strong>brings richness and elegance, perfect for a luxury bedroom feel.</li><li><strong>Sheer</strong> offers versatility, durability, and is easy to maintain — great for modern lifestyles.<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/></li></ul>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_XHWB7h",
+        "text_LrAPGN"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._httpss.mj.runoYEmD7dlkp8_a_serene_bedroom_wi_9d5e4fc3-8909-45f1-9abb-f347897f911e_3.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_UzPm7Q": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_kDjtpE": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>White</strong>",
+            "text": "<p>White curtains can make your bedroom look more spacious and bright, and are very suitable for small bedrooms. Easily match various styles: modern and simple, Nordic style, Mediterranean style, etc.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_z8PpQp": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Beige and Light Gray</strong>",
+            "text": "<p>Beige curtains and light gray curtains are both neutral curtains. Curtains of this color are installed in the bedroom, which is not too eye-catching, but can also effectively adjust the light, giving people a relaxing and calm feeling. Suitable for modern, simple, Japanese, Nordic and other styles.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_B7xtYQ": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Dark</strong>",
+            "text": "<p>Dark curtains, such as dark gray curtains, dark blue curtains and dark green curtains, can not only effectively block light, but also make the room more stable. Suitable for modern, industrial, retro, European style, etc.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_gwCrTb": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Light Pink or Lavender</strong>",
+            "text": "<p>These colors are soft and romantic, suitable for creating a soft and relaxing bedroom environment. Suitable for pastoral style, romantic style, modern and simple style, etc.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_AHLbtW": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Warm Yellow or Gold</strong>",
+            "text": "<p>Warm-toned curtains can bring a warm feeling to the bedroom, giving people a comfortable and relaxing mood. Suitable for traditional style, pastoral style, retro style, etc.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_nygXp7": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Brown or Coffee Color</strong>",
+            "text": "<p>Brown and coffee color have a warm and calm temperament, which can add a natural atmosphere to the bedroom, suitable for creating a warm and quiet sleeping environment. Suitable for pastoral style, country style, modern simplicity, etc.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_kDjtpE",
+        "column_z8PpQp",
+        "column_B7xtYQ",
+        "column_gwCrTb",
+        "column_AHLbtW",
+        "column_nygXp7"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "How to Choose the Curtain Color for Bedroom?",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_kbbPXg": {
+      "type": "rich-text",
+      "blocks": {
+        "text_T9xXVR": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Bedroom Curtain Accessories and Headers</h2>"
+          }
+        },
+        "text_bwfNtG": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The beauty of drapes for bedroom can be enhanced by matching the right accessories and curtain head styles:</p><ul><li><strong>Curtain Rods:</strong> Choose sturdy, retractable and adjustable curtain rods and their colors.</li><li><strong>Tiebacks:</strong> Decorative ties or buckles can keep the curtains in an elegant open state.</li><li><strong>Curtain Headers:</strong> Optional styles such as grommets, rod pockets and pinch pleats. You can learn about the <a href=\"https://luxdrape.com/pages/header-style\" target=\"_blank\" title=\"https://luxdrape.com/pages/header-style\"><span style=\"text-decoration:underline\">Curtain Headers Styles</span> </a>before choosing.</li><li><strong>Lining Types:</strong> You can add insulation or blackout lining to your window curtains for bedroom to achieve the perfect retreat.</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "text_T9xXVR",
+        "text_bwfNtG"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_9eEpUy": {
+      "type": "rich-text",
+      "blocks": {
+        "text_g4MXUc": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Tips for Selecting the Curtains for Bedroom</h2>"
+          }
+        },
+        "text_yM4gAn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Choosing the right drape size for bedroom is essential to creating a sophisticated look:<br/><strong>1. Measure</strong></p><ul><li>Check out our professional window <a href=\"https://luxdrape.com/pages/drapery-measurement-guide\" target=\"_blank\" title=\"https://luxdrape.com/pages/drapery-measurement-guide\"><span style=\"text-decoration:underline\">Drapery Measuring Guide</span></a> guide from LuxDrape.</li></ul><p><strong>2. Choose the right living room curtain width and height </strong></p><ul><li>You can use our professional <a href=\"https://luxdrape.com/pages/drapery-measurement-tool\" target=\"_blank\" title=\"https://luxdrape.com/pages/drapery-measurement-tool\"><span style=\"text-decoration:underline\">Drapery Measurement Tool</span> </a>to quickly get the size we recommend for you.<br/></li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "text_g4MXUc",
+        "text_yM4gAn"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "image_with_text_BCynqj",
+    "multicolumn_UzPm7Q",
+    "rich_text_kbbPXg",
+    "rich_text_9eEpUy"
+  ]
+}

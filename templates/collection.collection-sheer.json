@@ -1,0 +1,171 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_RUag7J": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_DQkair": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Sheer curtains for living room</strong>",
+            "text": "<p>White sheer curtains infuse natural light, creates an airy ambiance, and offers a touch of privacy.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_fAdfDb": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Semi Sheer curtains for bedroom</strong>",
+            "text": "<p>Semi sheer curtains filter sunlight gently, add a soft, romantic vibe, and maintain a sense of seclusion.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_G4tQNf": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Sheer curtains for kitchen</strong>",
+            "text": "<p>Diffuse sunlight to prevent glare, maintain brightness, and enhance the culinary atmosphere.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_HtGHRn": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Sheer curtains for bathroom</strong>",
+            "text": "<p>Offer privacy while allowing ample light, create a spa-like feel, and complement the décor effortlessly.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_DQkair",
+        "column_fAdfDb",
+        "column_G4tQNf",
+        "column_HtGHRn"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "<strong>Semi Sheer Curtain Application</strong>",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_wxAJiW": {
+      "type": "multirow",
+      "blocks": {
+        "row_CqhTDM": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/1_1.png",
+            "caption": "",
+            "heading": "Sheer Drapery",
+            "text": "<p>Sheer curtains offer a quiet sophistication that blends function with beauty. Their translucent fabric brings softness and versatility to any space.</p><p><br/><strong>Light Control: </strong>Sheer curtains gently diffuse sunlight, creating a warm, inviting glow without blocking natural light.<br/><strong>Subtle yet Refined:</strong>With their airy texture and graceful drape, sheer curtains add a refined, light-filled aesthetic to interiors.<br/></p><p><strong>Layering Capability:</strong>Pairing sheers with heavier drapes or blinds enhances privacy, insulation, and light control while adding depth and dimension to window treatments.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_ej7RHA": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/fabrics.jpg",
+            "caption": "",
+            "heading": "What is Semi Curtains ？",
+            "text": "<p>Sheer curtains are made from lightweight, translucent fabrics that let natural light in while offering gentle privacy. Ranging from semi-transparent to fully sheer, they bring a soft, airy touch to any room.</p><p>Use them alone for a light, delicate look, or layer with heavier drapes or blackout curtains to enhance both style and functionality. Ideal for softening a space, sheer panels are a versatile choice in any window treatment design.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_q889zB": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/Sheer-Softop-1_1.png",
+            "caption": "",
+            "heading": "Ways to Style Sheer Curtains",
+            "text": "<p><strong>Fabric Choice:</strong> Linen sheers offer an airy, natural feel, while polyester blends are a practical option for easy care.</p><p><strong>Pattern Selection:</strong> Solid sheers suit any interior style with their simplicity, while subtle stripes or florals add soft texture without overpowering the space.</p><p><strong>Layering Tip:</strong> Pair sheers with heavier drapes to balance softness and function—use sheers to diffuse light and add depth, and let the heavier curtains handle privacy and insulation.<br/></p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_CqhTDM",
+        "row_ej7RHA",
+        "row_q889zB"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "multicolumn_RUag7J",
+    "multirow_wxAJiW"
+  ]
+}

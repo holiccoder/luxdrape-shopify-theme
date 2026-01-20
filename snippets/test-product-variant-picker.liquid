@@ -1,0 +1,117 @@
+  {% comment %}
+  Renders product variant-picker
+
+  Accepts:
+  - product: {Object} product object.
+  - block: {Object} passing the block information.
+  - product_form_id: {String} Id of the product form to which the variant picker is associated.
+  Usage:
+  {% render 'product-variant-picker', product: product, block: block, product_form_id: product_form_id %}
+{% endcomment %}
+{%- unless product.has_only_default_variant -%}
+  <variant-selects
+    id="variant-selects-{{ section.id }}"
+    data-section="{{ section.id }}"
+    {{ block.shopify_attributes }}
+   style="position:relative; border-bottom:1px solid #ccc;">
+    {%- for option in product.options_with_values -%}
+      {%- liquid
+        assign swatch_count = option.values | map: 'swatch' | compact | size
+        assign picker_type = block.settings.picker_type
+
+        if swatch_count > 0 and block.settings.swatch_shape != 'none'
+          if block.settings.picker_type == 'dropdown'
+            assign picker_type = 'swatch_dropdown'
+          else
+            assign picker_type = 'swatch'
+          endif
+        endif
+      -%}
+      {%- if picker_type == 'swatch' -%}
+        <fieldset class="js product-form__input product-form__input--swatch">
+          <legend
+            class="form__label left-side"
+            id="colorLegend"
+            style="display:flex; justify-content:flex-start; align-items:center; gap:10px; cursor:pointer; width:100%;"
+          >
+            <span class="number-selected">1</span>
+            <span class="attribute-title" style="font-size:17px;">{{ option.name }}</span>
+            <span data-selected-value style="font-weight:bold;" class="current-color-value">
+              {{- option.selected_value -}}
+            </span>
+          </legend>
+
+          <div class="color-options">
+             <div>
+               <a href="{{ product.metafields.custom.order_fabric_swatches_link.value }}" target="_blank" style="text-decoration:none; color:black;">
+                 Order Fabric Swatches
+               </a>
+             </div>
+             <div>
+                {% render 'product-variant-options',
+                   product: product,
+                   option: option,
+                   block: block,
+                   picker_type: picker_type
+                 %}
+              </div>
+          </div>
+          
+          
+        </fieldset>
+      {%- elsif picker_type == 'button' -%}
+        <fieldset class="js product-form__input product-form__input--pill">
+          <legend class="form__label">{{ option.name }}</legend>
+          {% render 'product-variant-options',
+            product: product,
+            option: option,
+            block: block,
+            picker_type: picker_type
+          %}
+        </fieldset>
+      {%- else -%}
+        <div class="product-form__input product-form__input--dropdown">
+          <label class="form__label" for="Option-{{ section.id }}-{{ forloop.index0 }}">{{ option.name }} </label>
+          <div class="select">
+            {%- if picker_type == 'swatch_dropdown' -%}
+              <span
+                data-selected-value
+                class="dropdown-swatch"
+              >
+                {% render 'swatch', swatch: option.selected_value.swatch, shape: block.settings.swatch_shape %}
+              </span>
+            {%- endif -%}
+            <select
+              id="Option-{{ section.id }}-{{ forloop.index0 }}"
+              class="select__select"
+              name="options[{{ option.name | escape }}]"
+              form="{{ product_form_id }}"
+            >
+              {% render 'product-variant-options',
+                product: product,
+                option: option,
+                block: block,
+                picker_type: picker_type
+              %}
+            </select>
+            <span class="svg-wrapper">
+              {{- 'icon-caret.svg' | inline_asset_content -}}
+            </span>
+          </div>
+        </div>
+      {%- endif -%}
+    {%- endfor -%}
+
+    <div style="position:absolute; top:0px; right:0px;" id="toggleColor">
+      <svg xmlns="http://www.w3.org/2000/svg" width="10.414" height="5.707" viewBox="0 0 10.414 5.707">
+        <path id="Path_8" data-name="Path 8" d="M0,4.5,4.5,0,9,4.5" transform="translate(9.707 5.207) rotate(180)" fill="none" stroke="#202020" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+      </svg>
+    </div>
+
+    <script type="application/json" data-selected-variant>
+      {{ product.selected_or_first_available_variant | json }}
+    </script>
+  </variant-selects>
+{%- endunless -%}
+
+{% render 'product-accordion' %}

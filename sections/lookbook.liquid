@@ -1,0 +1,446 @@
+{% assign lookbook = shop.metafields.custom.lookbook.value %}
+
+<div id="shopify-section-lookbook-template" class="shopify-section section">
+
+   <section>
+       {% for item in lookbook %}
+        {% assign position_count = item.positions.value.count %}
+<div class="lookbook-item">
+<picture>
+  <source media="(max-width: 480px)" srcset="{{ item.mobile_image | image_url }}">
+  <source media="(min-width: 481px)" srcset="{{ item.image | image_url }}">
+  <img src="{{ item.image | image_url }}" width="100%" height="100%" alt="{{ item.title }}">
+</picture>
+
+   {% for it in item.positions.value %}
+    <div class="position-ping" onclick="lookbookopenModal(this, {{ forloop.index | minus: 1 }})" data-left="{{ it.left.value }}%" data-top="{{ it.top.value }}%" mobile-data-left="{{  it.mobile_left.value }}%" mobile-data-top="{{ it.mobile_top.value }}%">
+    <div>{{ it.pin_title.value }}</div>
+    </div>
+   {% endfor %}
+
+<div class="lookbook-modal">
+  <div class="lookbook-modal-content">
+    <span class="lookbook-modal-count"></span>
+    <span class="lookbook-modal-close" onclick="lookbookcloseModal(this)">&times;</span>
+    <div class="position-arrow left" onclick="lookbookslide(-1, this)">&#10094;</div>
+    <div class="position-arrow right" onclick="lookbookslide(1, this)">&#10095;</div>
+
+    <div class="position-slider">
+      {% for it in item.positions.value %}
+      <div class="position-card">
+        <div class="position-card-body">
+          <h3>{{ it.title.value }}</h3>
+          <p>{{ it.secondary_title.value }}<br>from ${{ it.price.value }}</p>
+        </div>
+        <img src="{{ it.image | image_url }}" width="" height="" alt="{{ it.title.value }}">
+        <a href="{{ it.product_url }}" target="_blank">Visit Link</a>
+      </div>
+     {% endfor %}
+    </div>
+  </div>
+</div>
+
+  <button class="img-count-btn" onclick="lookbookopenModal(this, 0)">
+    <svg t="1759042990147" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="5905" width="18" height="18"><path d="M338 37.3l7.4 163.8-210.7 353.1 157.8 110.5L104.4 981l8.2 5.7 232.9-285 157.8 110.5L763 493.6l156.5-49.1L338 37.3z m-135.9 503l173.2-292.6L709 481.4 493.4 744.3l-291.3-204z m546-94.4l-1.8 0.6-351-245.8-0.1-1.9-2.8-62.4 415.2 290.8-59.5 18.7z" fill="#2c2c2c" p-id="5906"></path></svg><span>{{ position_count }}</span>
+  </button>
+
+    </div>
+      {% endfor %}
+   </section>
+
+</div>
+
+
+<style>
+
+  #shopify-section-lookbook-template {
+        max-width:1600px;
+        margin:0 auto;
+  }
+
+   
+.img-count-btn {
+   position:absolute;
+   left:5%;
+   bottom:5%;
+   border:none;
+   display:flex;
+   justify-content:center;
+   border-radius:5px;
+   justify-content:center;
+   gap:3px;
+   font-size:16px;
+   background-color:white;
+   padding:8px;
+}
+
+.lookbook-item {
+  position:relative;
+  max-width: 1600px;
+  margin:0 auto;
+}
+
+.lookbook-item img {
+  width:100%;
+  height: auto;
+}
+
+.position-ping {
+ --uib-size: 16px;
+ --uib-speed: 1s;
+ --uib-color: white;
+ position: absolute;
+ top:15%;
+ left:15%;
+ height: var(--uib-size);
+ width: var(--uib-size);
+ border:1px solid #333;
+ border-radius:50%;
+ cursor: pointer;
+}
+
+.position-ping > div {
+   font-size: 16px;
+    line-height: 16px;
+    color: #fff;
+    position: absolute;
+    left: 28px;
+    background: #00000080;
+    border-radius: 14px;
+    padding: 6px 10px;
+    white-space: nowrap;
+    margin-top:-5px;
+}
+
+.position-ping::before,
+.position-ping::after {
+ content: '';
+ position: absolute;
+ top: 0;
+ left: 0;
+ height: 100%;
+ width: 100%;
+ border-radius: 50%;
+ background-color: var(--uib-color);
+ animation: pulse7132 var(--uib-speed) linear infinite;
+ transform: scale(0);
+ opacity: 0;
+}
+
+.position-ping::after {
+  animation-delay: calc(var(--uib-speed) / -2);
+}
+
+.lookbook-modal {
+    display: none;
+      position: absolute;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      overflow: hidden;
+}
+
+.lookbook-modal-content {
+      background: transparent;
+      width: 100%;
+      height: 100%;
+      position: relative;
+      padding: 40px 60px;
+      box-sizing: border-box;
+}
+
+.lookbook-modal-close {
+      position: absolute;
+      top: 15px;
+      right: 25px;
+      color: #fff;
+      font-size: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      z-index: 1100;
+    }
+
+    .lookbook-modal-count {
+        position: absolute;
+      top: 15px;
+      left: 25px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      z-index: 1100;
+    }
+
+  .position-slider {
+      display: flex;
+      overflow-x: hidden;
+      gap: 20px;
+      transition: transform 0.4s ease;
+      margin-top:7%;
+    }
+
+   
+ .position-card {
+      flex: 0 0 calc(33.333% - 20px); 
+      background: #fff;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      display: flex;
+      flex-direction: column;
+      opacity: 0.5;
+      transition: opacity 0.3s ease;
+      padding:15px;
+}
+
+    .position-card.active {
+      opacity: 1;
+    }
+
+    .position-card img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .position-card-body {
+      padding: 5px;
+      flex: 1;
+    }
+
+    .position-card h3 {
+      margin: 0 0 0px;
+      font-size: 2rem;
+    }
+
+    .position-card p {
+      margin: 0 0 15px;
+      font-size: 1.6rem;
+      color: #555;
+    }
+
+    .position-card a {
+      display: block;
+      text-align: center;
+      padding: 10px;
+      background: #a55338;
+      color: #fff;
+      text-decoration: none;
+      border-top: 1px solid #ddd;
+      margin-top:20px;
+      margin-bottom:-14px;
+    }
+
+    .position-card a:hover {
+      background: darkred;
+    }
+
+     .position-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 30px;
+      color: #333;
+      background: white;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      text-align: center;
+      line-height: 40px;
+      cursor: pointer;
+      z-index: 1050;
+      user-select: none;
+    }
+
+    .position-arrow.left { left: 10px; }
+    .position-arrow.right { right: 10px; }
+
+    /* Mobile View: 1 card per row */
+    @media (max-width: 768px) {
+      .position-card {
+        flex: 0 0 86%;
+        padding:10px;
+        margin-top:40%;
+      }
+
+      .lookbook-modal-content {
+        padding: 0px;
+      }
+    }
+
+@keyframes pulse7132 {
+ 0% {
+  transform: scale(0);
+  opacity: 1;
+ }
+
+ 100% {
+  transform: scale(1);
+  opacity: 0;
+ }
+}
+
+</style>
+
+<script>
+
+const btns = document.querySelectorAll(".position-ping");
+
+function isMobile() {
+  return window.innerWidth < 768;
+}
+
+if(isMobile()){
+    const position_cards = document.querySelectorAll('.position-card > img');
+    position_cards.forEach(card => {
+        card.style.height = "auto";
+        card.style.width = "100%";
+    });
+}
+
+btns.forEach(btn => {
+  const left = btn.getAttribute("data-left");
+  const top = btn.getAttribute("data-top");
+  const mobileLeft = btn.getAttribute("mobile-data-left");
+  const mobileTop = btn.getAttribute("mobile-data-top");
+
+  if (isMobile()) {
+    btn.style.left = mobileLeft;
+    btn.style.top = mobileTop;
+  }
+  btn.style.left = left;
+  btn.style.top = top;
+});
+
+  function lookbookopenModal(el, index) {
+    el.parentElement.querySelector(".lookbook-modal").style.display = "block";
+    const slider = el.parentElement.querySelector('.position-slider')
+    const cards = slider.querySelectorAll(".position-card");
+    const left_arrow = el.parentElement.querySelector('.position-arrow.left')
+    const right_arrow = el.parentElement.querySelector('.position-arrow.right')
+    const lookbook_count = el.parentElement.querySelector('.lookbook-modal-count')
+    lookbook_count.innerHTML = (index + 1) + " / " + cards.length;
+    card_width = cards[0].offsetWidth - 20;
+    slider_width = slider.offsetWidth;
+
+    if(cards.length == 1){
+        left_arrow.style.display = "none";
+        right_arrow.style.display = "none";
+        slider.style.justifyContent = "center";
+    }
+
+    cards.forEach(card => {
+            card.classList.remove("active");
+            card.style.opacity = "0.5";
+        });
+
+    if(index == 0){
+         left_arrow.style.display = "none";
+         isMobile() ? slider.style.transform = "translateX(5%)" : slider.style.transform = "translateX(33.33%)";
+    }
+
+    if(index == cards.length - 1 ){
+         
+         const percentage = slider_width/(cards.length * card_width) * 100;
+         const percent = percentage.toFixed(2);
+
+         if(cards.length == 2){
+            slider.style.transform = `translateX(0%)`;
+         }else{
+            slider.style.transform = `translateX(${-percent}%)`;
+         }
+
+         if(cards.length == 3 && index == 2){
+             slider.style.transform = `translateX(-33.3%)`;
+         }
+
+         slider.style.overflowX = "visible";
+         right_arrow.style.display = "none";
+    }
+
+    cards[index].classList.add("active");
+    cards[index].style.opacity = "1";
+
+    if(isMobile()){
+        slider.style.transform = `translateX(${-index*95}%)`;
+    }
+  }
+
+  function lookbookcloseModal(el) {
+    el.parentElement.parentElement.style.display = "none";
+    document.body.style.overflow = "auto";
+    const slider = el.parentElement.parentElement.querySelector('.position-slider');
+    slider.style.transform = "translateX(0)"
+    //show two arrows
+    el.parentElement.parentElement.querySelector('.position-arrow.left').style.display = "block";
+    el.parentElement.parentElement.querySelector('.position-arrow.right').style.display = "block";
+  }
+
+  function lookbookslide(direction, el) {
+    const slider = el.parentElement.querySelector('.position-slider');
+    const cards = slider.querySelectorAll(".position-card");
+    const card_width = cards[0].style.width
+    const activeCard = slider.querySelector(".position-card.active");
+    let startIndex = Array.from(cards).indexOf(activeCard);
+    const left_arrow = el.parentElement.querySelector('.position-arrow.left')
+    const right_arrow = el.parentElement.querySelector('.position-arrow.right')
+    lookbook_count = el.parentElement.querySelector('.lookbook-modal-count')
+    
+
+    const cardWidth = cards[0].offsetWidth;
+
+    let nextIndex = startIndex + direction;
+
+    lookbook_count.innerHTML = (nextIndex + 1) + " / " + cards.length;
+
+    cards.forEach((card, i) => {
+      card.classList.remove("active");
+      card.style.opacity = "0.5";
+    });
+
+    if(startIndex == 0){
+         slider.style.transform = `translateX(-3%)`;
+         slider.style.overflowX = "visible";
+    }else{
+
+         if(nextIndex >= 2)
+         {
+            let countIndex = nextIndex - 1;
+            slider.style.transform = `translateX(${-countIndex * cardWidth}px)`;
+         }
+         
+         if(nextIndex == 1){
+            slider.style.transform = `translateX(-0%)`;
+         }
+
+         if(nextIndex == 0){
+            slider.style.transform = `translateX(33.33%)`;
+         }
+
+         if(nextIndex == cards.length - 1){
+            right_arrow.style.display = "none";
+         }else{
+            right_arrow.style.display = "block";
+         }
+    }
+
+    left_arrow.style.display = "block";
+
+    if (cards[nextIndex]) {
+      cards[nextIndex].classList.add("active");
+      cards[nextIndex].style.opacity = "1";
+      slider.style.overflowX = "block";
+    }
+
+    if(nextIndex == 0){
+         left_arrow.style.display = "none";
+    }
+
+    if(isMobile()){
+        slider.style.transform = `translateX(${-nextIndex*95}%)`;
+    }
+
+  }
+
+</script>

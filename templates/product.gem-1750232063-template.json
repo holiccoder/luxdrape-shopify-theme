@@ -1,0 +1,220 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "text_nNEj7U": {
+          "type": "text",
+          "settings": {
+            "text": "<a href=\"\/collections\/fabric-booklets\" title=\"Fabric Booklets\">Order Swatches<\/a>",
+            "text_style": "body"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_qBcai8": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "square"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "avada_boost_sales_trust_badge_app_badge_v2_block_EMztdh": {
+          "type": "shopify:\/\/apps\/avada-boost-sales-trust-badge\/blocks\/app-badge-v2-block\/45454b7f-f6a7-4852-b770-8e0c3992a226",
+          "settings": {
+            "badge_id": "AVD-73132246"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "complementary_fT447q": {
+          "type": "complementary",
+          "settings": {
+            "block_heading": "Pairs well with",
+            "make_collapsible_row": false,
+            "icon": "price_tag",
+            "product_list_limit": 10,
+            "products_per_page": 2,
+            "pagination_style": "dots",
+            "image_ratio": "portrait",
+            "enable_quick_add": false
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_nNEj7U",
+        "price",
+        "judge_me_reviews_preview_badge_qBcai8",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "avada_boost_sales_trust_badge_app_badge_v2_block_EMztdh",
+        "description",
+        "share",
+        "complementary_fT447q"
+      ],
+      "custom_css": [
+        "h1 {font-size: 30px !important;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "1746496837a54d79d2": {
+      "type": "apps",
+      "blocks": {
+        "fether_widget_block_wUMqey": {
+          "type": "shopify:\/\/apps\/fether\/blocks\/widget-block\/f96a0d1a-35b8-40ef-ad54-1cb7fb011e11",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "fether_widget_block_wUMqey"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "product_description_AdwKhw": {
+      "type": "product-description",
+      "custom_css": [],
+      "settings": {
+        "custom_text": "Welcome to my section"
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "17478991416b417d86": {
+      "type": "apps",
+      "blocks": {
+        "avada_seo_suite_avada_faqs_Yjhdwj": {
+          "type": "shopify:\/\/apps\/avada-seo-suite\/blocks\/avada-faqs\/15507c6e-1aa3-45d3-b698-7e175e033440",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "avada_seo_suite_avada_faqs_Yjhdwj"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "174953039302f3faa8": {
+      "type": "apps",
+      "blocks": {
+        "whatmore_shoppable_videos_app_block_6hbNRq": {
+          "type": "shopify:\/\/apps\/whatmore-shoppable-videos\/blocks\/app-block\/20db8a72-315a-4364-8885-64219ee48303",
+          "settings": {
+            "heading": "Watch and Buy",
+            "template-type": "template-h",
+            "title-font-size": 40,
+            "title-font-size-portrait": 24,
+            "landscape-padding": 40,
+            "top-bottom-padding": 20,
+            "scroll-video-tile-size": 80,
+            "scroll-video-tile-size-portrait": 80,
+            "min-height": 380
+          }
+        }
+      },
+      "block_order": [
+        "whatmore_shoppable_videos_app_block_6hbNRq"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "174096849476c8ba6d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_cLLTTM": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_cLLTTM"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1746496837a54d79d2",
+    "product_description_AdwKhw",
+    "related-products",
+    "17478991416b417d86",
+    "174953039302f3faa8",
+    "174096849476c8ba6d"
+  ]
+}

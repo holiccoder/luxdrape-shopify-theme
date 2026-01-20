@@ -1,0 +1,118 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_Rcktn6": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_8dyJ7r": {
+          "type": "heading",
+          "settings": {
+            "heading": "Drape Installation Guide",
+            "heading_size": "h1"
+          }
+        },
+        "text_WYCGGF": {
+          "type": "text",
+          "settings": {
+            "text": "Perfect your drape installation with clear guidance—no matter your experience level.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8dyJ7r",
+        "text_WYCGGF"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._Use_a_tape_measure_to_measure_window_sizes_t_90a5c660-bf8f-403b-9c26-6b2e99156609_0.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "multicolumn_X3qBi4": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_jL3Rx9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/christmasbatman._httpss.mj.runJDciCtrRnhc_Regular_round_gromm_421e5117-e40a-48d8-a99a-12298fdbcce3_0.png",
+            "title": "",
+            "text": "",
+            "link_label": "Grommet Drapes",
+            "link": "https://cdn.shopify.com/s/files/1/0744/8598/9591/files/LUXDRAPErommet_Drapery_Installation.pdf?v=1744363336"
+          }
+        },
+        "column_FMQKTQ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/image-swatches-1_1_1744178930819-1744179594.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "Pleat Drapes",
+            "link": "https://cdn.shopify.com/s/files/1/0744/8598/9591/files/LD-PleatInstallation_466cab66-4ba4-4666-9ba1-b55c9c2f3b42.pdf?v=1744423905"
+          }
+        },
+        "column_3Kpm8z": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/WPS_1_51c69f5a-b587-46d5-91cc-bea44a1f76cd.png",
+            "title": "",
+            "text": "",
+            "link_label": "Soft Top Drapes",
+            "link": "https://cdn.shopify.com/s/files/1/0744/8598/9591/files/LUXDRAPERodPocketInstallation.pdf?v=1744870563"
+          }
+        }
+      },
+      "block_order": [
+        "column_jL3Rx9",
+        "column_FMQKTQ",
+        "column_3Kpm8z"
+      ],
+      "settings": {
+        "title": "How to Install",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_Rcktn6",
+    "multicolumn_X3qBi4"
+  ]
+}

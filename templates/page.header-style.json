@@ -1,0 +1,869 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_Jz7K9U": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_kqk8VT": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hanging Header Style",
+            "heading_size": "h0"
+          }
+        },
+        "text_ftymzi": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Curtain header styles affect both the appearance and functionality of your space. Before choosing, think about the purpose your drapes will serve in your room.</p><p></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_kqk8VT",
+        "text_ftymzi"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 32
+      }
+    },
+    "multicolumn_aUkWXY": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_afKEVh": {
+          "type": "column",
+          "settings": {
+            "title": "Pleated",
+            "text": "<p>Structured and Timeless.<br/>Pleated curtains provide a tailored and polished look, adding elegance to any room. Available in various styles like pinch pleat and box pleat, they create a formal and sophisticated ambiance.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_MaWxAk": {
+          "type": "column",
+          "settings": {
+            "title": "Grommet",
+            "text": "<p>Modern and Sleek.<br/>Grommet curtains feature metal rings at the top, making them easy to slide open and close. Their clean lines and modern finish make them a great fit for contemporary interiors.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_3hrGyi": {
+          "type": "column",
+          "settings": {
+            "title": "Soft Top",
+            "text": "<p>Relaxed and Casual Elegance<br/>Soft Top curtains offer a relaxed and flowing look, perfect for creating a casual and cozy atmosphere. The natural drape allows the fabric to hang beautifully, making it ideal for living rooms and bedrooms.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_ktcqwW": {
+          "type": "column",
+          "settings": {
+            "title": "Ripple Fold",
+            "text": "<p>Contemporary and Uniform<br/>Ripple Fold curtains create soft, consistent waves for a sleek and minimalist look. Their smooth, continuous folds offer a modern touch while ensuring easy operation.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_afKEVh",
+        "column_MaWxAk",
+        "column_3hrGyi",
+        "column_ktcqwW"
+      ],
+      "settings": {
+        "title": "Find Your Perfect Curtain Header Style",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_qCkjcf": {
+      "type": "rich-text",
+      "blocks": {
+        "text_hWYqQB": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Pleated</h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_hWYqQB"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "image_with_text_zbWREP": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_tyiwpm": {
+          "type": "heading",
+          "settings": {
+            "heading": "PINCH PLEAT",
+            "heading_size": "h2"
+          }
+        },
+        "text_FmPxD7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pinch pleats are more gathered than other headings and have permanent sewn-in pleats for a more luxurious look. It is also called Double Pleated.<br/>Panel width is the width that pleats already set. <strong>200% fabric width is used for pleats.</strong><br/>It works for the track, traverse rod, channel rod, and pole with rings.<br/>Comes with adjustable plastic pin hooks.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_tyiwpm",
+        "text_FmPxD7"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_8ae7248a-4944-459e-bee3-62fad7918d72.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_GCcPW4": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Q4XNbP": {
+          "type": "heading",
+          "settings": {
+            "heading": "Pinch Pleat with Back Tab",
+            "heading_size": "h2"
+          }
+        },
+        "text_qy6Na9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A traditional pinch pleat design combined with a back tab for versatile hanging options. The back tab height is 8 cm, suitable for rods with a diameter of 1.5 inches or smaller.</p><p><strong>Hanging Options:</strong> Can be hung on rings or directly on the rod using the back tab.</p><p><strong>Measurement Note:</strong> Height may vary depending on the hanging method.</p><p><strong>Included:</strong> Comes with adjustable plastic pin hooks.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Q4XNbP",
+        "text_qy6Na9"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_22e0caf3-f49d-4293-85d4-11598f3923b0.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_gHWcAe": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_WJktLU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Triple Pleat",
+            "heading_size": "h2"
+          }
+        },
+        "text_GxGqwy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Triple pleat curtains have three sewn-in pleats per fold, providing a more gathered and luxurious finish than pinch pleats. </p><ul><li>The fullness is 2.5 for a single panel measuring 50 inches or less</li><li>The fullness is 2.3 to 2.5 for a single panel exceeding 50 inches.</li></ul><p><strong>Panel Width:</strong> Pleats are pre-set to the panel width.</p><p><strong>Hanging Options:</strong> Compatible with tracks, traverse rods, channel rods, and poles with rings.</p><p><strong>Included:</strong> Comes with adjustable plastic pin hooks.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WJktLU",
+        "text_GxGqwy"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_abde95ce-8e9c-4606-855f-3d8c455df549.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_dEGhV4": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_cywxMh": {
+          "type": "heading",
+          "settings": {
+            "heading": "Tailor Pleat",
+            "heading_size": "h2"
+          }
+        },
+        "text_667UCD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tailor pleats offer a sophisticated, gathered look with pleats spaced approximately 5.5 to 6.5 inches apart. They use <strong>200% </strong>fabric width for a rich, structured drape.</p><p><strong>Pleat Count:</strong> 10 pleats for 50 in width, 14 for 72 in width, 30 for 150 in width.</p><p><strong>Hanging Options:</strong> Works with tracks, traverse rods, channel rods, and poles with rings.</p><p><strong>Included:</strong> Adjustable plastic pin hooks (metal hooks not included).</p><p><strong>Measurement Note:</strong> Length is measured from the hook eyelet to the floor.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_cywxMh",
+        "text_667UCD"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_7129c04f-ddec-4a23-8922-0dcfebec83d2.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_N4BLPn": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_9gCAQR": {
+          "type": "heading",
+          "settings": {
+            "heading": "Goblet Pleat",
+            "heading_size": "h2"
+          }
+        },
+        "text_tzAmNN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Goblet pleat curtains feature deep, structured pleats resembling a wine glass shape, providing a formal and luxurious look. They use <strong>230%</strong> fabric width for a full drape.</p><p><strong>Pleat Spacing:</strong> Approximately 5.5 inches apart.</p><p><strong>Hanging Options:</strong> Suitable for tracks, traverse rods, channel rods, and poles with rings.</p><p><strong>Included:</strong> Metal pin hooks for easy installation.</p><p><strong>Measurement Note:</strong> Length is measured from the hook eyelet to the floor.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_9gCAQR",
+        "text_tzAmNN"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_102974da-1f4e-4ef0-9dd9-125b3e7078de.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_MDAHMr": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_3q4drQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Inverted Box Pleat",
+            "heading_size": "h2"
+          }
+        },
+        "text_hxjKee": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Inverted box pleat curtains are made by folding two equal sections of fabric toward the center, creating a tailored and symmetrical appearance. They use <strong>200%</strong> fabric width for a balanced drape.</p><p><strong>Pleat Spacing:</strong> 5 inches apart.</p><p><strong>Hanging Options:</strong> Works with rods with rings and tracks.</p><p><strong>Included:</strong> S-shaped metal pin hooks for secure hanging.</p><p><strong>Measurement Note:</strong> Length is measured from the hook eyelet to the floor.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3q4drQ",
+        "text_hxjKee"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_ba497018-6cdb-4e53-b639-924fce88038b.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_AgfgYf": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_76C4zk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Pencil Pleat",
+            "heading_size": "h2"
+          }
+        },
+        "text_xHzqJy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pencil pleat curtains are tightly gathered into thin, uniform folds, resembling a row of pencils. They use <strong>220% fabric</strong> width for a soft and structured drape.</p><p><strong>Hanging Options:</strong> Suitable for tracks or rods with rings.</p><p><strong>Fabric Compatibility:</strong> Ideal for lightweight fabrics like linen</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_76C4zk",
+        "text_xHzqJy"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_9af23449-e643-45c3-9e03-021bdaead50f.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_tqkGXV": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "table {width: 100%; /* Optional: Set a minimum width so it always scrolls on narrow screens */ min-width: 900px; border-collapse: collapse; font-family: sans-serif;}",
+        "th,td {border: 1px solid #dddddd; text-align: center; padding: 8px 10px; vertical-align: top;}",
+        "th {background-color: #f2f2f2; font-weight: bold;}",
+        " /* * RESPONSIVE IMPLEMENTATION (Method 1) * Wrap the table in this container to enable scrolling */.table-container {width: 100%; /* This is the key line: enables horizontal scrolling when content overflows */ overflow-x: auto;}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"table-container\">\n  <table>\n    <thead>\n      <tr>\n        <th>Finish Width</th>\n        <th>Fullness</th>\n        <th>Pleats Numbers</th>\n\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>25</td>\n        <td>2</td>\n        <td>5</td>\n      </tr>\n      <tr>\n        <td>30</td>\n        <td>2</td>\n        <td>6</td>\n      </tr>\n      <tr>\n        <td>40</td>\n        <td>2</td>\n        <td>8</td>\n      </tr>\n      <tr>\n        <td>50</td>\n        <td>2</td>\n        <td>10</td>\n      </tr>\n      <tr>\n        <td>60</td>\n        <td>2</td>\n        <td>12</td>\n      </tr>\n      <tr>\n        <td>70</td>\n        <td>2</td>\n        <td>14</td>\n      </tr>\n      <tr>\n<td>80</td>\n        <td>2</td>\n        <td>16</td>\n      </tr>\n            <tr>\n<td>90</td>\n        <td>2</td>\n        <td>18</td>\n      </tr>\n            <tr>\n<td>100</td>\n        <td>2</td>\n        <td>20</td>\n      </tr>\n            <tr>\n<td>110</td>\n        <td>2</td>\n        <td>22</td>\n      </tr>\n            <tr>\n<td>120</td>\n        <td>2</td>\n        <td>24</td>\n      </tr>\n    </tbody>\n  </table>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_gdU8yi": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "table {width: 100%; /* Optional: Set a minimum width so it always scrolls on narrow screens */ min-width: 900px; border-collapse: collapse; font-family: sans-serif;}",
+        "th,td {border: 1px solid #dddddd; text-align: center; padding: 8px 10px; vertical-align: top;}",
+        "th {background-color: #f2f2f2; font-weight: bold;}",
+        " /* * RESPONSIVE IMPLEMENTATION (Method 1) * Wrap the table in this container to enable scrolling */.table-container {width: 100%; /* This is the key line: enables horizontal scrolling when content overflows */ overflow-x: auto;}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"table-container\">\n\n  <table>\n    <thead>\n      <tr>\n        <th>Finish Width</th>\n        <th>Fullness</th>\n        <th>Pleats Numbers</th>\n\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>25</td>\n        <td>2.5</td>\n        <td>5</td>\n      </tr>\n      <tr>\n        <td>30</td>\n        <td>2.5</td>\n        <td>6</td>\n      </tr>\n      <tr>\n        <td>40</td>\n        <td>2.5</td>\n        <td>8</td>\n      </tr>\n      <tr>\n        <td>50</td>\n        <td>2.5</td>\n        <td>10</td>\n      </tr>\n      <tr>\n        <td>60</td>\n        <td>2.5</td>\n        <td>12</td>\n      </tr>\n      <tr>\n        <td>70</td>\n        <td>2.5</td>\n        <td>14</td>\n      </tr>\n      <tr>\n<td>80</td>\n        <td>2.5</td>\n        <td>16</td>\n      </tr>\n            <tr>\n<td>90</td>\n        <td>2.5</td>\n        <td>19</td>\n      </tr>\n            <tr>\n<td>100</td>\n        <td>2.5</td>\n        <td>21</td>\n      </tr>\n            <tr>\n<td>110</td>\n        <td>2.5</td>\n        <td>23</td>\n      </tr>\n            <tr>\n<td>120</td>\n        <td>2.5</td>\n        <td>25</td>\n      </tr>\n    </tbody>\n  </table>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_meFA7i": {
+      "type": "rich-text",
+      "blocks": {
+        "text_KeUArJ": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>GROMMET</h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_KeUArJ"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "image_with_text_zzAdhX": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_RAHmeP": {
+          "type": "heading",
+          "settings": {
+            "heading": "GROMMET",
+            "heading_size": "h2"
+          }
+        },
+        "text_rENkAT": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Grommet Size:</strong> Inside diameter of 1.6 inches, outside diameter of 2.3 inches.</p><p><strong>Minimal Stack Back:</strong> Grommet panels have the smallest stack back among all heading styles, making them ideal for maximizing natural light.</p><p><strong>Compatibility:</strong> Suitable for curtain rods or tracks with hooks for smooth operation.</p><p><strong>Number of Grommets:</strong></p><p>40 in wide → 6 grommets, 50 in wide → 8 grommets, 75 in wide → 12 grommets, 87 in wide → 14 grommets, 100 in wide → 16 grommets, 122 in wide → 20 grommets, 158 in wide → 26 grommets, 181 in wide → 30 grommets</p><p><strong>Measurement Tip:</strong><br/>Measure from the top of the rod to the floor for the perfect fit.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_RAHmeP",
+        "text_rENkAT"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._Grommet_curtain_header_style_hollow_center_t_866b4989-a524-4d79-9d70-77277cf600e2_0.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_zrzGw3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Pfnbpt": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Soft Top</h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Pfnbpt"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "image_with_text_d7e7Aj": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_kRbwqi": {
+          "type": "heading",
+          "settings": {
+            "heading": "4-in-1",
+            "heading_size": "h2"
+          }
+        },
+        "text_xHcikF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>4-in-1 curtains offer versatile hanging options with a hook belt, rod pocket, back tab, and clip ring design. They provide flexibility for different installation methods.</p><p><strong>Rod Pocket Size:</strong> 3 inches</p><p><strong>Pleat Spacing:</strong> 6 pin hooks for every 40 inches of width.</p><p><strong>Hanging Options:</strong> Works with rods with rings, rod pockets, or clip rings.</p><p><strong>Measurement Note:</strong> Length is measured from the hook eyelet or top of the rod to the floor.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_kRbwqi",
+        "text_xHcikF"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_51c69f5a-b587-46d5-91cc-bea44a1f76cd.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_ewK86R": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_zLGy8y": {
+          "type": "heading",
+          "settings": {
+            "heading": "4-in-1 Back Construction(4-in-1's additional introduction)",
+            "heading_size": "h2"
+          }
+        },
+        "text_ytaqH3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The back construction allows four different hanging methods:</p><p><strong>Hook Belt:</strong> Metal pin hooks (included)</p><p><strong>Clip Ring:</strong> Works with clip rings (not included)</p><p><strong>Rod Pocket:</strong> For a gathered, relaxed look</p><p><strong>Back Tab:</strong> For a pleated, structured finish</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zLGy8y",
+        "text_ytaqH3"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_8df1fe5b-a0d5-4b3e-97a6-8d2aa9ee046c.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_rjyDwy": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_VLwftg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Flat Hooks",
+            "heading_size": "h2"
+          }
+        },
+        "text_WpYnga": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Flat hook curtains offer a clean and minimalistic look with adjustable plastic pin hooks. They provide a neat and structured drape.</p><p><strong>Pin Hook Size:</strong> 3 inches</p><p><strong>Pleat Spacing:</strong> 6 hooks per 40 inches of width.</p><p><strong>Hanging Options:</strong> Works with rods with rings.</p><p><strong>Measurement Note:</strong> Length is measured from the hook eyelet to the floor.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_VLwftg",
+        "text_WpYnga"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_ed019aad-1629-4b34-a157-eb864e50bb38.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_Daa6XV": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_aV6CAg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Tab Top",
+            "heading_size": "h2"
+          }
+        },
+        "text_X3Gfdy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tab top curtains feature evenly spaced tabs (4 inches high) for a casual and relaxed look. They are easy to install and remove, making them ideal for both indoor and outdoor use.</p><p><strong>Tab Count:</strong> 6 tabs for 40 inches of width.</p><p><strong>Hanging Options:</strong> Suitable for rods.</p><p><strong>Measurement Note:</strong> Length is measured from the top of the rod to the floor</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_aV6CAg",
+        "text_X3Gfdy"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_67f892a7-61ee-4b1c-ada1-49b24b973671.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_tEAkiX": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_JYnerU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Rod Pocket",
+            "heading_size": "h2"
+          }
+        },
+        "text_9kLV39": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Rod pocket curtains feature a 3-inch pocket that allows the rod to slide through for a relaxed, gathered look.</p><p><strong>Hanging Options:</strong> Works with rods or rods with clip rings.</p><p><strong>Measurement Note:</strong> Length is measured from the top of the rod to the floor.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JYnerU",
+        "text_9kLV39"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_a38485ff-1af9-4b76-bc83-a5a8d8659203.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_zAXdML": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_hmhLyB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Back Tab",
+            "heading_size": "h2"
+          }
+        },
+        "text_cjFcnq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Back tab curtains have hidden tabs at the back for a clean, tailored appearance.</p><p><strong>Tab Height:</strong> 4 inches</p><p><strong>Tab Count:</strong> 6 tabs for 40 inches of width, up to 15 tabs for 100 inches of width.</p><p><strong>Hanging Options:</strong> Works with rods or rods with clip rings.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hmhLyB",
+        "text_cjFcnq"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_c2a8010c-e216-4589-805d-a3ad51de283a.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_Ar7Nz3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Q3YYFb": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Ripple Fold</h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Q3YYFb"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "image_with_text_nYVMCT": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_kan3FK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ripple Fold with Belt Hook",
+            "heading_size": "h2"
+          }
+        },
+        "text_HKcFAW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ripple fold curtains create smooth, continuous waves using a belt hook system. The hooks are attached to a belt sewn onto the curtain for consistent spacing.</p><p><strong>Hook Spacing:</strong> Approximately 5 inches</p><p><strong>Compatible Track Height:</strong> 2 inches</p><p><strong>Included:</strong> Adjustable pin hooks</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_kan3FK",
+        "text_HKcFAW"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_6qnybR": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_MtTp9j": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ripple Fold with Tape Buckle",
+            "heading_size": "h2"
+          }
+        },
+        "text_jPcwP6": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ripple fold curtains with tape buckle use fabric tapes sewn into the top of the panel. The tapes are designed to fit into specific carriers on a track.</p><p><strong>Tape Spacing:</strong> Approximately 5 inches</p><p><strong>Compatible Track Height:</strong> 2 inches</p><p><strong>Included:</strong> Endcaps for smooth movement across the track.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MtTp9j",
+        "text_jPcwP6"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/WPS_1_e6e927d7-f4ab-4ac3-a60c-31725fd8070d.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_Jz7K9U",
+    "multicolumn_aUkWXY",
+    "rich_text_qCkjcf",
+    "image_with_text_zbWREP",
+    "image_with_text_GCcPW4",
+    "image_with_text_gHWcAe",
+    "image_with_text_dEGhV4",
+    "image_with_text_N4BLPn",
+    "image_with_text_MDAHMr",
+    "image_with_text_AgfgYf",
+    "custom_liquid_tqkGXV",
+    "custom_liquid_gdU8yi",
+    "rich_text_meFA7i",
+    "image_with_text_zzAdhX",
+    "rich_text_zrzGw3",
+    "image_with_text_d7e7Aj",
+    "image_with_text_ewK86R",
+    "image_with_text_rjyDwy",
+    "image_with_text_Daa6XV",
+    "image_with_text_tEAkiX",
+    "image_with_text_zAXdML",
+    "rich_text_Ar7Nz3",
+    "image_with_text_nYVMCT",
+    "image_with_text_6qnybR"
+  ]
+}

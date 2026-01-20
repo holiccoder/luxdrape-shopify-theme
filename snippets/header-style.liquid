@@ -1,0 +1,29 @@
+{% for item in dropdown %}
+  {% assign content_menu_item = item.content_menu_item.value %}
+  {% assign content_menu_item_text = content_menu_item.text %}
+  {% assign content_menu_item_image = content_menu_item.image.value %}
+  <div class="dropdown-container">
+    <div
+      class="dropdown-content"
+      style="width:60%; display:flex; justify-content:space-between; margin-top:-40px; gap:10px;"
+    >
+      <div>
+        <img
+          src="{{ content_menu_item_image | image_url}}"
+          alt="{{ item.title }}"
+          width="200"
+          height="200"
+        >
+      </div>
+      <div>
+        <div style="color:black; font-size: calc(var(--font-heading-scale)* 2.4rem); margin-top:-20px;">
+          {{- item.title -}}
+        </div>
+
+        <p style="font-size:.9em">{{ content_menu_item_text | metafield_tag }}</p>
+
+        <a href="{{ item.url.value }}" class="dropdown-btn">Read for more</a>
+      </div>
+    </div>
+  </div>
+{% endfor %}

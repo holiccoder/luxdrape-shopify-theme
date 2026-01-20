@@ -1,0 +1,112 @@
+<section class="fabric-colors-section">
+{% assign fabric_names = "Ginkgo,Coconut White,Coconut,Cashew,Beige,Sesame Gray,Woven,Khaki,Beige,Honeynut,Marble White,Beige Brown" | split: "," %}
+{% assign fabric_shading = "50%-65%,50%-65%,50%-65%,50%-65%,50%-65%,60%-75%,60%-75%,60%-75%,60%-75%,60%-75%,60%-75%,60%-75%" | split: "," %}
+{% assign fabric_material = "50% Ramie Yarn + 50% Wood Fiber,100% Ramie Yarn,100%Ramie,100% Ramie Yarn,70% Ramie Yarn + 10% Kenaf + 20% Wood Fiber,20% Bamboo Silk + 80% Wood Fiber,100% Jute,100% Jute,100% Kenaf,25%Jute+75%Kenaf,40% Jute + 30% Bamboo Silk + 30% Wood Fiber,20% Bamboo Silk + 80% Wood Fiber" | split: "," %}
+{% assign fabric_pics = "https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-1_53973f31-2b38-4887-ba3f-7e33431d57f4.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-2_451cf8b4-fb0c-4728-970a-a856dd2d4852.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-3_ee569bf0-fba7-475c-b83a-aaabf945464e.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-4_f2feab59-7b5b-4cf8-89fe-b22fc40a6dbb.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-5_3073dc1f-0b18-4383-b9d5-a99741fb10ef.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-6_88719f6f-0bd8-4050-bb2a-32188f9afba2.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-7_0a8c9e68-4412-4cb6-9c8f-ca7668033793.jpg?v=1762917472,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-8_b3170850-e868-4c50-8851-df856d2f2b97.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-9_45cbeeda-0bc4-4185-9ea3-b17394ecd4ae.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-10_d8cd6243-b0c0-4073-ae14-cb5c89c7dc9c.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-11_a359e3d8-397a-4521-afc8-acac260d0657.jpg?v=1762917471,
+    https://cdn.shopify.com/s/files/1/0744/8598/9591/files/B1-12_2373d3a9-6372-49c6-8668-2f5e27ec92fd.jpg?v=1762917471,
+" | split: "," %}
+{% assign fabric_links = "https://luxdrape.com/products/natural-ramie-woven-wood-blinds-shades-ginkgo,
+https://luxdrape.com/products/natural-ramie-woven-shade-coconut-white,
+https://luxdrape.com/products/ramie-woven-bamboo-shade-amberwood,
+https://luxdrape.com/products/jute-bamboo-blend-shades-spiced-rum,
+https://luxdrape.com/products/kenaf-woven-bamboo-shade-bark,
+https://luxdrape.com/products/kenaf-woven-bamboo-shade-bone-weave,
+https://luxdrape.com/products/kenaf-woven-bamboo-shade-paper-lantern,
+https://luxdrape.com/products/ramie-woven-bamboo-shade-beige,
+https://luxdrape.com/products/red-ramie-woven-bamboo-shade-beige-brown,
+https://luxdrape.com/products/ramie-woven-bamboo-shade-coconut,
+https://luxdrape.com/products/ramie-woven-bamboo-shade-latte-foam,
+https://luxdrape.com/products/woven-bamboo-shade-light-beige,
+" | split:"," %}
+<h2>Fabric Showcase - 12 Colors Available</h2>
+<div class="fabric-cards">
+    {% for name in fabric_names %}
+        {% assign index = forloop.index0 %}
+        <div class="fabric-card">
+            <a href="{{ fabric_links[index] }}"><img src="{{ fabric_pics[index] }}" alt="{{ name }}" width="315" height="315" /></a>
+            <div class="fabric-name">{{ name }}</div>
+            <div>Shading: {{ fabric_shading[index] }}</div>
+            <div>Material: {{ fabric_material[index] }}</div>
+        </div>
+    {% endfor %}
+</div>
+
+
+</section>
+
+<style>
+
+  :root{
+    --gap: 1rem;
+    --card-bg: #ffffff;
+    --card-border: #e6e6e6;
+    --shadow: 0 6px 18px rgba(0,0,0,0.06);
+    --radius: 12px;
+    --accent: #2563eb;
+  }
+
+  .fabric-colors-section h2 {
+    margin-bottom:1.5rem;
+ }
+
+ .fabric-colors-section {
+    max-width:1600px;
+    margin:0 auto;
+ }
+
+  .fabric-cards {
+    display: grid;
+    gap: var(--gap);
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  
+  @media (min-width: 600px) {
+    .fabric-cards {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .fabric-cards {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  .fabric-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    padding:1.4rem;
+    transition: transform .18s ease, box-shadow .18s ease;
+    min-height:475px;
+  }
+
+  .fabric-name {
+     font-size:1.8rem;
+     font-weight:bold;
+   }
+
+  .fabric-card:focus-within,
+  .fabric-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.09);
+  }
+</style>

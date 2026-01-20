@@ -1,0 +1,25 @@
+{% if collection_image_and_content_section != blank and collection_image != blank %}
+{% assign mod = index | modulo: 2 %}
+
+<div class="product-description-first-section collection-image-content-section {% if mod == 0 %}row-reverse{% endif %}">
+  <div class="left-section">
+    <img
+      src="{{ collection_image | image_url: width: 1240, height: 820 }}"
+      alt="{{ collection_image_and_content_section.title }}"
+      width="670"
+      height="443"
+    >
+  </div>
+
+  <div class="right-section">
+    <div class="right-section-title">
+      {{ collection_image_and_content_section.title }}
+    </div>
+    <div>
+      {{ collection_image_and_content_section.description | metafield_tag }}
+    </div>
+  </div>
+
+</div>
+
+{% endif %}

@@ -1,0 +1,759 @@
+{% comment %}
+ EComposer (https://ecomposer.io)
+ You SHOULD NOT modify source code in this page because
+ It is automatically generated from EComposer
+ At 2025-08-15 06:24:39
+ {% endcomment %} 
+ 
+ {% assign ecom_root_url = routes.root_url %}
+ 
+ {% if ecom_root_url != '/'%}
+ {% assign ecom_root_url = routes.root_url | append: '/' %}
+ {% endif %}
+ <link rel="stylesheet" media="print" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.9" /><noscript><link rel="stylesheet" media="all" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.9" /></noscript><script type="text/javascript" asyc="async" id="ecom-vendors-modal_js" src="https://cdn.ecomposer.app/vendors/js/ecom_modal_new.js" ></script>
+{%capture section_id %}ecom-footer-footer{% endcapture%}{% if section and section_id == section.id and headless == true and false%}
+{{ content_for_header }}
+{% render 'ecom_header', ECOM_THEME: true %}{% endif %}<link href="https://fonts.googleapis.com/css?family=Manrope:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=GFS+Didot:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Plus+Jakarta+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Tenor+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/>
+{{'ecom-681c59449aa05d8b7002c1f8.css' | asset_url | stylesheet_tag }}
+<script src="{{'ecom-681c59449aa05d8b7002c1f8.js' | asset_url }}" defer="defer"></script>
+<script type="text/javascript" class="ecom-page-info">
+ window.EComposer = window.EComposer || {};
+ window.EComposer.TEMPLATE_ID="681c59449aa05d8b7002c1f8";
+ window.EComposer.FOOTER = {"template_id":"681c59449aa05d8b7002c1f8","title":"Footer","type":"footer","slug":"ecom-footer","plan_id":1};
+ </script>
+<div class="ecom-builder" id="ecom-footer"><div class="ecom-sections" data-section-id="{{section.id}}"><section class="ecom-row ecom-core ecom-section ecom-0ha7urohpq1l" data-id="ecom-0ha7urohpq1l" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-1svpq07rzjm"><div class="core__column--wrapper" id="ecom-1svpq07rzjm"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-ctjdi3ryllw"><div class="ecom-row ecom-core core__block ecom-65jdujwyxn" data-id="ecom-65jdujwyxn" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-uitbz4otfe"><div class="core__column--wrapper" id="ecom-uitbz4otfe"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-imxpxxv1kto"><div class="ecom__element element__heading ecom-element ecom-html ecom-type-deffault"><h3 class="ecom__heading ecom-db">Sign up to our newsletter<div></div></h3></div></div> <div class="ecom-animation ecom-block ecom-core core__block ecom-yt3jt8a2sri"><div class="ecom__element ecom-element element__text ecom-type-deffault"><div class="text-content ecom-html has-drop-cap-view-framed">Join our email list to be one of the first to discover exclusive offers</div></div></div> </div></div></div></div> <div class="ecom-column ecom-core core__column--last ecom-x6d5pxysj1"><div class="core__column--wrapper" id="ecom-x6d5pxysj1"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-gx9w7bczg5a"><div class="ecom-element ecom-shopify-elements ecom-shopify__newsletter-form"><div class="ecom-shopify__newsletter-form-wrapper ecom-w__full"><div class="ecom-shopify__newsletter-form-container"><div>
+ {% form 'customer', action:'/contact', class: 'ecom-shopify__newsletter-form' ,id:'newsletter-form-ecom-gx9w7bczg5a' %}
+ <input type="hidden" name="contact[tags]" value="newsletter" />
+ <div class="ecom-newsletter-form-content-wrap">
+ <div class="ecom-newsletter-form-content ">
+ <input
+ id="ECom-NewsletterForm-ecom-gx9w7bczg5a"
+ type="email"
+ name="contact[email]"
+ class="ecom-shopify__newsletter-form-field--input"
+ value="{{ form.email }}"
+ aria-required="true"
+ autocorrect="off"
+ autocapitalize="off"
+ autocomplete="email"
+ {% if form.errors %}
+ aria-invalid="true"
+ {% endif %}
+ placeholder="Emaill adress"
+ required
+ >
+ 
+ 
+ <button type="submit" class="ecome-shopify__newsletter__button" name="commit">
+ <span> </span>
+ <span class="ecom-shopify__newsletter__button-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_2414_276)"><path d="M16 5C16 5.742 16.733 6.85 17.475 7.78C18.429 8.98 19.569 10.027 20.876 10.826C21.856 11.425 23.044 12 24 12M24 12C23.044 12 21.855 12.575 20.876 13.174C19.569 13.974 18.429 15.021 17.475 16.219C16.733 17.15 16 18.26 16 19M24 12L-3.0598e-07 12" stroke="#3F4137"></path></g><defs><clipPath id="clip0_2414_276"><rect width="24" height="24" fill="white" transform="translate(24) rotate(90)"></rect></clipPath></defs></svg> </span>
+ </button>
+ 
+ </div>
+ 
+ </div>
+ 
+ {%- if form.posted_successfully? or EComBuilderMode == true and false -%}
+ <div class="ecom-shopify__newsletter-form-success" {% unless EComBuilderMode %}tabindex="-1"{% endunless %}>
+ Subscribed successfully!
+ </div>
+ {%- endif -%}
+ {%- if form.errors or EComBuilderMode == true and false -%}
+ <div class="ecom-shopify__newsletter-form-message">
+ <h2 class="ecom-shopify__newsletter-form-status-error" role="alert" {% unless EComBuilderMode %}tabindex="-1"{% endunless %}>
+ Opps!. An error has occurred
+ </h2>
+ <p class="ecom-shopify__newsletter-form-detail-error">
+ {% if EComBuilderMode %}
+ This is example error text when missing email field
+ {% endif %}
+ {{ form.errors.translated_fields['email'] | capitalize }} {{ form.errors.messages['email'] }}
+ </p>
+ </div>
+ {%- endif -%}
+ <div class="ecom-shopify__newsletter-form-message ecom-dn">
+ <p class="ecom-shopify__newsletter-form-detail-error">
+ Email have already subscribed!
+ </p>
+ </div>
+ {% endform %}
+ </div></div></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block ecom-hp175pr3n1"><div class="ecom__element ecom-element element__divi"><div class="ecom__element-divi" style="--divi-line-height: 1px;"><div class="divi-line divi-style" style="display: block;"></div><div class="divi-cont" style="--flex-desktop: 0.5; --flex-tablet: 0.5; --flex-mobile: 0.5; --divider-width: auto; --divider-width-tablet: auto; --divider-width-mobile: auto; display: none;"><div class="divi-cont-before divi-style" style="display: block;"></div><div class="divi-cont-after divi-style" style="display: block;"></div></div></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-9syz5rxwpq"><div class="ecom-row ecom-core core__block ecom-k3l7x49ua6" data-id="ecom-k3l7x49ua6" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-x8o42reotb"><div class="core__column--wrapper" id="ecom-x8o42reotb"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-ukax47tksw"><div class="ecom__element element__heading ecom-element ecom-html ecom-type-deffault"><h3 class="ecom__heading ecom-db">ABOUT US</h3></div></div> <div class="ecom-block ecom-core core__block ecom-j2r7ma1s9aa"><div class="ecom-element ecom-shopify ecom-shopify__menu"><div class="ecom-element ecom-shopify ecom-shopify__menu-wrapper" data-show-all="false"><div class="ecom-element ecom-shopify ecom-shopify__menu-container">
+ {%- capture link_handle -%}luxdrape{%- endcapture -%}
+ {%- unless link_handle == empty -%}
+ {%- assign menu = linklists[link_handle] -%}
+ {% if menu == blank %}
+ {%- assign menu = linklists['main-menu'] -%}
+ {% endif %}
+ {%- capture show_humber -%}false{%- endcapture -%}
+ {%- capture icon_menu -%}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M192 384c-8.188 0-16.38-3.125-22.62-9.375l-160-160c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L192 306.8l137.4-137.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-160 160C208.4 380.9 200.2 384 192 384z"></path></svg>{%- endcapture -%}
+ {%- capture icon_menu_active -%}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M352 352c-8.188 0-16.38-3.125-22.62-9.375L192 205.3l-137.4 137.4c-12.5 12.5-32.75 12.5-45.25 0s-12.5-32.75 0-45.25l160-160c12.5-12.5 32.75-12.5 45.25 0l160 160c12.5 12.5 12.5 32.75 0 45.25C368.4 348.9 360.2 352 352 352z"></path></svg>{%- endcapture -%}
+ {%- if show_humber == 'true' -%}
+ <div class="ecom-menu__icon-humber--wrapper">
+ <div class="ecom-menu__icon-humber">
+ <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+ </div>
+ </div>
+ <div class="ecom-shopify__menu-list--mobile--wrapper">
+ <ul class="ecom-shopify__menu-list--mobile" data-show-humber="undefined">
+ <div class="modal-header">
+ <span class="ecom-menu-collapse-close--mobile">
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ class="w-6 h-6"
+ fill="none"
+ viewBox="0 0 24 24"
+ stroke="currentColor"
+ >
+ <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+ </svg>
+ </span>
+ </div>
+ {% if menu and menu.links.size %}
+ {% for link in menu.links %}
+ {% assign child_link = link.links %}
+ <li class="ecom-shopify__menu-item ecom-shopify__menu-item-type--{{link.type}} {% if child_link.size > 0 %}ecom-shopify__menu-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %} ">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title {% if link.active or link.child_active %} ecom-shopify__menu-item--active ecom-text-active {% endif %}"
+ href="{{link.url}}"
+ title="{{link.title | escape }}"
+ target="_self"
+ >
+ {{ link.title }}
+ {%- if link.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ </div>
+ {% if child_link.size > 0 %}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{child_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for child in child_link %}
+ {% assign grand_link = child.links %}
+ <li class="ecom-shopify__menu-child-link-item ecom-shopify__menu-child-link-item-type--{{child.type}} {% if grand_link.size > 0 %}ecom-shopify__menu-child-link-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %} {% if child.active or child.child_active%} ecom-shopify__menu-child-link-item--active ecom-text-active{% endif %}">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{child.url}}"
+ title="{{child.title | escape }}"
+ target="_self"
+ >
+ {{ child.title }}
+ {%- if child.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ </div>
+ {% if grand_link.size > 0 %}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{grand_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for grand in grand_link %}
+ <li class="ecom-shopify__menu-grand-link-item ecom-menu_item ecom-items ecom-shopify__menu-grand-link-item-type--{{grand.type}} {% if grand.active or grand.child_active %}ecom-shopify__menu-grand-link-item--active ecom-text-active{% endif %}">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{grand.url}}"
+ title="{{grand.title | escape }}"
+ target="_self"
+ >
+ {{ grand.title }}
+ </a>
+ </li>
+ {% endfor %}
+ </ul>
+ {%- endif -%}
+ </li>
+ {% endfor %}
+ </ul>
+ {% endif %}
+ </li>
+ {% endfor %}
+ {% endif %}
+ </ul>
+ </div>
+ {%- endif -%}
+ <div class="ecom-shopify__menu-list--wrapper ecom-flex">
+ <ul class="ecom-shopify__menu-list" data-menu-layout="vertical">
+ {% if menu and menu.links.size %}
+ {% for link in menu.links %}
+ {% assign child_link = link.links %}
+ <li class="ecom-shopify__menu-item ecom-shopify__menu-item-type--{{link.type}} {% if child_link.size > 0 %}ecom-shopify__menu-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %}">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title {% if link.active or link.child_active %} ecom-shopify__menu-item--active ecom-text-active {% endif %}"
+ href="{{link.url}}"
+ title="{{link.title | escape }}"
+ target="_self"
+ >
+ {{ link.title }}
+ {%- if link.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ </div>
+ {% if child_link.size > 0 %}
+ {%- capture layout -%}
+ vertical
+ {%- endcapture -%}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{child_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for child in child_link %}
+ {% assign grand_link = child.links %}
+ <li class="ecom-shopify__menu-child-link-item ecom-shopify__menu-child-link-item-type--{{child.type}} {% if grand_link.size > 0 %}ecom-shopify__menu-child-link-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %}">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{child.url}}"
+ title="{{child.title | escape }}"
+ target="_self"
+ >
+ {{ child.title }}
+ {%- if child.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ {% if grand_link.size > 0 and layout == 'horizontal' %}
+ {% for grand in grand_link %}
+ <a
+ class="ecom-menu_title ecom-element--menu_title {% if grand.active %} ecom-shopify__menu-child-link-item--active ecom-text-active{% endif %}"
+ href="{{grand.url}}"
+ title="{{grand.title | escape }}"
+ target="_self"
+ >
+ {{ grand.title }}
+ </a>
+ {% endfor %}
+ {% endif %}
+ </div>
+ {% if grand_link.size > 0 and layout == 'vertical' %}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{grand_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for grand in grand_link %}
+ <li class="ecom-shopify__menu-grand-link-item ecom-menu_item ecom-items ecom-shopify__menu-grand-link-item-type--{{grand.type}} {% if grand.active or grand.child_active %}ecom-shopify__menu-grand-link-item--active ecom-text-active{% endif %}">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{grand.url}}"
+ title="{{grand.title | escape }}"
+ target="_self"
+ >
+ {{ grand.title }}
+ </a>
+ </li>
+ {% endfor %}
+ </ul>
+ {%- endif -%}
+ </li>
+ {% endfor %}
+ </ul>
+ {% endif %}
+ </li>
+ {% endfor %}
+ {% endif %}
+ </ul>
+ </div>
+ {% else %}
+ <p>Select a menu to show</p>
+ {%- endunless -%}
+ </div></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-d5hhcmf2mdf"><div class="ecom__element ecom-element element__text ecom-type-deffault"><div class="text-content ecom-html has-drop-cap-view-framed"><p>Email<br>
+contact@luxdrape.com</p><p>
+Phone<br>
++1 7742765681<br>
+Mon – Fri: 9 am to 6 pm</p><div>
+</div><div>
+</div></div></div></div> </div></div></div></div> <div class="ecom-column ecom-core ecom-9vu7izfoh3v"><div class="core__column--wrapper" id="ecom-9vu7izfoh3v"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-js8eyw8ckxq"><div class="ecom__element element__heading ecom-element ecom-html ecom-type-deffault"><h3 class="ecom__heading ecom-db">SUPPORT</h3></div></div> <div class="ecom-block ecom-core core__block ecom-jej4bygn0f8"><div class="ecom-element ecom-shopify ecom-shopify__menu"><div class="ecom-element ecom-shopify ecom-shopify__menu-wrapper" data-show-all="false"><div class="ecom-element ecom-shopify ecom-shopify__menu-container">
+ {%- capture link_handle -%}help{%- endcapture -%}
+ {%- unless link_handle == empty -%}
+ {%- assign menu = linklists[link_handle] -%}
+ {% if menu == blank %}
+ {%- assign menu = linklists['main-menu'] -%}
+ {% endif %}
+ {%- capture show_humber -%}false{%- endcapture -%}
+ {%- capture icon_menu -%}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M192 384c-8.188 0-16.38-3.125-22.62-9.375l-160-160c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L192 306.8l137.4-137.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-160 160C208.4 380.9 200.2 384 192 384z"></path></svg>{%- endcapture -%}
+ {%- capture icon_menu_active -%}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M352 352c-8.188 0-16.38-3.125-22.62-9.375L192 205.3l-137.4 137.4c-12.5 12.5-32.75 12.5-45.25 0s-12.5-32.75 0-45.25l160-160c12.5-12.5 32.75-12.5 45.25 0l160 160c12.5 12.5 12.5 32.75 0 45.25C368.4 348.9 360.2 352 352 352z"></path></svg>{%- endcapture -%}
+ {%- if show_humber == 'true' -%}
+ <div class="ecom-menu__icon-humber--wrapper">
+ <div class="ecom-menu__icon-humber">
+ <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+ </div>
+ </div>
+ <div class="ecom-shopify__menu-list--mobile--wrapper">
+ <ul class="ecom-shopify__menu-list--mobile" data-show-humber="undefined">
+ <div class="modal-header">
+ <span class="ecom-menu-collapse-close--mobile">
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ class="w-6 h-6"
+ fill="none"
+ viewBox="0 0 24 24"
+ stroke="currentColor"
+ >
+ <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+ </svg>
+ </span>
+ </div>
+ {% if menu and menu.links.size %}
+ {% for link in menu.links %}
+ {% assign child_link = link.links %}
+ <li class="ecom-shopify__menu-item ecom-shopify__menu-item-type--{{link.type}} {% if child_link.size > 0 %}ecom-shopify__menu-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %} ">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title {% if link.active or link.child_active %} ecom-shopify__menu-item--active ecom-text-active {% endif %}"
+ href="{{link.url}}"
+ title="{{link.title | escape }}"
+ target="_self"
+ >
+ {{ link.title }}
+ {%- if link.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ </div>
+ {% if child_link.size > 0 %}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{child_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for child in child_link %}
+ {% assign grand_link = child.links %}
+ <li class="ecom-shopify__menu-child-link-item ecom-shopify__menu-child-link-item-type--{{child.type}} {% if grand_link.size > 0 %}ecom-shopify__menu-child-link-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %} {% if child.active or child.child_active%} ecom-shopify__menu-child-link-item--active ecom-text-active{% endif %}">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{child.url}}"
+ title="{{child.title | escape }}"
+ target="_self"
+ >
+ {{ child.title }}
+ {%- if child.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ </div>
+ {% if grand_link.size > 0 %}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{grand_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for grand in grand_link %}
+ <li class="ecom-shopify__menu-grand-link-item ecom-menu_item ecom-items ecom-shopify__menu-grand-link-item-type--{{grand.type}} {% if grand.active or grand.child_active %}ecom-shopify__menu-grand-link-item--active ecom-text-active{% endif %}">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{grand.url}}"
+ title="{{grand.title | escape }}"
+ target="_self"
+ >
+ {{ grand.title }}
+ </a>
+ </li>
+ {% endfor %}
+ </ul>
+ {%- endif -%}
+ </li>
+ {% endfor %}
+ </ul>
+ {% endif %}
+ </li>
+ {% endfor %}
+ {% endif %}
+ </ul>
+ </div>
+ {%- endif -%}
+ <div class="ecom-shopify__menu-list--wrapper ecom-flex">
+ <ul class="ecom-shopify__menu-list" data-menu-layout="vertical">
+ {% if menu and menu.links.size %}
+ {% for link in menu.links %}
+ {% assign child_link = link.links %}
+ <li class="ecom-shopify__menu-item ecom-shopify__menu-item-type--{{link.type}} {% if child_link.size > 0 %}ecom-shopify__menu-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %}">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title {% if link.active or link.child_active %} ecom-shopify__menu-item--active ecom-text-active {% endif %}"
+ href="{{link.url}}"
+ title="{{link.title | escape }}"
+ target="_self"
+ >
+ {{ link.title }}
+ {%- if link.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ </div>
+ {% if child_link.size > 0 %}
+ {%- capture layout -%}
+ vertical
+ {%- endcapture -%}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{child_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for child in child_link %}
+ {% assign grand_link = child.links %}
+ <li class="ecom-shopify__menu-child-link-item ecom-shopify__menu-child-link-item-type--{{child.type}} {% if grand_link.size > 0 %}ecom-shopify__menu-child-link-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %}">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{child.url}}"
+ title="{{child.title | escape }}"
+ target="_self"
+ >
+ {{ child.title }}
+ {%- if child.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ {% if grand_link.size > 0 and layout == 'horizontal' %}
+ {% for grand in grand_link %}
+ <a
+ class="ecom-menu_title ecom-element--menu_title {% if grand.active %} ecom-shopify__menu-child-link-item--active ecom-text-active{% endif %}"
+ href="{{grand.url}}"
+ title="{{grand.title | escape }}"
+ target="_self"
+ >
+ {{ grand.title }}
+ </a>
+ {% endfor %}
+ {% endif %}
+ </div>
+ {% if grand_link.size > 0 and layout == 'vertical' %}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{grand_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for grand in grand_link %}
+ <li class="ecom-shopify__menu-grand-link-item ecom-menu_item ecom-items ecom-shopify__menu-grand-link-item-type--{{grand.type}} {% if grand.active or grand.child_active %}ecom-shopify__menu-grand-link-item--active ecom-text-active{% endif %}">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{grand.url}}"
+ title="{{grand.title | escape }}"
+ target="_self"
+ >
+ {{ grand.title }}
+ </a>
+ </li>
+ {% endfor %}
+ </ul>
+ {%- endif -%}
+ </li>
+ {% endfor %}
+ </ul>
+ {% endif %}
+ </li>
+ {% endfor %}
+ {% endif %}
+ </ul>
+ </div>
+ {% else %}
+ <p>Select a menu to show</p>
+ {%- endunless -%}
+ </div></div></div></div> </div></div></div></div> <div class="ecom-column ecom-core ecom-jzdblvdxsp9"><div class="core__column--wrapper" id="ecom-jzdblvdxsp9"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="2"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-jctd2cn32fl"><div class="ecom__element element__heading ecom-element ecom-html ecom-type-deffault"><h3 class="ecom__heading ecom-db">TERMS &amp; POLICIES</h3></div></div> <div class="ecom-block ecom-core core__block ecom-vbz7yzkt2v8"><div class="ecom-element ecom-shopify ecom-shopify__menu"><div class="ecom-element ecom-shopify ecom-shopify__menu-wrapper" data-show-all="false"><div class="ecom-element ecom-shopify ecom-shopify__menu-container">
+ {%- capture link_handle -%}information{%- endcapture -%}
+ {%- unless link_handle == empty -%}
+ {%- assign menu = linklists[link_handle] -%}
+ {% if menu == blank %}
+ {%- assign menu = linklists['main-menu'] -%}
+ {% endif %}
+ {%- capture show_humber -%}false{%- endcapture -%}
+ {%- capture icon_menu -%}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M192 384c-8.188 0-16.38-3.125-22.62-9.375l-160-160c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L192 306.8l137.4-137.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-160 160C208.4 380.9 200.2 384 192 384z"></path></svg>{%- endcapture -%}
+ {%- capture icon_menu_active -%}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M352 352c-8.188 0-16.38-3.125-22.62-9.375L192 205.3l-137.4 137.4c-12.5 12.5-32.75 12.5-45.25 0s-12.5-32.75 0-45.25l160-160c12.5-12.5 32.75-12.5 45.25 0l160 160c12.5 12.5 12.5 32.75 0 45.25C368.4 348.9 360.2 352 352 352z"></path></svg>{%- endcapture -%}
+ {%- if show_humber == 'true' -%}
+ <div class="ecom-menu__icon-humber--wrapper">
+ <div class="ecom-menu__icon-humber">
+ <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+ </div>
+ </div>
+ <div class="ecom-shopify__menu-list--mobile--wrapper">
+ <ul class="ecom-shopify__menu-list--mobile" data-show-humber="undefined">
+ <div class="modal-header">
+ <span class="ecom-menu-collapse-close--mobile">
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ class="w-6 h-6"
+ fill="none"
+ viewBox="0 0 24 24"
+ stroke="currentColor"
+ >
+ <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+ </svg>
+ </span>
+ </div>
+ {% if menu and menu.links.size %}
+ {% for link in menu.links %}
+ {% assign child_link = link.links %}
+ <li class="ecom-shopify__menu-item ecom-shopify__menu-item-type--{{link.type}} {% if child_link.size > 0 %}ecom-shopify__menu-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %} ">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title {% if link.active or link.child_active %} ecom-shopify__menu-item--active ecom-text-active {% endif %}"
+ href="{{link.url}}"
+ title="{{link.title | escape }}"
+ target="_self"
+ >
+ {{ link.title }}
+ {%- if link.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ </div>
+ {% if child_link.size > 0 %}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{child_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for child in child_link %}
+ {% assign grand_link = child.links %}
+ <li class="ecom-shopify__menu-child-link-item ecom-shopify__menu-child-link-item-type--{{child.type}} {% if grand_link.size > 0 %}ecom-shopify__menu-child-link-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %} {% if child.active or child.child_active%} ecom-shopify__menu-child-link-item--active ecom-text-active{% endif %}">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{child.url}}"
+ title="{{child.title | escape }}"
+ target="_self"
+ >
+ {{ child.title }}
+ {%- if child.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ </div>
+ {% if grand_link.size > 0 %}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{grand_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for grand in grand_link %}
+ <li class="ecom-shopify__menu-grand-link-item ecom-menu_item ecom-items ecom-shopify__menu-grand-link-item-type--{{grand.type}} {% if grand.active or grand.child_active %}ecom-shopify__menu-grand-link-item--active ecom-text-active{% endif %}">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{grand.url}}"
+ title="{{grand.title | escape }}"
+ target="_self"
+ >
+ {{ grand.title }}
+ </a>
+ </li>
+ {% endfor %}
+ </ul>
+ {%- endif -%}
+ </li>
+ {% endfor %}
+ </ul>
+ {% endif %}
+ </li>
+ {% endfor %}
+ {% endif %}
+ </ul>
+ </div>
+ {%- endif -%}
+ <div class="ecom-shopify__menu-list--wrapper ecom-flex">
+ <ul class="ecom-shopify__menu-list" data-menu-layout="vertical">
+ {% if menu and menu.links.size %}
+ {% for link in menu.links %}
+ {% assign child_link = link.links %}
+ <li class="ecom-shopify__menu-item ecom-shopify__menu-item-type--{{link.type}} {% if child_link.size > 0 %}ecom-shopify__menu-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %}">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title {% if link.active or link.child_active %} ecom-shopify__menu-item--active ecom-text-active {% endif %}"
+ href="{{link.url}}"
+ title="{{link.title | escape }}"
+ target="_self"
+ >
+ {{ link.title }}
+ {%- if link.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ </div>
+ {% if child_link.size > 0 %}
+ {%- capture layout -%}
+ vertical
+ {%- endcapture -%}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{child_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for child in child_link %}
+ {% assign grand_link = child.links %}
+ <li class="ecom-shopify__menu-child-link-item ecom-shopify__menu-child-link-item-type--{{child.type}} {% if grand_link.size > 0 %}ecom-shopify__menu-child-link-item--has-children {% else %} ecom-shopify__menu-item--link {% endif %}">
+ <div class="ecom-menu_item ecom-items">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{child.url}}"
+ title="{{child.title | escape }}"
+ target="_self"
+ >
+ {{ child.title }}
+ {%- if child.levels > 0 -%}
+ <div class="ecom-element--menu_icon">
+ <div class="ecom-items--icon ecom-element--menu_icon--normal">
+ {{ icon_menu }}
+ </div>
+ <div class="ecom-items--icon ecom-element--menu_icon--active">
+ {{ icon_menu_active }}
+ </div>
+ </div>
+ {%- endif -%}
+ </a>
+ {% if grand_link.size > 0 and layout == 'horizontal' %}
+ {% for grand in grand_link %}
+ <a
+ class="ecom-menu_title ecom-element--menu_title {% if grand.active %} ecom-shopify__menu-child-link-item--active ecom-text-active{% endif %}"
+ href="{{grand.url}}"
+ title="{{grand.title | escape }}"
+ target="_self"
+ >
+ {{ grand.title }}
+ </a>
+ {% endfor %}
+ {% endif %}
+ </div>
+ {% if grand_link.size > 0 and layout == 'vertical' %}
+ <ul
+ class="ecom-shopify__menu-sub-menu"
+ data-menu-size="{{grand_link.size}}"
+ data-menu-level="{{child_link.level}}"
+ >
+ {% for grand in grand_link %}
+ <li class="ecom-shopify__menu-grand-link-item ecom-menu_item ecom-items ecom-shopify__menu-grand-link-item-type--{{grand.type}} {% if grand.active or grand.child_active %}ecom-shopify__menu-grand-link-item--active ecom-text-active{% endif %}">
+ <a
+ class="ecom-menu_title ecom-element--menu_title"
+ href="{{grand.url}}"
+ title="{{grand.title | escape }}"
+ target="_self"
+ >
+ {{ grand.title }}
+ </a>
+ </li>
+ {% endfor %}
+ </ul>
+ {%- endif -%}
+ </li>
+ {% endfor %}
+ </ul>
+ {% endif %}
+ </li>
+ {% endfor %}
+ {% endif %}
+ </ul>
+ </div>
+ {% else %}
+ <p>Select a menu to show</p>
+ {%- endunless -%}
+ </div></div></div></div> </div></div></div></div> <div class="ecom-column ecom-core core__column--last ecom-rvh80imnpti"><div class="core__column--wrapper" id="ecom-rvh80imnpti"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="3"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-2k166i734py"><div class="ecom-element ecom-base-image"><figure><div class="ecom-container-image ecom-image-align"><div class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><a href="https://luxdrape.com/" title="LUXDRAPE: Custom Drapes, Shades| Window Treatments" class="ecom-image-picture-link ecom-image-picture ecom-base-image-container-overlay ecom-flex"><picture><img class="" loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/0744/8598/9591/files/5.16__1.svg?v=1747363687" alt="5" width="200" height="43"></picture></a></div></div></figure></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-pbtjxg2wav"><div class="ecom__element element__heading ecom-element ecom-html ecom-type-deffault"><h3 class="ecom__heading ecom-db">Custom Drapes &amp; Shades&nbsp; Window Treatments</h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-rngq439zdoi"><div class="ecom-element ecom-base-image"><figure><div class="ecom-container-image ecom-image-align"><div class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><picture class="ecom-image-picture"><img class="" loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/0744/8598/9591/files/cd55bdef-533f-4ed7-9e3b-a271e020.jpg?v=1746692691&amp;width=400&amp;height=300&amp;crop=center" alt="LUXDRAPE: Custom Drapes, Curtains &amp; Shades | Window Treatments" width="1000" height="1332"></picture></div></div></figure></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-85lea2y33g4"><div class="ecom__element ecom-element element__social-wrapper"><div class="element__social"><div class="ecom__element-social custom" style=""><a href="https://www.facebook.com/p/LuxDrape-61573481515813/" alt="custom" aria-label="custom" class="element-social-link element-social-link__custom" target="_blank"><div class="social-icon"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="currentColor"><path d="M 19.253906 2 C 15.311906 2 13 4.0821719 13 8.8261719 L 13 13 L 8 13 L 8 18 L 13 18 L 13 30 L 18 30 L 18 18 L 22 18 L 23 13 L 18 13 L 18 9.671875 C 18 7.884875 18.582766 7 20.259766 7 L 23 7 L 23 2.2050781 C 22.526 2.1410781 21.144906 2 19.253906 2 z"></path></svg></span></div></a></div><div class="ecom__element-social custom" style=""><a href="https://www.pinterest.com/luxdrape/" alt="custom" aria-label="custom" class="element-social-link element-social-link__custom" target="_blank"><div class="social-icon"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="currentColor"><path d="M 16.09375 4 C 11.01675 4 6 7.3833281 6 12.861328 C 6 16.344328 7.9584844 18.324219 9.1464844 18.324219 C 9.6364844 18.324219 9.9199219 16.958266 9.9199219 16.572266 C 9.9199219 16.112266 8.7460938 15.131797 8.7460938 13.216797 C 8.7460938 9.2387969 11.774359 6.4199219 15.693359 6.4199219 C 19.063359 6.4199219 21.556641 8.3335625 21.556641 11.851562 C 21.556641 14.478563 20.501891 19.40625 17.087891 19.40625 C 15.855891 19.40625 14.802734 18.516234 14.802734 17.240234 C 14.802734 15.370234 16 13.558906 16 11.628906 C 16 8.3529063 11.462891 8.94725 11.462891 12.90625 C 11.462891 13.73725 11.5665 14.657063 11.9375 15.414062 C 11.2555 18.353063 10 23.037406 10 26.066406 C 10 27.001406 10.133656 27.921422 10.222656 28.857422 C 10.390656 29.045422 10.307453 29.025641 10.564453 28.931641 C 13.058453 25.517641 12.827078 24.544172 13.955078 20.076172 C 14.564078 21.234172 16.137766 21.857422 17.384766 21.857422 C 22.639766 21.857422 25 16.736141 25 12.119141 C 25 7.2061406 20.75475 4 16.09375 4 z"></path></svg></span></div></a></div><div class="ecom__element-social custom" style=""><a href="https://www.instagram.com/luxdrape_official/" alt="custom" aria-label="custom" class="element-social-link element-social-link__custom" target="_blank"><div class="social-icon"><span><svg version="1.1" id="lni_lni-instagram-original" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve" fill="currentColor"><g><path d="M62.9,19.2c-0.1-3.2-0.7-5.5-1.4-7.6S59.7,7.8,58,6.1s-3.4-2.7-5.4-3.5c-2-0.8-4.2-1.3-7.6-1.4C41.5,1,40.5,1,32,1s-9.4,0-12.8,0.1s-5.5,0.7-7.6,1.4S7.8,4.4,6.1,6.1s-2.8,3.4-3.5,5.5c-0.8,2-1.3,4.2-1.4,7.6S1,23.5,1,32s0,9.4,0.1,12.8c0.1,3.4,0.7,5.5,1.4,7.6c0.7,2.1,1.8,3.8,3.5,5.5s3.5,2.8,5.5,3.5c2,0.7,4.2,1.3,7.6,1.4C22.5,63,23.4,63,31.9,63s9.4,0,12.8-0.1s5.5-0.7,7.6-1.4c2.1-0.7,3.8-1.8,5.5-3.5s2.8-3.5,3.5-5.5c0.7-2,1.3-4.2,1.4-7.6c0.1-3.2,0.1-4.2,0.1-12.7S63,22.6,62.9,19.2z M57.3,44.5c-0.1,3-0.7,4.6-1.1,5.8c-0.6,1.4-1.3,2.5-2.4,3.5c-1.1,1.1-2.1,1.7-3.5,2.4c-1.1,0.4-2.7,1-5.8,1.1c-3.2,0-4.2,0-12.4,0s-9.3,0-12.5-0.1c-3-0.1-4.6-0.7-5.8-1.1c-1.4-0.6-2.5-1.3-3.5-2.4c-1.1-1.1-1.7-2.1-2.4-3.5c-0.4-1.1-1-2.7-1.1-5.8c0-3.1,0-4.1,0-12.4s0-9.3,0.1-12.5c0.1-3,0.7-4.6,1.1-5.8c0.6-1.4,1.3-2.5,2.3-3.5c1.1-1.1,2.1-1.7,3.5-2.3c1.1-0.4,2.7-1,5.8-1.1c3.2-0.1,4.2-0.1,12.5-0.1s9.3,0,12.5,0.1c3,0.1,4.6,0.7,5.8,1.1c1.4,0.6,2.5,1.3,3.5,2.3c1.1,1.1,1.7,2.1,2.4,3.5c0.4,1.1,1,2.7,1.1,5.8c0.1,3.2,0.1,4.2,0.1,12.5S57.4,41.3,57.3,44.5z"></path><path d="M32,16.1c-8.9,0-15.9,7.2-15.9,15.9c0,8.9,7.2,15.9,15.9,15.9S48,40.9,48,32S40.9,16.1,32,16.1z M32,42.4c-5.8,0-10.4-4.7-10.4-10.4S26.3,21.6,32,21.6c5.8,0,10.4,4.6,10.4,10.4S37.8,42.4,32,42.4z"></path><ellipse cx="48.7" cy="15.4" rx="3.7" ry="3.7"></ellipse></g></svg></span></div></a></div><div class="ecom__element-social custom" style=""><a href="https://www.tiktok.com/@luxdrapeofficial" alt="custom" aria-label="custom" class="element-social-link element-social-link__custom" target="_blank"><div class="social-icon"><span><svg width="64" height="64" viewBox="0 0 64 64" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M55.619 1H8.38095C4.3111 1 1 4.3111 1 8.38095V55.619C1 59.6889 4.3111 63 8.38095 63H55.619C59.6889 63 63 59.6889 63 55.619V8.38095C63 4.3111 59.6889 1 55.619 1ZM49.7231 28.0482C49.3846 28.0811 49.0447 28.0984 48.7046 28.0999C46.8681 28.1002 45.0604 27.6431 43.4448 26.7699C41.8291 25.8968 40.4563 24.635 39.4503 23.0986V40.1294C39.4503 42.6189 38.7121 45.0526 37.329 47.1226C35.9458 49.1926 33.9799 50.806 31.6799 51.7587C29.3798 52.7114 26.8489 52.9607 24.4072 52.475C21.9654 51.9893 19.7226 50.7905 17.9622 49.0301C16.2018 47.2697 15.0029 45.0268 14.5172 42.5851C14.0316 40.1433 14.2808 37.6124 15.2335 35.3124C16.1863 33.0123 17.7996 31.0464 19.8696 29.6633C21.9396 28.2801 24.3733 27.5419 26.8629 27.5419C27.1256 27.5419 27.3825 27.5655 27.6408 27.5818V33.7847C27.3825 33.7537 27.1286 33.7065 26.8629 33.7065C25.159 33.7065 23.5249 34.3833 22.3201 35.5881C21.1153 36.7929 20.4385 38.427 20.4385 40.1309C20.4385 41.8347 21.1153 43.4688 22.3201 44.6736C23.5249 45.8784 25.159 46.5552 26.8629 46.5552C30.4116 46.5552 33.5456 43.7593 33.5456 40.2106L33.6076 11.2861H39.5419C39.813 13.8645 40.9818 16.2656 42.844 18.0696C44.7062 19.8735 47.1433 20.9654 49.729 21.1544V28.0482" fill="black"></path></svg></span></div></a></div></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section><section class="ecom-row ecom-core ecom-section ecom-mwhikukbmho" data-id="ecom-mwhikukbmho" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-6c8u1n6lhnd"><div class="core__column--wrapper" id="ecom-6c8u1n6lhnd"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-6h4yk3m6vse"><div class="ecom-element ecom-product-single ecom-product-single__payment-method">{%- if cart.item_count > 0 or request.page_type != 'cart' -%}<div class="ecom-product-single__playment-method-wrapper"><div class="ecom-product-single-payment-method-container"><div><ul class="ecom-product-single__payment-method-list" role="list" data-ecom-placeholder="">
+ {%- for type in shop.enabled_payment_types -%}
+ <li class="ecom-product-single__payment-method-item">
+ {{ type | payment_type_svg_tag: class: 'ecom-product-single__payment-method-svg' }}
+ </li>
+ {%- endfor -%}
+ </ul><div class="ecom-product-single__payment-method-img--wrapper"></div></div><p class="ecom-product-single-payment-method-content">Penson &amp; Co. LLC DBA LuxDrape, All Rights Reserved.</p></div></div>{%- endif -%}</div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section><section class="ecom-row ecom-core ecom-section ecom-gq749ag1afd" data-id="ecom-gq749ag1afd" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-9vabonq1zl"><div class="core__column--wrapper" id="ecom-9vabonq1zl"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-viubdr1532o"><div class="ecom__element ecom-element element__text ecom-type-deffault"><div class="text-content ecom-html has-drop-cap-view-framed"><font color="#323232">LuxDrape </font> <a title="custom curtains" href="https://luxdrape.com"><font color="#323232">custom curtains</font></a> <font color="#323232">&nbsp;&amp; drapes — pleated, lined, blackout, all made-to-measure for perfect fit.</font></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section>
+</div></div>
+{% schema %}
+{
+ "name": "Footer",
+ "settings": [
+ {
+ "type": "header",
+ "content": "The section was generated by [Ecomposer](https:\/\/ecomposer.io).",
+ "info": "\n EComposer is a Visual Page Builder app on Shopify AppStore.\n It provides 100+ pre-built templates in library,\n so you can build unlimited pages that you can imagine with it.\n Please don't add Shopify sections to EComposer's page in the theme customize. If you do this, Shopify sections will be deleted when you republish your page in EComposer\n "
+ },
+ {
+ "type": "header",
+ "content": "[EDIT WITH EComposer APP \u2192](https:\/\/ecomposer.app\/shop?open_builder=1&page=footer&id=681c59449aa05d8b7002c1f8&utm_source=theme-customize)",
+ "info": "(*You must install the app to start editing this section [Learn more](https:\/\/help.ecomposer.io\/docs\/getting-started\/installation\/))"
+ }
+ ],
+ "locales": {}
+}
+{% endschema %}

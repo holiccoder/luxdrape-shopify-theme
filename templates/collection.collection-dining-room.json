@@ -1,0 +1,213 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_dgBbKJ": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_zj3yyA": {
+          "type": "heading",
+          "settings": {
+            "heading": "Should You Hang Curtains in the Dining Room?",
+            "heading_size": "h2"
+          }
+        },
+        "text_6dph77": {
+          "type": "text",
+          "settings": {
+            "text": "<h3><strong>Yes — and here’s why.</strong> Dining room curtains do more than complete the look. They add comfort, function, and style. Here's how they can elevate your space:<br/><br/><strong>1. Enhance Privacy</strong></h3><p>Dining rooms often face neighbors or the street. Curtains help block unwanted views and create a more intimate dining setting.</p><h3><strong>2. Control Light</strong></h3><p>The right curtains filter harsh sunlight, soften the room’s brightness, and prevent glare on the dining table.</p><h3><strong>3. Add Style</strong></h3><p>Whether solid or patterned, dining room curtains bring warmth, color, and visual interest to your decor.</p><h3><strong>4. Define the Space</strong></h3><p>In open floor plans, curtains can subtly divide the dining area, offering a sense of separation without solid walls.</p><h3><strong>5. Improve Comfort Year-Round</strong></h3><p>Heavy or lined curtains help insulate against heat in summer and retain warmth in winter — keeping your dining area cozy in all seasons.</p><h3><strong>6. Reduce Noise</strong></h3><p>Thick or sound-absorbing fabrics help minimize outside noise, creating a quieter, more relaxed dining environment.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zj3yyA",
+        "text_6dph77"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._httpss.mj.run-FcdfEujrwY_Elegant_dining_room_f1c0ad48-7864-4709-b9aa-464def3fe8cd_2.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_MqpXFU": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_4e8HEG": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Neutral Style</strong>",
+            "text": "<p>Neutral color curtains such as beige, gray or white are versatile and timeless, creating a simple and sophisticated dining atmosphere for you.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_KmMc96": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Bold Style</strong>",
+            "text": "<p>Bold tones of curtains, such as dark blue, green or even red, can add drama and show your personality. They are suitable for formal dining rooms with large spaces and good lighting.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_yFbjPb": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Warm Style</strong>",
+            "text": "<p>Earth-colored curtains like terracotta, mustard, or olive green can create a cozy, warm dining atmosphere, perfect for family gatherings.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_XhTtLF": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Patterned Style</strong>",
+            "text": "<p>Patterned curtains like  Sienna stripes, and plaids can add visual interest and decorative flair to solid-colored furniture and walls in the dining room.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_4e8HEG",
+        "column_KmMc96",
+        "column_yFbjPb",
+        "column_XhTtLF"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "How to Choose the Curtain Color for Dining Room? ",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_7mEgLL": {
+      "type": "rich-text",
+      "blocks": {
+        "text_KAVCGP": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Should Dining Room Curtains and Living Room Curtains Match?</h2>"
+          }
+        },
+        "text_frGRVz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Dining room curtains and living room curtains don't have to match, but they should also be coordinated. Consider these tips:</p><h3><strong>- Similar Color Schemes</strong></h3><p>Use a primary and secondary color scheme in both spaces. If your living room curtains are the primary color, then your dining room curtains can be lighter in the same family.</p><h3><strong>- Complementary Styles</strong></h3><p>If your living room has heavy, ornate curtains, opt for light, simple curtains in the dining room.</p><h3><strong>- Open Spaces</strong></h3><p>For an open floor plan, consider matching coordinated curtains to create a seamless look between the dining room and living room.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_KAVCGP",
+        "text_frGRVz"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_MDqjRC": {
+      "type": "rich-text",
+      "blocks": {
+        "text_wjjp9y": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Tips for Selecting the Perfect Curtains for Dining Room</h2>"
+          }
+        },
+        "text_G9n6DF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Achieving the perfect dining room curtains requires careful consideration of several factors:</p><h3><strong>- Material </strong></h3><p>Fabrics like tulle or linen allow some natural light to filter through, while heavier materials like velvet or blackout curtains provide privacy and elegance.</p><h3><strong>- Hardware</strong></h3><p>Choices of curtain <a href=\"https://luxdrape.com/collections/rods-tracks\" target=\"_blank\" title=\"https://luxdrape.com/collections/rods-tracks\">rods or tracks</a> and finials that match the curtain style can enhance the overall design.</p><h3><strong>- Length and Fit </strong></h3><p>Perfectly fitted curtains create a sophisticated yet formal look. For a casual vibe, consider <a href=\"https://luxdrape.com/products/florence-linen-pleated-cafe-curtains?_pos=1&_psq=cafe&_ss=e&_v=1.0\" target=\"_blank\" title=\"https://luxdrape.com/products/florence-linen-pleated-cafe-curtains?_pos=1&_psq=cafe&_ss=e&_v=1.0\"><span style=\"text-decoration:underline\">Cafe Curtains</span></a> that only cover the lower portion of the window. You can check out our professional <a href=\"https://luxdrape.com/pages/drapery-measurement-guide\" target=\"_blank\" title=\"https://luxdrape.com/pages/drapery-measurement-guide\"><span style=\"text-decoration:underline\">Curtain Measurement  Guide</span></a> and measure your window dimensions precisely to customize perfectly fitted curtains.</p><h3><strong>- Professional Help </strong></h3><p>If you're unsure, consult your interior designer or our online customer service to help you choose the custom curtain options that best suit your space.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_wjjp9y",
+        "text_G9n6DF"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "image_with_text_dgBbKJ",
+    "multicolumn_MqpXFU",
+    "rich_text_7mEgLL",
+    "rich_text_MDqjRC"
+  ]
+}

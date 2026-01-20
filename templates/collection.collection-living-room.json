@@ -1,0 +1,233 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_QqJNQf": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_AjqamD": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to Choose Drapes for Your Living Room? ",
+            "heading_size": "h2"
+          }
+        },
+        "text_RCPHqQ": {
+          "type": "text",
+          "settings": {
+            "text": "<h3><strong>1. Modern Curtains for Living Room</strong></h3><ul><li>Minimalist design: clean lines and neutral colors.</li><li>Trendy fabrics: linen, polyester blends, or lightweight fabrics.</li><li>Suitable for modern interior decoration styles.</li></ul><h3><strong>2. Classic & Traditional Curtains</strong></h3><ul><li>Use gorgeous patterns and fabrics such as velvet or silk to create a timeless, luxurious look.</li><li>Often paired with accessories such as curtain rods for a more refined look.</li></ul><h3><strong>3. Sheer Curtains for Living Room</strong></h3><ul><li>Use lightweight, semi-transparent fabrics.</li><li>Perfect for spaces that need to filter natural light while maintaining privacy inside.</li></ul><h3><strong>4. Blackout Curtains for Living Room</strong></h3><ul><li>Made with high-quality blackout fabric.</li><li>Perfect for home theaters or living rooms with large windows.</li><li>Energy-saving options help regulate room temperature.</li></ul><h3><strong>5. Custom Curtains for Living Room </strong></h3><ul><li>Tailor the fabric, color, and header style of living room drapes to your overall decor and window size, among other factors.</li></ul>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_AjqamD",
+        "text_RCPHqQ"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._httpss.mj.runDmHRhupdYK4_A_cozy_European-sty_422f1e9c-8174-4726-a4bc-7c8bbd97af6c_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_MwjefR": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_Q6a7xJ": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Popular Colors</strong>",
+            "text": "<h4><strong>Beige Curtains:</strong></h4><ul><li>Warm and soft, can be paired with a variety of furniture and wall colors, suitable for traditional or Scandinavian styles.</li></ul><h4><strong>Ivory Curtains:</strong></h4><ul><li>Clean and elegant, suitable for creating a spacious and bright living room effect.</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_7AQJeN": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Classic Neutrals</strong>",
+            "text": "<h4><strong>Gray Curtains:</strong></h4><ul><li>Light gray: Fresh and versatile, a great choice for modern minimalist and Scandinavian styles.</li><li>Dark gray: Calm and elegant, suitable for industrial or more mature designs.</li></ul><h4><strong>Sand/Camel Curtains:</strong></h4><ul><li>Natural and warm, especially suitable for matching with wooden furniture.</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_3CNJe3": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Natural Tones</strong>",
+            "text": "<h4><strong>Green Curtains:</strong></h4><ul><li>Olive green: Natural and elegant, suitable for living room design with a plant feel.</li><li>Mint green: Fresh and lively, suitable for a space with a relaxed atmosphere.</li></ul><h4><strong>Blue Curtains:</strong></h4><ul><li>Sky blue: Brings a calm and refreshing feeling, suitable for marine style or modern style.</li><li>Navy blue: Calm and noble, suitable for classic or neoclassical style.</li></ul><p></p><p><br/></p><p></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_BfAgHR": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Warm Colors</strong>",
+            "text": "<h4><strong>Pink Curtains:</strong></h4><ul><li>Light pink/cherry blossom pink: Gentle and stylish, suitable for creating a romantic or feminine atmosphere.</li><li>Rose pink: Pink with a high-end feel, suitable for light luxury style.</li></ul><h4><strong>Burgundy/Dark Red Curtains:</strong></h4><ul><li>Warm and atmospheric, suitable for classic style living room design.</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_FtyCVL": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Metallic Colors</strong>",
+            "text": "<h4><strong>Gold Curtains:</strong></h4><ul><li>Champagne gold: Low-key luxury, suitable for European or light luxury style.</li><li>Copper gold: with a retro feel, adding a high-end texture to the living room.</li></ul><h4><strong>Silver-Grey Curtains:</strong></h4><ul><li>Modern, simple, perfect match with a sense of technology or modern design.</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_qEDHwQ": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Soft and Bright Colors</strong>",
+            "text": "<h4><strong>Dark Yellow Curtains: </strong></h4><ul><li>Warm and bright, adding a sense of sunshine to the living room, suitable for a warm family design.</li></ul><h4><strong>Lilac/Lavender Curtains:</strong></h4><ul><li>Romantic and elegant, suitable for neoclassical style or light luxury style.</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Q6a7xJ",
+        "column_7AQJeN",
+        "column_3CNJe3",
+        "column_BfAgHR",
+        "column_FtyCVL",
+        "column_qEDHwQ"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "How to Choose the Curtain Color for Living Room? ",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_89Qtwc": {
+      "type": "rich-text",
+      "blocks": {
+        "text_tXjE8L": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Living Room Curtain Accessories and Headers</h2>"
+          }
+        },
+        "text_JEeWqQ": {
+          "type": "text",
+          "settings": {
+            "text": "<h3><strong>1. Living Room Curtain Rods​ and Finials</strong></h3><ul><li>Available in matte black or gold color finishes.</li><li>Adjustable length curtain rods can adapt to different window sizes</li></ul><h3><strong>2. Tiebacks </strong></h3><ul><li>Add a touch of embellishment to the curtains and help keep the curtains open.</li></ul><h3><strong>3. Curtain Headers for Living room</strong></h3><ul><li>Options include grommets, pleats and rod pockets.</li><li>The style of the curtain head affects the overall drape and appearance of the curtains.</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "text_tXjE8L",
+        "text_JEeWqQ"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_JmAKTW": {
+      "type": "rich-text",
+      "blocks": {
+        "text_pfydNH": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Tips for Selecting the Perfect Curtains for Living Room</h2>"
+          }
+        },
+        "text_JyyB3q": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Choosing the right drape size for living room is essential to creating a sophisticated look:</p><h3><strong>1. Measure</strong></h3><ul><li>Check out our professional window <a href=\"https://luxdrape.com/pages/drapery-measurement-guide\" target=\"_blank\" title=\"https://luxdrape.com/pages/drapery-measurement-guide\"><span style=\"text-decoration:underline\">Drapery Measuring Guide</span></a> guide from LuxDrape.</li></ul><h3><strong>2. Choose the right living room curtain width and height </strong></h3><ul><li>You can use our professional <a href=\"https://luxdrape.com/pages/drapery-measurement-tool\" target=\"_blank\" title=\"https://luxdrape.com/pages/drapery-measurement-tool\"><span style=\"text-decoration:underline\">Drapery Measurement Tool</span></a> to quickly get the size we recommend for you.</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "text_pfydNH",
+        "text_JyyB3q"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-8f403066-f014-408d-a5dd-cf1bade821fb",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "image_with_text_QqJNQf",
+    "multicolumn_MwjefR",
+    "rich_text_89Qtwc",
+    "rich_text_JmAKTW"
+  ]
+}

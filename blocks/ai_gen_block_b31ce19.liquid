@@ -1,0 +1,297 @@
+{% doc %}
+  @prompt
+    I created a Product metafield definition named ”fabric booklet“ in Product metafield definitions, with type ”product“. At the same time I added related products. I now need you to create a block, which will be displayed as a text line on the front end. After clicking, the product I added will be automatically added to the shopping cart. At the same time, the shopping cart will pop up in the form of a drawer, and stay on the current page and do not jump to other pages.
+    
+    
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% liquid
+  assign fabric_booklet = product.metafields.custom.fabric_booklet
+%}
+
+{% style %}
+  .ai-fabric-booklet-{{ ai_gen_id }} {
+    display: block;
+    width: 100%;
+    padding: 16px 0;
+  }
+
+  .ai-fabric-booklet-link-{{ ai_gen_id }} {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: {{ block.settings.text_color }};
+    font-size: {{ block.settings.font_size }}px;
+    text-decoration: {{ block.settings.text_decoration }};
+    cursor: pointer;
+    transition: color 0.3s ease;
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: inherit;
+  }
+
+  .ai-fabric-booklet-link-{{ ai_gen_id }}:hover {
+    color: {{ block.settings.hover_color }};
+  }
+
+  .ai-fabric-booklet-icon-{{ ai_gen_id }} {
+    width: {{ block.settings.icon_size }}px;
+    height: {{ block.settings.icon_size }}px;
+    flex-shrink: 0;
+  }
+
+  .ai-fabric-booklet-loading-{{ ai_gen_id }} {
+    opacity: 0.6;
+    pointer-events: none;
+  }
+
+  .ai-fabric-booklet-spinner-{{ ai_gen_id }} {
+    display: inline-block;
+    width: {{ block.settings.icon_size }}px;
+    height: {{ block.settings.icon_size }}px;
+    border: 2px solid {{ block.settings.text_color }};
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: ai-fabric-booklet-spin-{{ ai_gen_id }} 0.6s linear infinite;
+  }
+
+  @keyframes ai-fabric-booklet-spin-{{ ai_gen_id }} {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .ai-fabric-booklet-empty-{{ ai_gen_id }} {
+    font-size: 14px;
+    color: #999;
+    font-style: italic;
+  }
+{% endstyle %}
+
+<fabric-booklet-{{ ai_gen_id }}
+  class="ai-fabric-booklet-{{ ai_gen_id }}"
+  {{ block.shopify_attributes }}
+>
+  {% if fabric_booklet %}
+    <button
+      class="ai-fabric-booklet-link-{{ ai_gen_id }}"
+      data-product-id="{{ fabric_booklet.id }}"
+      data-variant-id="{{ fabric_booklet.selected_or_first_available_variant.id }}"
+      aria-label="Add {{ fabric_booklet.title }} to cart"
+    >
+      <span class="ai-fabric-booklet-icon-{{ ai_gen_id }}">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+      </span>
+      <span class="ai-fabric-booklet-text-{{ ai_gen_id }}">
+        {{ block.settings.link_text | replace: '[product_title]', fabric_booklet.title }}
+      </span>
+    </button>
+  {% else %}
+    <div class="ai-fabric-booklet-empty-{{ ai_gen_id }}">
+      No fabric booklet product assigned
+    </div>
+  {% endif %}
+</fabric-booklet-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class FabricBooklet{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+        this.button = this.querySelector('.ai-fabric-booklet-link-{{ ai_gen_id }}');
+        this.icon = this.querySelector('.ai-fabric-booklet-icon-{{ ai_gen_id }}');
+      }
+
+      connectedCallback() {
+        if (this.button) {
+          this.button.addEventListener('click', this.handleAddToCart.bind(this));
+        }
+      }
+
+      async handleAddToCart(event) {
+        event.preventDefault();
+
+        const variantId = this.button.dataset.variantId;
+        if (!variantId) return;
+
+        this.setLoadingState(true);
+
+        try {
+          const response = await fetch('/cart/add.js', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              items: [
+                {
+                  id: variantId,
+                  quantity: 1
+                }
+              ]
+            })
+          });
+
+          if (!response.ok) {
+            throw new Error('Failed to add to cart');
+          }
+
+          await response.json();
+
+          this.openCartDrawer();
+
+          document.dispatchEvent(new CustomEvent('cart:refresh'));
+
+        } catch (error) {
+          console.error('Error adding to cart:', error);
+          alert('Unable to add product to cart. Please try again.');
+        } finally {
+          this.setLoadingState(false);
+        }
+      }
+
+      setLoadingState(isLoading) {
+        if (isLoading) {
+          this.button.classList.add('ai-fabric-booklet-loading-{{ ai_gen_id }}');
+          this.icon.innerHTML = '<span class="ai-fabric-booklet-spinner-{{ ai_gen_id }}"></span>';
+        } else {
+          this.button.classList.remove('ai-fabric-booklet-loading-{{ ai_gen_id }}');
+          this.icon.innerHTML = `
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+          `;
+        }
+      }
+
+      openCartDrawer() {
+        const cartDrawer = document.querySelector('cart-drawer');
+        const cartNotification = document.querySelector('cart-notification');
+
+        if (cartDrawer) {
+          cartDrawer.open();
+        } else if (cartNotification) {
+          cartNotification.open();
+        } else {
+          const cartIcon = document.querySelector('a[href="/cart"]');
+          if (cartIcon) {
+            cartIcon.click();
+          }
+        }
+      }
+    }
+
+    customElements.define('fabric-booklet-{{ ai_gen_id }}', FabricBooklet{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Fabric booklet",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Text"
+    },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link text",
+      "default": "Add [product_title] to cart",
+      "info": "Use [product_title] to display the product name"
+    },
+    {
+      "type": "range",
+      "id": "font_size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Font size",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "text_decoration",
+      "label": "Text decoration",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "underline",
+          "label": "Underline"
+        }
+      ],
+      "default": "underline"
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "hover_color",
+      "label": "Hover color",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "icon_size",
+      "min": 12,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Icon size",
+      "default": 18
+    },
+    {
+      "type": "range",
+      "id": "desktop_width_percent",
+      "label": "Desktop width",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fabric booklet"
+    }
+  ]
+}
+{% endschema %}

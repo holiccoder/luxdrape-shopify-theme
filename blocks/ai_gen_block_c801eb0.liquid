@@ -1,0 +1,1076 @@
+{% doc %}
+  @prompt
+    一个在线表单收集工具，用于审核trade partner申请人的资质。分为3步，第一步收集的信息是姓名，邮箱，公司名和职务。, 第二步包含，国家，电话，地址1，地址2，city，province，zip code，公司网址，business type,上传资质证明
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-trade-form-{{ ai_gen_id }} {
+    max-width: {{ block.settings.form_max_width }}px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: {{ block.settings.background_color }};
+    border-radius: {{ block.settings.border_radius }}px;
+  }
+
+  .ai-trade-form__header-{{ ai_gen_id }} {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+
+  .ai-trade-form__title-{{ ai_gen_id }} {
+    font-size: {{ block.settings.title_size }}px;
+    color: {{ block.settings.text_color }};
+    margin: 0 0 12px;
+  }
+
+  .ai-trade-form__description-{{ ai_gen_id }} {
+    font-size: {{ block.settings.description_size }}px;
+    color: {{ block.settings.text_color }};
+    opacity: 0.8;
+  }
+
+  .ai-trade-form__progress-{{ ai_gen_id }} {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    position: relative;
+  }
+
+  .ai-trade-form__progress-line-{{ ai_gen_id }} {
+    position: absolute;
+    top: 16px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: {{ block.settings.progress_inactive_color }};
+    z-index: 0;
+  }
+
+  .ai-trade-form__progress-line-fill-{{ ai_gen_id }} {
+    height: 100%;
+    background-color: {{ block.settings.progress_active_color }};
+    transition: width 0.3s ease;
+  }
+
+  .ai-trade-form__step-indicator-{{ ai_gen_id }} {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    position: relative;
+    z-index: 1;
+  }
+
+  .ai-trade-form__step-circle-{{ ai_gen_id }} {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: {{ block.settings.progress_inactive_color }};
+    color: {{ block.settings.background_color }};
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+
+  .ai-trade-form__step-indicator-{{ ai_gen_id }}.active .ai-trade-form__step-circle-{{ ai_gen_id }} {
+    background-color: {{ block.settings.progress_active_color }};
+  }
+
+  .ai-trade-form__step-indicator-{{ ai_gen_id }}.completed .ai-trade-form__step-circle-{{ ai_gen_id }} {
+    background-color: {{ block.settings.progress_active_color }};
+  }
+
+  .ai-trade-form__step-label-{{ ai_gen_id }} {
+    font-size: 12px;
+    color: {{ block.settings.text_color }};
+    opacity: 0.6;
+    text-align: center;
+  }
+
+  .ai-trade-form__step-indicator-{{ ai_gen_id }}.active .ai-trade-form__step-label-{{ ai_gen_id }} {
+    opacity: 1;
+    font-weight: 600;
+  }
+
+  .ai-trade-form__content-{{ ai_gen_id }} {
+    min-height: 400px;
+  }
+
+  .ai-trade-form__step-{{ ai_gen_id }} {
+    display: none;
+  }
+
+  .ai-trade-form__step-{{ ai_gen_id }}.active {
+    display: block;
+  }
+
+  .ai-trade-form__field-{{ ai_gen_id }} {
+    margin-bottom: 20px;
+  }
+
+  .ai-trade-form__field-row-{{ ai_gen_id }} {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .ai-trade-form__label-{{ ai_gen_id }} {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: {{ block.settings.text_color }};
+  }
+
+  .ai-trade-form__required-{{ ai_gen_id }} {
+    color: {{ block.settings.error_color }};
+  }
+
+  .ai-trade-form__input-{{ ai_gen_id }} {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid {{ block.settings.input_border_color }};
+    border-radius: {{ block.settings.input_border_radius }}px;
+    font-size: 14px;
+    background-color: {{ block.settings.input_background_color }};
+    color: {{ block.settings.text_color }};
+  }
+
+  .ai-trade-form__input-{{ ai_gen_id }}:focus {
+    outline: none;
+    border-color: {{ block.settings.progress_active_color }};
+  }
+
+  .ai-trade-form__file-upload-{{ ai_gen_id }} {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+    border: 2px dashed {{ block.settings.input_border_color }};
+    border-radius: {{ block.settings.input_border_radius }}px;
+    background-color: {{ block.settings.input_background_color }};
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+  }
+
+  .ai-trade-form__file-upload-{{ ai_gen_id }}:hover {
+    border-color: {{ block.settings.progress_active_color }};
+  }
+
+  .ai-trade-form__file-upload-{{ ai_gen_id }}.has-file {
+    border-color: {{ block.settings.success_color }};
+    background-color: {{ block.settings.success_color }}10;
+  }
+
+  .ai-trade-form__file-input-{{ ai_gen_id }} {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .ai-trade-form__file-icon-{{ ai_gen_id }} {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+    color: {{ block.settings.text_color }};
+    opacity: 0.5;
+  }
+
+  .ai-trade-form__file-text-{{ ai_gen_id }} {
+    font-size: 14px;
+    color: {{ block.settings.text_color }};
+    text-align: center;
+  }
+
+  .ai-trade-form__file-name-{{ ai_gen_id }} {
+    margin-top: 8px;
+    font-size: 12px;
+    color: {{ block.settings.success_color }};
+    font-weight: 600;
+  }
+
+  .ai-trade-form__error-{{ ai_gen_id }} {
+    display: none;
+    margin-top: 4px;
+    font-size: 12px;
+    color: {{ block.settings.error_color }};
+  }
+
+  .ai-trade-form__error-{{ ai_gen_id }}.visible {
+    display: block;
+  }
+
+  .ai-trade-form__actions-{{ ai_gen_id }} {
+    display: flex;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .ai-trade-form__button-{{ ai_gen_id }} {
+    flex: 1;
+    padding: 14px 24px;
+    border: none;
+    border-radius: {{ block.settings.button_border_radius }}px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .ai-trade-form__button-primary-{{ ai_gen_id }} {
+    background-color: {{ block.settings.button_color }};
+    color: {{ block.settings.button_text_color }};
+  }
+
+  .ai-trade-form__button-primary-{{ ai_gen_id }}:hover {
+    background-color: {{ block.settings.button_hover_color }};
+  }
+
+  .ai-trade-form__button-secondary-{{ ai_gen_id }} {
+    background-color: transparent;
+    color: {{ block.settings.text_color }};
+    border: 1px solid {{ block.settings.input_border_color }};
+  }
+
+  .ai-trade-form__button-secondary-{{ ai_gen_id }}:hover {
+    background-color: {{ block.settings.input_border_color }};
+  }
+
+  .ai-trade-form__success-{{ ai_gen_id }} {
+    display: none;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .ai-trade-form__success-{{ ai_gen_id }}.visible {
+    display: block;
+  }
+
+  .ai-trade-form__success-icon-{{ ai_gen_id }} {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 20px;
+    background-color: {{ block.settings.success_color }};
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ai-trade-form__success-icon-{{ ai_gen_id }} svg {
+    width: 32px;
+    height: 32px;
+    stroke: {{ block.settings.background_color }};
+  }
+
+  .ai-trade-form__success-title-{{ ai_gen_id }} {
+    font-size: 24px;
+    font-weight: 600;
+    color: {{ block.settings.text_color }};
+    margin: 0 0 12px;
+  }
+
+  .ai-trade-form__success-message-{{ ai_gen_id }} {
+    font-size: 16px;
+    color: {{ block.settings.text_color }};
+    opacity: 0.8;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-trade-form-{{ ai_gen_id }} {
+      padding: 24px;
+    }
+
+    .ai-trade-form__step-label-{{ ai_gen_id }} {
+      font-size: 10px;
+    }
+
+    .ai-trade-form__field-row-{{ ai_gen_id }} {
+      grid-template-columns: 1fr;
+    }
+
+    .ai-trade-form__actions-{{ ai_gen_id }} {
+      flex-direction: column;
+    }
+  }
+{% endstyle %}
+
+<trade-application-form-{{ ai_gen_id }} class="ai-trade-form-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-trade-form__header-{{ ai_gen_id }}">
+    <h2 class="ai-trade-form__title-{{ ai_gen_id }}">{{ block.settings.form_title }}</h2>
+    <div class="ai-trade-form__description-{{ ai_gen_id }}">{{ block.settings.form_description }}</div>
+  </div>
+
+  <div class="ai-trade-form__progress-{{ ai_gen_id }}">
+    <div class="ai-trade-form__progress-line-{{ ai_gen_id }}">
+      <div class="ai-trade-form__progress-line-fill-{{ ai_gen_id }}" data-progress-fill></div>
+    </div>
+    <div class="ai-trade-form__step-indicator-{{ ai_gen_id }} active" data-step-indicator="1">
+      <div class="ai-trade-form__step-circle-{{ ai_gen_id }}">1</div>
+      <div class="ai-trade-form__step-label-{{ ai_gen_id }}">{{ block.settings.step_1_label }}</div>
+    </div>
+    <div class="ai-trade-form__step-indicator-{{ ai_gen_id }}" data-step-indicator="2">
+      <div class="ai-trade-form__step-circle-{{ ai_gen_id }}">2</div>
+      <div class="ai-trade-form__step-label-{{ ai_gen_id }}">{{ block.settings.step_2_label }}</div>
+    </div>
+    <div class="ai-trade-form__step-indicator-{{ ai_gen_id }}" data-step-indicator="3">
+      <div class="ai-trade-form__step-circle-{{ ai_gen_id }}">3</div>
+      <div class="ai-trade-form__step-label-{{ ai_gen_id }}">{{ block.settings.step_3_label }}</div>
+    </div>
+  </div>
+
+  {%- form 'contact' -%}
+    <input type="hidden" name="contact[form_type]" value="trade_partner_application">
+    
+    <div class="ai-trade-form__content-{{ ai_gen_id }}">
+      <div class="ai-trade-form__step-{{ ai_gen_id }} active" data-step="1">
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="full_name_{{ ai_gen_id }}">
+            Full Name <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <input
+            type="text"
+            id="full_name_{{ ai_gen_id }}"
+            name="contact[full_name]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="full_name"
+          >
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="full_name">Please enter your full name</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="email_{{ ai_gen_id }}">
+            Email Address <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <input
+            type="email"
+            id="email_{{ ai_gen_id }}"
+            name="contact[email]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="email"
+          >
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="email">Please enter a valid email address</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="company_name_{{ ai_gen_id }}">
+            Company Name <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <input
+            type="text"
+            id="company_name_{{ ai_gen_id }}"
+            name="contact[company_name]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="company_name"
+          >
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="company_name">Please enter your company name</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="job_title_{{ ai_gen_id }}">
+            Job Title <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <input
+            type="text"
+            id="job_title_{{ ai_gen_id }}"
+            name="contact[job_title]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="job_title"
+          >
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="job_title">Please enter your job title</div>
+        </div>
+      </div>
+
+      <div class="ai-trade-form__step-{{ ai_gen_id }}" data-step="2">
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="country_{{ ai_gen_id }}">
+            Country <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <select
+            id="country_{{ ai_gen_id }}"
+            name="contact[country]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="country"
+          >
+            <option value="">Select country</option>
+            <option value="US">United States</option>
+            <option value="CA">Canada</option>
+            <option value="GB">United Kingdom</option>
+            <option value="AU">Australia</option>
+            <option value="CN">China</option>
+            <option value="JP">Japan</option>
+            <option value="DE">Germany</option>
+            <option value="FR">France</option>
+            <option value="IT">Italy</option>
+            <option value="ES">Spain</option>
+            <option value="NL">Netherlands</option>
+            <option value="SE">Sweden</option>
+            <option value="NO">Norway</option>
+            <option value="DK">Denmark</option>
+            <option value="FI">Finland</option>
+            <option value="other">Other</option>
+          </select>
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="country">Please select a country</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="phone_{{ ai_gen_id }}">
+            Phone Number <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <input
+            type="tel"
+            id="phone_{{ ai_gen_id }}"
+            name="contact[phone]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="phone"
+          >
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="phone">Please enter your phone number</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="address_1_{{ ai_gen_id }}">
+            Address Line 1 <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <input
+            type="text"
+            id="address_1_{{ ai_gen_id }}"
+            name="contact[address_1]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="address_1"
+          >
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="address_1">Please enter your address</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="address_2_{{ ai_gen_id }}">
+            Address Line 2
+          </label>
+          <input
+            type="text"
+            id="address_2_{{ ai_gen_id }}"
+            name="contact[address_2]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            data-field="address_2"
+          >
+        </div>
+
+        <div class="ai-trade-form__field-row-{{ ai_gen_id }}">
+          <div class="ai-trade-form__field-{{ ai_gen_id }}">
+            <label class="ai-trade-form__label-{{ ai_gen_id }}" for="city_{{ ai_gen_id }}">
+              City <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+            </label>
+            <input
+              type="text"
+              id="city_{{ ai_gen_id }}"
+              name="contact[city]"
+              class="ai-trade-form__input-{{ ai_gen_id }}"
+              required
+              data-field="city"
+            >
+            <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="city">Please enter your city</div>
+          </div>
+
+          <div class="ai-trade-form__field-{{ ai_gen_id }}">
+            <label class="ai-trade-form__label-{{ ai_gen_id }}" for="province_{{ ai_gen_id }}">
+              State / Province <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+            </label>
+            <input
+              type="text"
+              id="province_{{ ai_gen_id }}"
+              name="contact[province]"
+              class="ai-trade-form__input-{{ ai_gen_id }}"
+              required
+              data-field="province"
+            >
+            <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="province">Please enter your state/province</div>
+          </div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="zip_code_{{ ai_gen_id }}">
+            Zip / Postal Code <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <input
+            type="text"
+            id="zip_code_{{ ai_gen_id }}"
+            name="contact[zip_code]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="zip_code"
+          >
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="zip_code">Please enter your zip/postal code</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="company_website_{{ ai_gen_id }}">
+            Company Website
+          </label>
+          <input
+            type="url"
+            id="company_website_{{ ai_gen_id }}"
+            name="contact[company_website]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            placeholder="https://"
+            data-field="company_website"
+          >
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="business_type_{{ ai_gen_id }}">
+            Business Type <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <select
+            id="business_type_{{ ai_gen_id }}"
+            name="contact[business_type]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="business_type"
+          >
+            <option value="">Select business type</option>
+            <option value="retailer">Retailer</option>
+            <option value="interior_designer">Interior Designer</option>
+            <option value="architect">Architect</option>
+            <option value="contractor">Contractor</option>
+            <option value="hospitality">Hospitality</option>
+            <option value="other">Other</option>
+          </select>
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="business_type">Please select a business type</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="certification_{{ ai_gen_id }}">
+            Business Certification <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <div class="ai-trade-form__file-upload-{{ ai_gen_id }}" data-file-upload>
+            <input
+              type="file"
+              id="certification_{{ ai_gen_id }}"
+              name="contact[certification]"
+              class="ai-trade-form__file-input-{{ ai_gen_id }}"
+              accept=".pdf,.jpg,.jpeg,.png"
+              required
+              data-field="certification"
+            >
+            <svg class="ai-trade-form__file-icon-{{ ai_gen_id }}" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <div class="ai-trade-form__file-text-{{ ai_gen_id }}">
+              <strong>Click to upload</strong> or drag and drop<br>
+              PDF, JPG, PNG (max 10MB)
+            </div>
+            <div class="ai-trade-form__file-name-{{ ai_gen_id }}" data-file-name></div>
+          </div>
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="certification">Please upload your business certification</div>
+        </div>
+      </div>
+
+      <div class="ai-trade-form__step-{{ ai_gen_id }}" data-step="3">
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="years_in_business_{{ ai_gen_id }}">
+            Years in Business <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <input
+            type="number"
+            id="years_in_business_{{ ai_gen_id }}"
+            name="contact[years_in_business]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            min="0"
+            required
+            data-field="years_in_business"
+          >
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="years_in_business">Please enter years in business</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="tax_id_{{ ai_gen_id }}">
+            Tax ID / Business Registration Number <span class="ai-trade-form__required-{{ ai_gen_id }}">*</span>
+          </label>
+          <input
+            type="text"
+            id="tax_id_{{ ai_gen_id }}"
+            name="contact[tax_id]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            required
+            data-field="tax_id"
+          >
+          <div class="ai-trade-form__error-{{ ai_gen_id }}" data-error="tax_id">Please enter your tax ID or business registration number</div>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="annual_revenue_{{ ai_gen_id }}">
+            Estimated Annual Revenue
+          </label>
+          <select
+            id="annual_revenue_{{ ai_gen_id }}"
+            name="contact[annual_revenue]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            data-field="annual_revenue"
+          >
+            <option value="">Select range</option>
+            <option value="under_100k">Under $100,000</option>
+            <option value="100k_500k">$100,000 - $500,000</option>
+            <option value="500k_1m">$500,000 - $1,000,000</option>
+            <option value="1m_5m">$1,000,000 - $5,000,000</option>
+            <option value="over_5m">Over $5,000,000</option>
+          </select>
+        </div>
+
+        <div class="ai-trade-form__field-{{ ai_gen_id }}">
+          <label class="ai-trade-form__label-{{ ai_gen_id }}" for="additional_info_{{ ai_gen_id }}">
+            Additional Information
+          </label>
+          <textarea
+            id="additional_info_{{ ai_gen_id }}"
+            name="contact[additional_info]"
+            class="ai-trade-form__input-{{ ai_gen_id }}"
+            rows="4"
+            placeholder="Tell us more about your business and why you'd like to become a trade partner"
+            data-field="additional_info"
+          ></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-trade-form__actions-{{ ai_gen_id }}">
+      <button
+        type="button"
+        class="ai-trade-form__button-{{ ai_gen_id }} ai-trade-form__button-secondary-{{ ai_gen_id }}"
+        data-prev-button
+        style="display: none;"
+      >
+        Previous
+      </button>
+      <button
+        type="button"
+        class="ai-trade-form__button-{{ ai_gen_id }} ai-trade-form__button-primary-{{ ai_gen_id }}"
+        data-next-button
+      >
+        Next
+      </button>
+      <button
+        type="submit"
+        class="ai-trade-form__button-{{ ai_gen_id }} ai-trade-form__button-primary-{{ ai_gen_id }}"
+        data-submit-button
+        style="display: none;"
+      >
+        Submit Application
+      </button>
+    </div>
+
+    <div class="ai-trade-form__success-{{ ai_gen_id }}" data-success-message>
+      <div class="ai-trade-form__success-icon-{{ ai_gen_id }}">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <h3 class="ai-trade-form__success-title-{{ ai_gen_id }}">{{ block.settings.success_title }}</h3>
+      <div class="ai-trade-form__success-message-{{ ai_gen_id }}">{{ block.settings.success_message }}</div>
+    </div>
+  {%- endform -%}
+</trade-application-form-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class TradeApplicationForm{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+        this.currentStep = 1;
+        this.totalSteps = 3;
+      }
+
+      connectedCallback() {
+        this.form = this.querySelector('form');
+        this.steps = this.querySelectorAll('[data-step]');
+        this.stepIndicators = this.querySelectorAll('[data-step-indicator]');
+        this.progressFill = this.querySelector('[data-progress-fill]');
+        this.prevButton = this.querySelector('[data-prev-button]');
+        this.nextButton = this.querySelector('[data-next-button]');
+        this.submitButton = this.querySelector('[data-submit-button]');
+        this.successMessage = this.querySelector('[data-success-message]');
+
+        this.setupEventListeners();
+        this.updateProgress();
+      }
+
+      setupEventListeners() {
+        this.nextButton.addEventListener('click', () => this.nextStep());
+        this.prevButton.addEventListener('click', () => this.prevStep());
+        
+        this.form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          if (this.validateCurrentStep()) {
+            this.showSuccess();
+          }
+        });
+
+        const inputs = this.querySelectorAll('[data-field]');
+        inputs.forEach(input => {
+          input.addEventListener('blur', () => this.validateField(input));
+          input.addEventListener('input', () => this.hideError(input));
+        });
+
+        const fileUpload = this.querySelector('[data-file-upload]');
+        const fileInput = this.querySelector('[data-field="certification"]');
+        const fileName = this.querySelector('[data-file-name]');
+
+        if (fileInput) {
+          fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+              fileName.textContent = file.name;
+              fileUpload.classList.add('has-file');
+              this.hideError(fileInput);
+            } else {
+              fileName.textContent = '';
+              fileUpload.classList.remove('has-file');
+            }
+          });
+        }
+      }
+
+      validateField(field) {
+        const fieldName = field.getAttribute('data-field');
+        const errorElement = this.querySelector(`[data-error="${fieldName}"]`);
+        
+        if (field.hasAttribute('required') && !field.value.trim()) {
+          if (field.type !== 'file' || field.files.length === 0) {
+            this.showError(field, errorElement);
+            return false;
+          }
+        }
+
+        if (field.type === 'email' && field.value) {
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(field.value)) {
+            this.showError(field, errorElement);
+            return false;
+          }
+        }
+
+        if (field.type === 'file' && field.hasAttribute('required') && field.files.length === 0) {
+          this.showError(field, errorElement);
+          return false;
+        }
+
+        this.hideError(field);
+        return true;
+      }
+
+      showError(field, errorElement) {
+        if (field.type !== 'file') {
+          field.style.borderColor = '{{ block.settings.error_color }}';
+        }
+        if (errorElement) {
+          errorElement.classList.add('visible');
+        }
+      }
+
+      hideError(field) {
+        if (field.type !== 'file') {
+          field.style.borderColor = '';
+        }
+        const fieldName = field.getAttribute('data-field');
+        const errorElement = this.querySelector(`[data-error="${fieldName}"]`);
+        if (errorElement) {
+          errorElement.classList.remove('visible');
+        }
+      }
+
+      validateCurrentStep() {
+        const currentStepElement = this.querySelector(`[data-step="${this.currentStep}"]`);
+        const fields = currentStepElement.querySelectorAll('[data-field]');
+        let isValid = true;
+
+        fields.forEach(field => {
+          if (!this.validateField(field)) {
+            isValid = false;
+          }
+        });
+
+        return isValid;
+      }
+
+      nextStep() {
+        if (!this.validateCurrentStep()) {
+          return;
+        }
+
+        if (this.currentStep < this.totalSteps) {
+          this.currentStep++;
+          this.updateStepDisplay();
+          this.updateProgress();
+        }
+      }
+
+      prevStep() {
+        if (this.currentStep > 1) {
+          this.currentStep--;
+          this.updateStepDisplay();
+          this.updateProgress();
+        }
+      }
+
+      updateStepDisplay() {
+        this.steps.forEach((step, index) => {
+          if (index + 1 === this.currentStep) {
+            step.classList.add('active');
+          } else {
+            step.classList.remove('active');
+          }
+        });
+
+        this.stepIndicators.forEach((indicator, index) => {
+          if (index + 1 < this.currentStep) {
+            indicator.classList.add('completed');
+            indicator.classList.remove('active');
+          } else if (index + 1 === this.currentStep) {
+            indicator.classList.add('active');
+            indicator.classList.remove('completed');
+          } else {
+            indicator.classList.remove('active', 'completed');
+          }
+        });
+
+        if (this.currentStep === 1) {
+          this.prevButton.style.display = 'none';
+        } else {
+          this.prevButton.style.display = 'block';
+        }
+
+        if (this.currentStep === this.totalSteps) {
+          this.nextButton.style.display = 'none';
+          this.submitButton.style.display = 'block';
+        } else {
+          this.nextButton.style.display = 'block';
+          this.submitButton.style.display = 'none';
+        }
+      }
+
+      updateProgress() {
+        const progress = ((this.currentStep - 1) / (this.totalSteps - 1)) * 100;
+        this.progressFill.style.width = progress + '%';
+      }
+
+      showSuccess() {
+        this.querySelector('.ai-trade-form__content-{{ ai_gen_id }}').style.display = 'none';
+        this.querySelector('.ai-trade-form__actions-{{ ai_gen_id }}').style.display = 'none';
+        this.querySelector('.ai-trade-form__progress-{{ ai_gen_id }}').style.display = 'none';
+        this.successMessage.classList.add('visible');
+      }
+    }
+
+    customElements.define('trade-application-form-{{ ai_gen_id }}', TradeApplicationForm{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Trade partner application",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Form content"
+    },
+    {
+      "type": "text",
+      "id": "form_title",
+      "label": "Form title",
+      "default": "Trade Partner Application"
+    },
+    {
+      "type": "text",
+      "id": "form_description",
+      "label": "Form description",
+      "default": "Join our trade program and enjoy exclusive benefits"
+    },
+    {
+      "type": "text",
+      "id": "step_1_label",
+      "label": "Step 1 label",
+      "default": "Basic Info"
+    },
+    {
+      "type": "text",
+      "id": "step_2_label",
+      "label": "Step 2 label",
+      "default": "Business Details"
+    },
+    {
+      "type": "text",
+      "id": "step_3_label",
+      "label": "Step 3 label",
+      "default": "Verification"
+    },
+    {
+      "type": "text",
+      "id": "success_title",
+      "label": "Success title",
+      "default": "Application Submitted!"
+    },
+    {
+      "type": "text",
+      "id": "success_message",
+      "label": "Success message",
+      "default": "Thank you for your application. Our team will review it and get back to you within 2-3 business days."
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "range",
+      "id": "form_max_width",
+      "min": 400,
+      "max": 1000,
+      "step": 50,
+      "unit": "px",
+      "label": "Form max width",
+      "default": 700
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 20,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "label": "Title size",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "description_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Description size",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "border_radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Form border radius",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "input_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Input border radius",
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "button_border_radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Button border radius",
+      "default": 4
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "input_background_color",
+      "label": "Input background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "input_border_color",
+      "label": "Input border",
+      "default": "#cccccc"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button background",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_color",
+      "label": "Button hover background",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "progress_active_color",
+      "label": "Progress active",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "progress_inactive_color",
+      "label": "Progress inactive",
+      "default": "#e0e0e0"
+    },
+    {
+      "type": "color",
+      "id": "success_color",
+      "label": "Success",
+      "default": "#008060"
+    },
+    {
+      "type": "color",
+      "id": "error_color",
+      "label": "Error",
+      "default": "#D82C0D"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trade partner application"
+    }
+  ]
+}
+{% endschema %}

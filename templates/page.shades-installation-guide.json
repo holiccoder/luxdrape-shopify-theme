@@ -1,0 +1,90 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_cizPgj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_LnhXQF": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to Install",
+            "heading_size": "h1"
+          }
+        },
+        "text_Uamxx6": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Installing Roman shades is easy with our step-by-step guide. Whether you're new to DIY or have experience, this walkthrough will help you mount your shades with confidence and precision. Follow along for clear instructions and pro tips to give your windows a clean, stylish upgrade. Let’s begin!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_LnhXQF",
+        "text_Uamxx6"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_JTJU4g": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_VPbRpf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/linen_roman_shade.png",
+            "title": "",
+            "text": "<p>LuxDrape Roman Shades Installation guide</p>",
+            "link_label": "Roman Shades Installation Guide",
+            "link": "https://cdn.shopify.com/s/files/1/0744/8598/9591/files/Roman_Shades_Installation_Guide.pdf?v=1744688693"
+          }
+        }
+      },
+      "block_order": [
+        "column_VPbRpf"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "half",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_cizPgj",
+    "multicolumn_JTJU4g"
+  ]
+}

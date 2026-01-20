@@ -1,0 +1,377 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "slideshow_hJ6Wnx": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_B8n3bG": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/christmasbatman._httpss.mj.runDmHRhupdYK4_A_cozy_European-sty_105415a7-6e9f-4e78-9b25-61c454339b79_1_1.png",
+            "heading": "Brand Story",
+            "heading_size": "h0",
+            "subheading": "We believe that every window deserves more than a one-size-fits-all solution. Finding curtains that combine exceptional quality with true customization shouldn’t be a challenge—so we created a better way.",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 30,
+            "color_scheme": "scheme-5",
+            "text_alignment_mobile": "left"
+          }
+        }
+      },
+      "block_order": [
+        "slide_B8n3bG"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "grid",
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "LUXDRAPE BRAND STORY"
+      }
+    },
+    "rich_text_jPEhrF": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_aDGAWh": {
+          "type": "heading",
+          "settings": {
+            "heading": "Define Your Moments",
+            "heading_size": "h1"
+          }
+        },
+        "text_DtqMRF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A curtain is the threshold between noise and peace,<br/><br/>between the world and yourself.<br/><br/>Define your every living moment — with LuxDrape.<br/></p><p>Louis & Kai</p>"
+          }
+        },
+        "button_HqEekK": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_aDGAWh",
+        "text_DtqMRF",
+        "button_HqEekK"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multirow_VE9WMK": {
+      "type": "multirow",
+      "blocks": {
+        "row_V4Mgt6": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/christmasbatman._Close-up_of_natural_linen_curtain_texture_so_9675501e-a1ad-42fd-935e-eb446708a209_3.png",
+            "caption": "",
+            "heading": "<strong>Crafted by Nature</strong>",
+            "text": "<p>Handpicked linen, faux-linen, and recycled fabrics —<br/><br/>each fold carries the authentic warmth of nature to your touch.</p>",
+            "button_label": "Know more about Fabric",
+            "button_link": "shopify://pages/find-your-fabric"
+          }
+        },
+        "row_apVdeN": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/522567edb69dd0f5e451f4ed9c127e5d.png",
+            "caption": "",
+            "heading": "<strong>Tailored for Your Life</strong>",
+            "text": "<p>Every inch, crafted to fit your life.<br/><br/>From color to drape, from measurement to installation — every detail is uniquely yours.</p>",
+            "button_label": "Fabric Swatches",
+            "button_link": "shopify://collections/fabric-booklets"
+          }
+        },
+        "row_Qnyg6A": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/205ccc285e0d5166f35064cd80cdb4ab.png",
+            "caption": "",
+            "heading": "<strong>Sustainable by Heart</strong>",
+            "text": "<p>Beauty should never come at nature’s expense.<br/><br/>At LuxDrape, we are committed to using eco-friendly materials and low-carbon craftsmanship — recycling millions of bottles and plastic containers to transform waste into elegant curtains and other home essentials.<br/></p>",
+            "button_label": "Collection",
+            "button_link": ""
+          }
+        },
+        "row_AmNMmg": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/christmasbatman._At_LuxDrape_we_believe_your_windows_deserve__a60f63b3-4698-4a47-9333-9527ad72bf7c_0.png",
+            "caption": "",
+            "heading": "<strong>Light Designed for Living</strong>",
+            "text": "<p><br/>Between dawn and dusk, let light become the language of your space.<br/><br/>At LuxDrape, we tailor every beam of natural light to its perfect expression.</p>",
+            "button_label": "Gallery",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_V4Mgt6",
+        "row_apVdeN",
+        "row_Qnyg6A",
+        "row_AmNMmg"
+      ],
+      "disabled": true,
+      "settings": {
+        "image_height": "adapt",
+        "desktop_image_width": "medium",
+        "heading_size": "h2",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "scheme-1",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_q9XRFJ": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_TYxcxp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Crafted just for you",
+            "heading_size": "h1"
+          }
+        },
+        "text_NjMbGj": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We believe that every window deserves more than a one-size-fits-all solution. Finding curtains that combine exceptional quality with true customization shouldn’t be a challenge—so we created a better way.</p><p>At LUXDRAPE, we make it effortless to design curtains that are tailored to your space and style. Our process puts you at the center, offering a seamless experience with premium materials, refined craftsmanship, and timeless, versatile designs. The result: window treatments that not only fit perfectly but also elevate your entire living environment.</p>",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TYxcxp",
+        "text_NjMbGj"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._httpss.mj.runDmHRhupdYK4_A_cozy_European-sty_422f1e9c-8174-4726-a4bc-7c8bbd97af6c_3.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_WzTmic": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_bgwY4C": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ADVANTAGE-02.svg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_FxNqMq": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ADVANTAGE-03.svg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_bgwY4C",
+        "column_FxNqMq"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "What Sets Us Apart",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 32,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_7bdbnn": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Acth7y": {
+          "type": "heading",
+          "settings": {
+            "heading": "Values & Innovations",
+            "heading_size": "h1"
+          }
+        },
+        "text_gDwJ47": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At LUXDRAPE, we are committed to <strong>innovation, artistry, and seamless experiences</strong>. Our mission is to make window décor a true extension of personal style.</p><p>Design-Led Living<br/>Timeless collections with bespoke styles that align with your space, bringing calm, comfort, and creativity through space-enhancing aesthetics.<br/><br/>Craftsmanship & Integrity<br/>Expert artisanship with hand-finished details, rigorous quality control, and lasting durability in every curtain we create.<br/><br/>Sustainable & Responsible<br/>Eco-conscious materials and ethical production, minimizing waste with precision manufacturing and thoughtful, planet-friendly packaging.<br/><br/>Customer-Centered Service<br/>Personalized guidance, transparent pricing, and seamless measurement and installation support—ensuring a smooth, satisfying experience.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Acth7y",
+        "text_gDwJ47"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/cd55bdef-533f-4ed7-9e3b-a271e020.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_QHNQR6": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_yCNW4w": {
+          "type": "heading",
+          "settings": {
+            "heading": "Excellence in Every Stitch",
+            "heading_size": "h1"
+          }
+        },
+        "text_EfPrbR": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At LUXDRAPE, superior quality is at the heart of everything we do. Every curtain undergoes meticulous craftsmanship and rigorous quality checks to ensure it meets our exacting standards.</p><p>We are committed to continuously advancing the way we design, source, and produce—pursuing greater sustainability and innovation to deliver products that are as responsible as they are beautiful.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yCNW4w",
+        "text_EfPrbR"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/christmasbatman._A_cozy_bedroom_with_large_windows_and_elegan_bd05edc9-23a1-4e46-bac2-bb3d63622a64_0.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_r7NWXT": {
+      "type": "rich-text",
+      "blocks": {
+        "text_cMMrdN": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>More Information</h2>"
+          }
+        },
+        "text_84xzVW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At LUXDRAPE, we are dedicated to providing exceptional customer service, and your satisfaction is always our top priority. Whether you need help with product details, orders, shipping, or returns, our team is here to assist you.</p><p>We aim to respond to all inquiries. You can reach us through any of the following convenient options:<br/>Send your questions to contact<a>@luxdrape.com</a><br/>Fill out the contact form on our website for quick assistance.<br/>Message us anytime via the live chat widget located in the bottom right corner of every page.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_cMMrdN",
+        "text_84xzVW"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_hJ6Wnx",
+    "rich_text_jPEhrF",
+    "multirow_VE9WMK",
+    "image_with_text_q9XRFJ",
+    "multicolumn_WzTmic",
+    "image_with_text_7bdbnn",
+    "image_with_text_QHNQR6",
+    "rich_text_r7NWXT"
+  ]
+}

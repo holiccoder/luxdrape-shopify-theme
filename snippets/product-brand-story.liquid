@@ -1,0 +1,25 @@
+{% assign brand_story = product.metafields.custom.brand_story.value %}
+{% assign brand_story_image = brand_story.image.value %}
+
+{% if brand_story != blank %}
+<div class="product-description-first-section" style="margin-top:16px; margin-bottom:15px;">
+  <div class="left-section">
+    <img
+      src="{{ brand_story_image | image_url: width: 1240, height: 820 }}"
+      alt="{{ brand_story.title }}"
+      width="670"
+      height="443"
+    >
+  </div>
+
+  <div class="right-section">
+    <div class="right-section-title">
+      {{ brand_story.title }}
+    </div>
+    <div>
+      <div>{{ brand_story.description | metafield_tag }}</div>
+      <div><a href="/pages/brand-story" class="shopnowbtn">brand story</a></div>
+    </div>
+  </div>
+</div>
+{% endif %}

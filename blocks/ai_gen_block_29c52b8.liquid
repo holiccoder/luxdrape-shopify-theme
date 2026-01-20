@@ -1,0 +1,667 @@
+{% doc %}
+  @prompt
+    Create a clean, professional comparison table for a custom curtain buying guide.
+    
+    Section title:
+    Product Selection Strategy
+    
+    Purpose:
+    Help customers quickly choose the right curtain or shade based on room type and functional needs.
+    
+    Table structure:
+    Three columns:
+    1) Room / Need
+    2) Best Match
+    3) Why
+    
+    Table rows:
+    - Bedroom (Blackout + Privacy) | Velvet Drapes or Blackout Drapes | Excellent light blocking, improved insulation, and a cozy, luxurious feel ideal for restful sleep.
+    - Living Room (Natural Light + Texture) | Linen Drapes | Soft light diffusion, breathable fabric, and a relaxed, textured aesthetic that elevates everyday living spaces.
+    - Kitchen / Dining Room | Cotton Drapes or Café Curtains | Easy to maintain, keeps the space bright, and allows for quick opening and closing.
+    - Home Office (Reduce Glare) | Roman Shades | Helps control screen glare while maintaining sufficient natural light for productivity.
+    - Bathroom (Privacy + Light) | Café Curtains or Sheer + Privacy Lining | Preserves daylight while ensuring privacy during both daytime and evening hours.
+    - Rental / Budget-Friendly Option | Cotton Drapes | Affordable, versatile, and easy to install, remove, or take with you when moving.
+    
+    Style requirements:
+    - Simple table layout (no cards)
+    - Easy to scan
+    - Suitable for a premium home décor brand
+    - Mobile-friendly with stacked rows if needed
+    
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-comparison-table-{{ ai_gen_id }} {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: {{ block.settings.section_padding }}px 0;
+  }
+
+  .ai-comparison-table__title-{{ ai_gen_id }} {
+    font-family: {{ block.settings.heading_font.family }}, {{ block.settings.heading_font.fallback_families }};
+    font-weight: {{ block.settings.heading_font.weight }};
+    font-size: {{ block.settings.heading_size }}px;
+    color: {{ block.settings.heading_color }};
+    margin: 0 0 {{ block.settings.title_spacing }}px;
+    text-align: {{ block.settings.text_alignment }};
+  }
+
+  .ai-comparison-table__wrapper-{{ ai_gen_id }} {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .ai-comparison-table__table-{{ ai_gen_id }} {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: {{ block.settings.table_background }};
+    border: {{ block.settings.table_border_width }}px solid {{ block.settings.border_color }};
+  }
+
+  .ai-comparison-table__table-{{ ai_gen_id }} thead {
+    background-color: {{ block.settings.header_background }};
+  }
+
+  .ai-comparison-table__table-{{ ai_gen_id }} th {
+    font-family: {{ block.settings.body_font.family }}, {{ block.settings.body_font.fallback_families }};
+    font-weight: {{ block.settings.header_font_weight }};
+    font-size: {{ block.settings.header_font_size }}px;
+    color: {{ block.settings.header_text_color }};
+    text-align: left;
+    padding: {{ block.settings.cell_padding }}px;
+    border-bottom: {{ block.settings.row_border_width }}px solid {{ block.settings.border_color }};
+  }
+
+  .ai-comparison-table__table-{{ ai_gen_id }} td {
+    font-family: {{ block.settings.body_font.family }}, {{ block.settings.body_font.fallback_families }};
+    font-weight: {{ block.settings.body_font.weight }};
+    font-size: {{ block.settings.body_font_size }}px;
+    color: {{ block.settings.body_text_color }};
+    padding: {{ block.settings.cell_padding }}px;
+    border-bottom: {{ block.settings.row_border_width }}px solid {{ block.settings.border_color }};
+    vertical-align: top;
+  }
+
+  .ai-comparison-table__table-{{ ai_gen_id }} tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .ai-comparison-table__table-{{ ai_gen_id }} tbody tr:hover {
+    background-color: {{ block.settings.row_hover_background }};
+  }
+
+  .ai-comparison-table__col-room-{{ ai_gen_id }} {
+    width: 30%;
+    font-weight: 600;
+  }
+
+  .ai-comparison-table__col-match-{{ ai_gen_id }} {
+    width: 25%;
+    font-weight: 600;
+    color: {{ block.settings.highlight_color }};
+  }
+
+  .ai-comparison-table__col-why-{{ ai_gen_id }} {
+    width: 45%;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-comparison-table__title-{{ ai_gen_id }} {
+      font-size: {{ block.settings.heading_size | times: 0.8 }}px;
+    }
+
+    .ai-comparison-table__table-{{ ai_gen_id }} {
+      display: block;
+      border: none;
+    }
+
+    .ai-comparison-table__table-{{ ai_gen_id }} thead {
+      display: none;
+    }
+
+    .ai-comparison-table__table-{{ ai_gen_id }} tbody {
+      display: block;
+    }
+
+    .ai-comparison-table__table-{{ ai_gen_id }} tr {
+      display: block;
+      margin-bottom: {{ block.settings.mobile_row_spacing }}px;
+      border: {{ block.settings.table_border_width }}px solid {{ block.settings.border_color }};
+      background-color: {{ block.settings.table_background }};
+      padding: {{ block.settings.cell_padding }}px;
+    }
+
+    .ai-comparison-table__table-{{ ai_gen_id }} td {
+      display: block;
+      width: 100%;
+      padding: {{ block.settings.mobile_cell_padding }}px 0;
+      border: none;
+      text-align: left;
+    }
+
+    .ai-comparison-table__table-{{ ai_gen_id }} td:before {
+      content: attr(data-label);
+      display: block;
+      font-weight: {{ block.settings.header_font_weight }};
+      font-size: {{ block.settings.mobile_label_size }}px;
+      color: {{ block.settings.header_text_color }};
+      margin-bottom: 4px;
+    }
+
+    .ai-comparison-table__col-room-{{ ai_gen_id }},
+    .ai-comparison-table__col-match-{{ ai_gen_id }},
+    .ai-comparison-table__col-why-{{ ai_gen_id }} {
+      width: 100%;
+    }
+  }
+{% endstyle %}
+
+<div class="ai-comparison-table-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  {% if block.settings.section_title != blank %}
+    <h2 class="ai-comparison-table__title-{{ ai_gen_id }}">{{ block.settings.section_title }}</h2>
+  {% endif %}
+
+  <div class="ai-comparison-table__wrapper-{{ ai_gen_id }}">
+    <table class="ai-comparison-table__table-{{ ai_gen_id }}">
+      <thead>
+        <tr>
+          <th class="ai-comparison-table__col-room-{{ ai_gen_id }}">{{ block.settings.column_1_header }}</th>
+          <th class="ai-comparison-table__col-match-{{ ai_gen_id }}">{{ block.settings.column_2_header }}</th>
+          <th class="ai-comparison-table__col-why-{{ ai_gen_id }}">{{ block.settings.column_3_header }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% if block.settings.row_1_enabled %}
+          <tr>
+            <td class="ai-comparison-table__col-room-{{ ai_gen_id }}" data-label="{{ block.settings.column_1_header }}">{{ block.settings.row_1_col_1 }}</td>
+            <td class="ai-comparison-table__col-match-{{ ai_gen_id }}" data-label="{{ block.settings.column_2_header }}">{{ block.settings.row_1_col_2 }}</td>
+            <td class="ai-comparison-table__col-why-{{ ai_gen_id }}" data-label="{{ block.settings.column_3_header }}">{{ block.settings.row_1_col_3 }}</td>
+          </tr>
+        {% endif %}
+
+        {% if block.settings.row_2_enabled %}
+          <tr>
+            <td class="ai-comparison-table__col-room-{{ ai_gen_id }}" data-label="{{ block.settings.column_1_header }}">{{ block.settings.row_2_col_1 }}</td>
+            <td class="ai-comparison-table__col-match-{{ ai_gen_id }}" data-label="{{ block.settings.column_2_header }}">{{ block.settings.row_2_col_2 }}</td>
+            <td class="ai-comparison-table__col-why-{{ ai_gen_id }}" data-label="{{ block.settings.column_3_header }}">{{ block.settings.row_2_col_3 }}</td>
+          </tr>
+        {% endif %}
+
+        {% if block.settings.row_3_enabled %}
+          <tr>
+            <td class="ai-comparison-table__col-room-{{ ai_gen_id }}" data-label="{{ block.settings.column_1_header }}">{{ block.settings.row_3_col_1 }}</td>
+            <td class="ai-comparison-table__col-match-{{ ai_gen_id }}" data-label="{{ block.settings.column_2_header }}">{{ block.settings.row_3_col_2 }}</td>
+            <td class="ai-comparison-table__col-why-{{ ai_gen_id }}" data-label="{{ block.settings.column_3_header }}">{{ block.settings.row_3_col_3 }}</td>
+          </tr>
+        {% endif %}
+
+        {% if block.settings.row_4_enabled %}
+          <tr>
+            <td class="ai-comparison-table__col-room-{{ ai_gen_id }}" data-label="{{ block.settings.column_1_header }}">{{ block.settings.row_4_col_1 }}</td>
+            <td class="ai-comparison-table__col-match-{{ ai_gen_id }}" data-label="{{ block.settings.column_2_header }}">{{ block.settings.row_4_col_2 }}</td>
+            <td class="ai-comparison-table__col-why-{{ ai_gen_id }}" data-label="{{ block.settings.column_3_header }}">{{ block.settings.row_4_col_3 }}</td>
+          </tr>
+        {% endif %}
+
+        {% if block.settings.row_5_enabled %}
+          <tr>
+            <td class="ai-comparison-table__col-room-{{ ai_gen_id }}" data-label="{{ block.settings.column_1_header }}">{{ block.settings.row_5_col_1 }}</td>
+            <td class="ai-comparison-table__col-match-{{ ai_gen_id }}" data-label="{{ block.settings.column_2_header }}">{{ block.settings.row_5_col_2 }}</td>
+            <td class="ai-comparison-table__col-why-{{ ai_gen_id }}" data-label="{{ block.settings.column_3_header }}">{{ block.settings.row_5_col_3 }}</td>
+          </tr>
+        {% endif %}
+
+        {% if block.settings.row_6_enabled %}
+          <tr>
+            <td class="ai-comparison-table__col-room-{{ ai_gen_id }}" data-label="{{ block.settings.column_1_header }}">{{ block.settings.row_6_col_1 }}</td>
+            <td class="ai-comparison-table__col-match-{{ ai_gen_id }}" data-label="{{ block.settings.column_2_header }}">{{ block.settings.row_6_col_2 }}</td>
+            <td class="ai-comparison-table__col-why-{{ ai_gen_id }}" data-label="{{ block.settings.column_3_header }}">{{ block.settings.row_6_col_3 }}</td>
+          </tr>
+        {% endif %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Product comparison table",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "section_title",
+      "label": "Section title",
+      "default": "Product Selection Strategy"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Title alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "section_padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Section padding",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "title_spacing",
+      "min": 0,
+      "max": 60,
+      "step": 4,
+      "unit": "px",
+      "label": "Title bottom spacing",
+      "default": 24
+    },
+    {
+      "type": "header",
+      "content": "Table headers"
+    },
+    {
+      "type": "text",
+      "id": "column_1_header",
+      "label": "Column 1 header",
+      "default": "Room / Need"
+    },
+    {
+      "type": "text",
+      "id": "column_2_header",
+      "label": "Column 2 header",
+      "default": "Best Match"
+    },
+    {
+      "type": "text",
+      "id": "column_3_header",
+      "label": "Column 3 header",
+      "default": "Why"
+    },
+    {
+      "type": "header",
+      "content": "Row 1"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_1_enabled",
+      "label": "Enable row 1",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_1_col_1",
+      "label": "Room / Need",
+      "default": "Bedroom (Blackout + Privacy)"
+    },
+    {
+      "type": "text",
+      "id": "row_1_col_2",
+      "label": "Best Match",
+      "default": "Velvet Drapes or Blackout Drapes"
+    },
+    {
+      "type": "textarea",
+      "id": "row_1_col_3",
+      "label": "Why",
+      "default": "Excellent light blocking, improved insulation, and a cozy, luxurious feel ideal for restful sleep."
+    },
+    {
+      "type": "header",
+      "content": "Row 2"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_2_enabled",
+      "label": "Enable row 2",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_2_col_1",
+      "label": "Room / Need",
+      "default": "Living Room (Natural Light + Texture)"
+    },
+    {
+      "type": "text",
+      "id": "row_2_col_2",
+      "label": "Best Match",
+      "default": "Linen Drapes"
+    },
+    {
+      "type": "textarea",
+      "id": "row_2_col_3",
+      "label": "Why",
+      "default": "Soft light diffusion, breathable fabric, and a relaxed, textured aesthetic that elevates everyday living spaces."
+    },
+    {
+      "type": "header",
+      "content": "Row 3"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_3_enabled",
+      "label": "Enable row 3",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_3_col_1",
+      "label": "Room / Need",
+      "default": "Kitchen / Dining Room"
+    },
+    {
+      "type": "text",
+      "id": "row_3_col_2",
+      "label": "Best Match",
+      "default": "Cotton Drapes or Café Curtains"
+    },
+    {
+      "type": "textarea",
+      "id": "row_3_col_3",
+      "label": "Why",
+      "default": "Easy to maintain, keeps the space bright, and allows for quick opening and closing."
+    },
+    {
+      "type": "header",
+      "content": "Row 4"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_4_enabled",
+      "label": "Enable row 4",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_4_col_1",
+      "label": "Room / Need",
+      "default": "Home Office (Reduce Glare)"
+    },
+    {
+      "type": "text",
+      "id": "row_4_col_2",
+      "label": "Best Match",
+      "default": "Roman Shades"
+    },
+    {
+      "type": "textarea",
+      "id": "row_4_col_3",
+      "label": "Why",
+      "default": "Helps control screen glare while maintaining sufficient natural light for productivity."
+    },
+    {
+      "type": "header",
+      "content": "Row 5"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_5_enabled",
+      "label": "Enable row 5",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_5_col_1",
+      "label": "Room / Need",
+      "default": "Bathroom (Privacy + Light)"
+    },
+    {
+      "type": "text",
+      "id": "row_5_col_2",
+      "label": "Best Match",
+      "default": "Café Curtains or Sheer + Privacy Lining"
+    },
+    {
+      "type": "textarea",
+      "id": "row_5_col_3",
+      "label": "Why",
+      "default": "Preserves daylight while ensuring privacy during both daytime and evening hours."
+    },
+    {
+      "type": "header",
+      "content": "Row 6"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_6_enabled",
+      "label": "Enable row 6",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_6_col_1",
+      "label": "Room / Need",
+      "default": "Rental / Budget-Friendly Option"
+    },
+    {
+      "type": "text",
+      "id": "row_6_col_2",
+      "label": "Best Match",
+      "default": "Cotton Drapes"
+    },
+    {
+      "type": "textarea",
+      "id": "row_6_col_3",
+      "label": "Why",
+      "default": "Affordable, versatile, and easy to install, remove, or take with you when moving."
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "font_picker",
+      "id": "heading_font",
+      "label": "Heading font",
+      "default": "montserrat_n4"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "min": 16,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "label": "Heading size",
+      "default": 28
+    },
+    {
+      "type": "font_picker",
+      "id": "body_font",
+      "label": "Body font",
+      "default": "montserrat_n4"
+    },
+    {
+      "type": "range",
+      "id": "header_font_size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Table header size",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "body_font_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Table body size",
+      "default": 14
+    },
+    {
+      "type": "select",
+      "id": "header_font_weight",
+      "label": "Header font weight",
+      "options": [
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "600",
+          "label": "Semi-bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "600"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "table_background",
+      "label": "Table background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "header_background",
+      "label": "Header background",
+      "default": "#f3f3f3"
+    },
+    {
+      "type": "color",
+      "id": "header_text_color",
+      "label": "Header text",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "body_text_color",
+      "label": "Body text",
+      "default": "#323232"
+    },
+    {
+      "type": "color",
+      "id": "highlight_color",
+      "label": "Product highlight",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Border",
+      "default": "#e0e0e0"
+    },
+    {
+      "type": "color",
+      "id": "row_hover_background",
+      "label": "Row hover background",
+      "default": "#fafafa"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "cell_padding",
+      "min": 8,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Cell padding",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "table_border_width",
+      "min": 0,
+      "max": 4,
+      "step": 1,
+      "unit": "px",
+      "label": "Table border width",
+      "default": 1
+    },
+    {
+      "type": "range",
+      "id": "row_border_width",
+      "min": 0,
+      "max": 4,
+      "step": 1,
+      "unit": "px",
+      "label": "Row border width",
+      "default": 1
+    },
+    {
+      "type": "header",
+      "content": "Mobile"
+    },
+    {
+      "type": "range",
+      "id": "mobile_cell_padding",
+      "min": 4,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Cell padding",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "mobile_row_spacing",
+      "min": 8,
+      "max": 32,
+      "step": 4,
+      "unit": "px",
+      "label": "Row spacing",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "mobile_label_size",
+      "min": 10,
+      "max": 16,
+      "step": 1,
+      "unit": "px",
+      "label": "Label size",
+      "default": 12
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product comparison table"
+    }
+  ]
+}
+{% endschema %}

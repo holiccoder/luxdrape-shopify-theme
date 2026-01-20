@@ -1,0 +1,42 @@
+<div class="dropdown-container">
+  <div class="dropdown-content">
+    <div class="tab-container">
+      <div class="tab-navigation tab-list">
+        {% for item in dropdown %}
+          {% assign forloopindex = forloop.index | plus: 18 %}
+          <a
+            class="tab-button {% if forloop.index == 1 %}active{% endif %}"
+            data-tab-target="#tabPanel{{ forloopindex }}"
+            data-link="{{ item.url }}"
+          >
+            {{ item.title }}
+          </a>
+        {% endfor %}
+      </div>
+      <div class="tab-content-container">
+        {% for item in dropdown %}
+          {% assign forloopindex = forloop.index | plus: 18 %}
+          {% assign content_menu_item = item.content_menu_item.value %}
+          {% assign content_menu_item_image = content_menu_item.image.value %}
+          {% assign content_menu_item_text = content_menu_item.text %}
+          <div
+            id="tabPanel{{ forloopindex }}"
+            class="tab-content tab-panel {% if forloop.index == 1 %}active{% endif %}"
+          >
+            <div class="left-content">
+              <div>{{ content_menu_item_text | metafield_tag }}</div>
+              <div>
+                <img
+                  src="{{ content_menu_item_image | image_url}}"
+                  alt=""
+                  height="250"
+                  width="370"
+                >
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>

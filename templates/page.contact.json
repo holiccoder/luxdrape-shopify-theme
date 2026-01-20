@@ -1,0 +1,96 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_8mzrah": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_zTYhzK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Contact Us",
+            "heading_size": "h0"
+          }
+        },
+        "text_NKzbTA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We are committed to providing exceptional customer service and ensuring your satisfaction. If you need any assistance, please feel free to reach out to us—we’ll respond to your inquiry within <strong>24 hours</strong>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zTYhzK",
+        "text_NKzbTA"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_VLbd4h": {
+      "type": "rich-text",
+      "blocks": {
+        "text_k4C9QD": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Contact us on product, order, shipping and return</h2>"
+          }
+        },
+        "text_iT78md": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Email: contact@luxdrape.com<br/>Telephone: +1 7742765681</p><p>You agree to receive informational messages (appointment reminders, account notifications, etc.) from Penson & Co. LLC DBA <strong>LuxDrape</strong>. Message frequency varies. Message and data rates may apply. For help, reply HELP or email us at contact@luxdrape.com. You can opt out at any time by replying STOP. <br/><a href=\"/policies/terms-of-service\" target=\"_blank\" title=\"Terms of Service\">https://luxdrape.com/policies/terms-of-service</a><br/><a href=\"/policies/privacy-policy\" target=\"_blank\" title=\"Privacy Policy\">https://luxdrape.com/policies/privacy-policy</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_k4C9QD",
+        "text_iT78md"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "rich_text_8mzrah",
+    "rich_text_VLbd4h",
+    "main",
+    "form"
+  ]
+}
